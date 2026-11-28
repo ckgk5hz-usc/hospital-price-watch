@@ -41,7 +41,7 @@
 
   function facts(p){
     var f = [['City', p.city + ', ' + (p.county || '') + ' County'], ['Ownership', p.ownership || 'n/a'], ['System', p.system || 'Independent or not reported'], ['Licensed beds', num(p.beds)],
-             ['County', p.county ? '<a href="county.html?c=' + encodeURIComponent(p.county).replace(/%20/g, '+') + '">' + esc(p.county) + ' County profile</a>' : 'n/a'], ['Setting', p.setting || 'n/a'], ['Safety-net (DSH)', p.safety_net == null ? 'n/a' : (p.safety_net ? 'Yes' : 'No')], ['CMS stars', p.price ? stars(p.price.stars) : '<span class="na">no rating</span>'], ['HCAI ID', p.id]];
+             ['County', p.county ? '<a href="c/' + p.county.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '.html">' + esc(p.county) + ' County profile</a>' : 'n/a'], ['Setting', p.setting || 'n/a'], ['Safety-net (DSH)', p.safety_net == null ? 'n/a' : (p.safety_net ? 'Yes' : 'No')], ['CMS stars', p.price ? stars(p.price.stars) : '<span class="na">no rating</span>'], ['HCAI ID', p.id]];
     var flags = [];
     if (p.general_acute === false) flags.push('<span class="hc">Not a general-acute hospital</span> State medians below are for general-acute hospitals, so comparisons may not fit.');
     if (p.price && p.price.high_cost) flags.push('<span class="hc">OHCA high-cost hospital</span> Named by the state Office of Health Care Affordability as a high-cost hospital.');
