@@ -113,27 +113,32 @@ for _r in BRIEFS + RESEARCH: _r['tags'] = themes_page.read_tags(_r)
 _pos = {x: n for n, x in enumerate(x for th in themes_page.THEMES for _, _, _, xs in themes_page.SUBS[th['slug']] for x in xs)}
 _ex_order = lambda e: _pos.get(e['id'], 999)   # exhibits page: theme, then sub-topic, in reading order
 ONE = {'exhibits.html': 'Charts with a one-line takeaway and a named source; download any of them', 'news.html': 'Current coverage, Premium Watch, California briefs, and events'}
+import seo
 def head(title, desc, file, extra=''):
-    return '''<!doctype html>
+    desc = seo.desc(desc)
+    url = BASE + ('' if file == 'index.html' else file)
+    ld = seo.ld_tag(seo.ld_site() if file == 'index.html' else seo.ld_breadcrumb(file))
+    return """<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8">%s
 <title>%s</title>
 <meta name="color-scheme" content="light">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="%s">
-<link rel="canonical" href="%s%s">
+<link rel="canonical" href="%s">
 <link rel="alternate" type="application/rss+xml" title="Hospital Price Watch updates" href="feed.xml">
-<meta property="og:type" content="website"><meta property="og:title" content="%s"><meta property="og:description" content="%s"><meta property="og:url" content="%s%s">
-<meta name="twitter:card" content="summary">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Hospital Price Watch"><meta property="og:title" content="%s"><meta property="og:description" content="%s"><meta property="og:url" content="%s">
+<meta property="og:image" content="%sog.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Hospital Price Watch: California hospital prices, finances and access">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="%sog.png">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css">
-%s</head>
+%s%s</head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-''' % (H(title), H(desc), BASE, '' if file == 'index.html' else file, H(title), H(desc), BASE, '' if file == 'index.html' else file, extra)
+""" % ('\n<base href="../">' if '/' in file else '', H(title), H(desc), url, H(title), H(desc), url, BASE, BASE, ld, extra)
 
 import nav
 def header(cur): return nav.header(SITE, cur)
@@ -164,16 +169,25 @@ def _v(m):
     if name not in _vcache:
         _vcache[name] = _ver(name) if os.path.exists(name) else None
     return '%s="%s%s"' % (attr, name, '?v=' + _vcache[name] if _vcache[name] else '')
-CRUMB_NAMES = {'hospital-prices.html': 'Price lookup'}  # where the menu name would repeat the theme name
+CRUMB_NAMES = {'hospital-prices.html': 'Hospital prices', 'county.html': 'Counties', 'hospital.html': 'Hospitals'}
+seo.NAMES.update((x, t) for _, grp in SITE if not isinstance(grp, str) for x, t, _ in grp)
+seo.NAMES.update((f, t) for f, t, _ in INNER)
+seo.NAMES.update(CRUMB_NAMES)
+FLOW_SKIP = ('explorer.html', 'california.html', 'nation.html', '404.html')
 def crumbs(f, s):
-    ts = themes_page.PAGE_THEMES.get(f)
-    if not ts or 'class="crumbs"' in s:
+    """Breadcrumb trail after <main>, and a 'Where to next' block before </main>."""
+    if f in FLOW_SKIP or '<main' not in s:
         return s
-    names = dict((x, t) for _, grp in SITE if not isinstance(grp, str) for x, t, _ in grp); names.update((f, t) for f, t, _ in INNER)
-    bar = '<div class="crumbs"><div class="wrap"><span>Part of</span>%s<span class="crumb-page">%s</span></div></div>' % (
-        ''.join('<a href="theme-%s.html" style="--tc:%s">%s</a>' % (t, themes_page.theme(t)['color'], themes_page.theme(t)['name']) for t in ts), CRUMB_NAMES.get(f) or names.get(f, ''))
-    return re.sub(r'(<main id="main"[^>]*>)', lambda m: m.group(1) + bar, s, count=1)
-def write(f, s): s = crumbs(f, s); open(f, 'w').write(re.sub(r'(href|src)="([\w.-]+\.(?:css|js))(?:\?v=\w+)?"', _v, s))
+    if 'class="crumbs"' not in s:
+        s = re.sub(r'(<main id="main"[^>]*>)', lambda m: m.group(1) + seo.crumbs(f), s, count=1)
+    if 'class="next-steps"' not in s:
+        nb = seo.next_block(seo.EXTRA_NEXT.get(f) or seo.next_steps(f))
+        s = s.replace('</main>', nb + '</main>', 1)
+    return s
+def write(f, s):
+    s = crumbs(f, s)
+    if '/' in f: os.makedirs(os.path.dirname(f), exist_ok=True)
+    open(f, 'w').write(re.sub(r'(href|src)="([\w.-]+\.(?:css|js))(?:\?v=\w+)?"', _v, s))
 
 def counts(items):
     pc = {k: 0 for k in PLACES}; tc = {k: 0 for k in TOPICS}
@@ -314,8 +328,8 @@ afford_story.build(os.getcwd(), H, head, header, tail, write)
 hospital_prices_page.build(os.getcwd(), H, head, header, tail, write)
 sources_page.build(os.getcwd(), H, head, header, tail, write)
 districts_page.build(os.getcwd(), H, head, header, tail, write)
-profiles_page.build(os.getcwd(), H, head, header, tail, write)
-counties_page.build(os.getcwd(), H, head, header, tail, write)
+_, HSLUG = profiles_page.build(os.getcwd(), H, head, header, tail, write)
+counties_page.build(os.getcwd(), H, head, header, tail, write, HSLUG)
 
 # ---------------- home ----------------
 latest = sorted(NEWS, key=lambda n: n['date'], reverse=True)[:4]
@@ -433,13 +447,13 @@ def search_index():
     for e in EXHIBITS:
         rows.append(['Chart', re.sub(r'\*\*', '', e['claim']), '; '.join('%s > %s' % (g[1], g[3]) for g in e['tags']) + '. ' + e['source'][:110], 'exhibits.html#' + e['id']])
     for r in _json.load(open('data/profiles/list.json')):
-        rows.append(['Hospital', r[1], '%s, %s County' % (r[2], r[3]), 'hospital.html?id=' + r[0]])
+        rows.append(['Hospital', r[1], '%s, %s County' % (r[2], r[3]), 'h/%s.html' % r[6]])
     dz = _json.load(open('data/districts.json'))
     for k, v in sorted(dz['districts'].items()):
         rows.append(['District', '%s (CA-%d)' % (v['name'], int(k)), ', '.join(v['places'][:6]) + '; ' + ', '.join(x[0] for x in v['counties'][:3]), 'districts.html?d=%d' % int(k)])
     cz = _json.load(open('data/counties.json'))
     for c, v in cz['counties'].items():
-        rows.append(['County', '%s County' % c, '%d general-acute hospital%s; %s residents' % (v['hosp'], '' if v['hosp'] == 1 else 's', format(v['pop'], ',')), 'county.html?c=' + c.replace(' ', '+')])
+        rows.append(['County', '%s County' % c, '%d general-acute hospital%s; %s residents' % (v['hosp'], '' if v['hosp'] == 1 else 's', format(v['pop'], ',')), 'c/%s.html' % re.sub(r'[^a-z0-9]+', '-', c.lower()).strip('-')])
     for sl, t, d, g in glossary_page.terms():
         rows.append(['Glossary', t, d, 'glossary.html#' + sl])
     for r in BRIEFS + RESEARCH:
@@ -469,4 +483,13 @@ def feed():
     open('feed.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Hospital Price Watch</title><link>%s</link><description>New issue briefs and research from the USC Center for Health Financing, Policy, and Management, and public appearances by Glenn Melnick.</description><language>en-us</language>%s</channel></rss>\n' % (BASE, body))
     return len(items)
 print('feed items', feed())
+# 404: served at whatever address was missing, so links resolve from the site root
+nf = head('Page not found | Hospital Price Watch', 'This page does not exist. Search the site or start from one of its five sections.', '404.html')
+nf = nf.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<base href="%s">\n<meta name="robots" content="noindex">' % BASE, 1) + header('404.html')
+nf += '''<main id="main"><div class="page-head"><div class="wrap"><h1>This page isn\u2019t here</h1><p class="lede">The address may be old or mistyped. Search for a hospital, county, ZIP code or topic, or start from a section below.</p>
+<p style="margin-top:20px"><button type="button" class="btn" onclick="window.openSearch && window.openSearch('')">Search the site</button></p></div></div>
+<section class="next-steps" style="margin-top:0"><div class="wrap"><div class="ns-grid">%s</div></div></section></main>
+''' % ''.join('<a class="ns" href="%s"><b>%s</b><span>%s</span></a>' % (u, t, d) for u, t, d in [('index.html#topics', 'Topics', 'Five questions about California health care costs'), ('index.html#lookup', 'Look up', 'A hospital, county or district'), ('news.html', 'News', 'Coverage, Premium Watch and interviews'), ('briefs.html', 'Research', 'Issue briefs and reports'), ('about.html', 'About', 'Who is behind the site and how numbers are sourced')])
+write('404.html', nf + tail())
+print('sitemap pages', seo.sitemap(os.getcwd()))
 print('built')

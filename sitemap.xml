@@ -1,148 +1,531 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://ckgk5hz-usc.github.io/hospital-price-watch/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://ckgk5hz-usc.github.io/hospital-price-watch/affordability.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-<url>
-    <loc>https://ckgk5hz-usc.github.io/hospital-price-watch/hospital-prices.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-<url>
-    <loc>https://ckgk5hz-usc.github.io/hospital-price-watch/districts.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-<url>
-    <loc>https://ckgk5hz-usc.github.io/hospital-price-watch/county.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-<url>
-    <loc>https://ckgk5hz-usc.github.io/hospital-price-watch/story-access.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-<url>
-    <loc>https://ckgk5hz-usc.github.io/hospital-price-watch/story-finances.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-<url>
-    <loc>https://ckgk5hz-usc.github.io/hospital-price-watch/story-prices.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-<url>
-    <loc>https://ckgk5hz-usc.github.io/hospital-price-watch/story-spending.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-<url>
-    <loc>https://ckgk5hz-usc.github.io/hospital-price-watch/glossary.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-<url>
-    <loc>https://ckgk5hz-usc.github.io/hospital-price-watch/theme-access.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-<url>
-    <loc>https://ckgk5hz-usc.github.io/hospital-price-watch/theme-finances.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-<url>
-    <loc>https://ckgk5hz-usc.github.io/hospital-price-watch/theme-prices.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-<url>
-    <loc>https://ckgk5hz-usc.github.io/hospital-price-watch/theme-spending.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-<url>
-    <loc>https://ckgk5hz-usc.github.io/hospital-price-watch/theme-affordability.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-<url>
-    <loc>https://ckgk5hz-usc.github.io/hospital-price-watch/hospital.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-<url>
-    <loc>https://ckgk5hz-usc.github.io/hospital-price-watch/sources.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://ckgk5hz-usc.github.io/hospital-price-watch/affordability-data.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://ckgk5hz-usc.github.io/hospital-price-watch/exhibits.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://ckgk5hz-usc.github.io/hospital-price-watch/briefs.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://ckgk5hz-usc.github.io/hospital-price-watch/news.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://ckgk5hz-usc.github.io/hospital-price-watch/research.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://ckgk5hz-usc.github.io/hospital-price-watch/explorer.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://ckgk5hz-usc.github.io/hospital-price-watch/about.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-<url>
-    <loc>https://ckgk5hz-usc.github.io/hospital-price-watch/report-affordability.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-<url>
-    <loc>https://ckgk5hz-usc.github.io/hospital-price-watch/report-spending.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-<url>
-    <loc>https://ckgk5hz-usc.github.io/hospital-price-watch/report-prices.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-<url>
-    <loc>https://ckgk5hz-usc.github.io/hospital-price-watch/report-finances.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-<url>
-    <loc>https://ckgk5hz-usc.github.io/hospital-price-watch/report-access.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/about.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/affordability-data.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/affordability.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/briefs.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/county.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/districts.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/exhibits.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/explorer.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/glossary.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/hospital-prices.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/news.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/report-access.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/report-affordability.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/report-finances.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/report-prices.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/report-spending.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/research.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/sources.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/story-access.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/story-finances.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/story-prices.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/story-spending.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/theme-access.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/theme-affordability.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/theme-finances.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/theme-prices.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/theme-spending.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/alameda.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/alpine.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/amador.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/butte.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/calaveras.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/colusa.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/contra-costa.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/del-norte.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/el-dorado.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/fresno.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/glenn.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/humboldt.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/imperial.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/inyo.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/kern.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/kings.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/lake.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/lassen.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/los-angeles.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/madera.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/marin.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/mariposa.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/mendocino.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/merced.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/modoc.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/mono.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/monterey.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/napa.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/nevada.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/orange.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/placer.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/plumas.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/riverside.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/sacramento.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/san-benito.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/san-bernardino.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/san-diego.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/san-francisco.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/san-joaquin.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/san-luis-obispo.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/san-mateo.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/santa-barbara.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/santa-clara.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/santa-cruz.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/shasta.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/sierra.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/siskiyou.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/solano.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/sonoma.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/stanislaus.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/sutter.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/tehama.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/trinity.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/tulare.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/tuolumne.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/ventura.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/yolo.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/c/yuba.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/adventist-health-and-rideout.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/adventist-health-bakersfield.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/adventist-health-clearlake.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/adventist-health-delano.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/adventist-health-glendale.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/adventist-health-hanford.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/adventist-health-howard-memorial.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/adventist-health-lodi-memorial.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/adventist-health-mendocino-coast.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/adventist-health-reedley.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/adventist-health-simi-valley.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/adventist-health-sonora-greenley.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/adventist-health-st-helena.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/adventist-health-tehachapi-valley.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/adventist-health-tulare.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/adventist-health-ukiah-valley.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/adventist-health-white-memorial.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/ahmc-anaheim-regional-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/ahmc-seton-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/alakor-healthcare-llc.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/alameda-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/alhambra-hospital-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/aliso-ridge-beahvioral-health-llc.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/alta-bates-summit-medical-center-alta-bates-campus.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/alta-bates-summit-medical-center-summit-hawthorne.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/alvarado-hospital-llc.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/americn-recovery-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/anaheim-community-hospital-llc.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/anaheim-global-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/antelope-valley-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/arrowhead-regional-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/auroa-san-diego-llc.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/aurora-bakersfield-behavioral-healthcare-hosp.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/aurora-behavioral-healthcare-santa-rosa.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/aurora-charter-oak-los-angeles.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/aurora-las-encinas.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/aurora-vista-del-mar.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/bakersfield-memorial-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/bakersfield-rehabilitation-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/ballard-rehab-san-benardino.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/banner-lassen-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/barlow-respiratory-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/barstow-community-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/barton-memorial-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/bear-valley-community-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/behavioral-wellness-department.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/beverly-community-hospital-association.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/bh-sd-opco-llc.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/bhc-alhambra-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/bhc-fremont-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/bhc-heritage-oaks-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/bhc-sierra-vista-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/butte-county-mental-health-psychiatric-health-facility.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/california-hospital-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/california-pacific-medical-center-mission-bernal-campus.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/california-pacific-medical-center-van-ness-campus.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/california-rehabilitation-institute-llc.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/canyon-ridge-hospital-inc.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/casa-colina-hospital-and-centers-for-healthcare.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/catalina-island-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/cedars-sinai-marina-del-rey-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/cedars-sinai-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/centinela-hospital-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/central-star-behavioral-health-inc.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/central-valley-specialty-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/chapman-global-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/children-s-hospital-los-angeles.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/childrens-hospital-at-mission.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/childrens-hospital-of-orange-county.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/childrens-hospital-research-center-oakland.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/chinese-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/chino-valley-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/chlb-llc.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/city-of-hope-helford-research-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/clovis-community-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/coalinga-regional-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/coast-plaza-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/college-hospital-costa-mesa.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/college-hospital-inc.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/college-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/colusa-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/community-health-partner-inc.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/community-hospital-of-huntington-park.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/community-hospital-of-san-bernardino.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/community-hospital-of-the-monterey-peninsula.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/community-memorial-hospital-of-san-buenaventura.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/community-memorial-hospital-ojai.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/community-regional-medical-center-fresno.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/contra-costa-regional-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/corona-regional-medical-center-main.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/crestwood-behavioral-health-inc-carmichael.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/crestwood-behavioral-health-inc-sacramento.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/crestwood-behavioral-health-inc-san-jose.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/crestwood-behavioral-health-inc-santa-rosa.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/crestwood-behavioral-health-inc-vallejo.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/crestwood-behavioral-health-inc.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/dameron-hospital-association.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/del-amo-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/department-of-state-hospitals-atascadero.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/department-of-state-hospitals-coalinga.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/dept-of-state-hospitals-napa.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/dept-of-state-hospitals-patton.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/desert-regional-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/desert-valley-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/docs-surgical-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/doctors-hospital-of-manteca.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/doctors-hospital-of-riverside.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/doctors-medical-center-modesto.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/dominican-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/east-los-angeles-doctor-s-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/eastern-plumas-health-care.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/eden-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/eisenhower-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/el-camino-health.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/el-centro-regional-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/el-dorado-county-phf.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/emanate-health-foothill-presbyterian-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/emanate-health-inter-community-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/emanuel-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/encino-hospital-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/encompass-health-modesto.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/encompass-health-rehabilitation-hospital-of-bakersfield-llc.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/encompass-health-rehabilitation-hospital-of-murrieta-llc.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/encompass-health-rehabilitation-hospital-of-tustin.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/enloe-medical-center-esplanade-campus.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/fairchild-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/foothill-regional-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/fountain-valley-regional-hospital-and-mc-euclid.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/french-hospital-medical-center-san-luis-obispo.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/fresno-surgery-center-lp.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/garden-grove-hospital-and-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/garfield-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/gateways-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/george-l-mee-memorial-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/glendale-memorial-hospital-and-health-ctr.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/glenn-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/goleta-valley-cottage-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/good-samaritan-hospital-bakersfield.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/good-samaritan-hospital-la.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/good-samaritan-hospital-san-jose.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/greater-el-monte-community-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/hazel-hawkins-memorial-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/hazelden-betty-ford-foundation.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/healdsburg-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/healthbridge-childrens-hospital-orange.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/heart-hospital-of-bk-llc.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/hebrew-home-for-aged-disabled.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/hemet-global-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/henry-mayo-newhall-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/heritage-oaks-patient-enrichment-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/hi-desert-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/highland-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/hoag-memorial-hospital-presbyterian.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/hoag-orthopedic-institute-llc.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/hollywood-presbyterian-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/huntington-beach-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/huntington-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/jerold-phelps-community-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/john-c-fremont-healthcare-district.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/john-f-kennedy-memorial-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/john-muir-behavioral-health-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/john-muir-medical-center-concord-campus.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/john-muir-medical-center-walnut-creek.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/joyce-eisenberg-keefer-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kaiser-foundation-hospital-downey.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kaiser-foundation-hospitals-anaheim.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kaiser-foundation-hospitals-antioch.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kaiser-foundation-hospitals-baldwin-park.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kaiser-foundation-hospitals-fontana.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kaiser-foundation-hospitals-fremont.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kaiser-foundation-hospitals-fresno.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kaiser-foundation-hospitals-manteca.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kaiser-foundation-hospitals-no-ca-region.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kaiser-foundation-hospitals-oakland.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kaiser-foundation-hospitals-panorama.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kaiser-foundation-hospitals-redwood-city.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kaiser-foundation-hospitals-roseville.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kaiser-foundation-hospitals-sacramento.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kaiser-foundation-hospitals-san-diego.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kaiser-foundation-hospitals-san-francisco.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kaiser-foundation-hospitals-san-jose.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kaiser-foundation-hospitals-san-leandro.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kaiser-foundation-hospitals-san-marcos.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kaiser-foundation-hospitals-san-rafael.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kaiser-foundation-hospitals-santa-clara.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kaiser-foundation-hospitals-santa-rosa.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kaiser-foundation-hospitals-so-ca-region.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kaiser-foundation-hospitals-south-bay.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kaiser-foundation-hospitals-south-sacramento.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kaiser-foundation-hospitals-south-san-francisco.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kaiser-foundation-hospitals-sunset.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kaiser-foundation-hospitals-vacaville.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kaiser-foundation-hospitals-vallejo.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kaiser-foundation-hospitals-walnut-creek.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kaiser-foundation-hospitals-woodland-hills.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kaiser-permanente-hospitals-moreno-valley.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kaiser-permanente-hospitals-riverside.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kaiser-permanente-hospitals-west-la.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kaiser-permanente-p-h-f-santa-clara.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kaweah-delta-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/keck-hospital-of-usc.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kedren-community-health-center-inc.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kentfield-rehabilitation-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kern-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kern-valley-hospital-district.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kindred-hospital-baldwin-park.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kindred-hospital-la-mirada.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kindred-hospital-los-angeles.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kindred-hospital-paramount.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kindred-hospital-san-diego.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kindred-hospital-san-francisco-bay-area.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/kindred-hospital-westminster.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/knd-development-54-llc.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/knd-development-55-llc.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/l-a-downtown-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/la-casa-psychiatric-health-facility.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/la-palma-intercommunity-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/lac-harbor-ucla-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/lac-olive-view-ucla-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/laguna-honda-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/laguna-treatment-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/lakewood-regional-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/langley-porter-psychiatric-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/loma-linda-university-behavioral-medicine-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/loma-linda-university-childrens-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/loma-linda-university-medical-center-murrieta.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/loma-linda-university-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/lompoc-valley-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/long-beach-memorial-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/los-alamitos-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/los-angeles-community-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/los-angeles-general-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/los-robles-hospital-and-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/lucile-salter-packard-childrens-hospital-at-stanford.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/mad-river-community-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/mammoth-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/marian-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/marie-green-psychiatric-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/marin-general-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/mark-twain-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/marshall-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/martin-luther-king-jr-community-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/mayers-memorial-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/memorial-hospital-los-banos.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/memorial-hospital-modesto.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/memorial-hospital-of-gardena.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/memorialcare-long-beach-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/memorialcare-orange-coast-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/memorialcare-saddleback-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/menifee-global-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/mercy-general-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/mercy-hospital-bakersfield.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/mercy-hospital-folsom.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/mercy-medical-center-merced.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/mercy-medical-center-mt-shasta.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/mercy-medical-center-redding.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/mercy-san-juan-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/merritt-peralta-institue-chemical-dependency-recovery-hospit.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/methodist-hospital-sacramento.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/mills-peninsula-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/mission-community-hospital-panorama.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/modoc-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/montclair-hospital-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/monterey-park-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/motion-picture-and-television-fund.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/mountains-community-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/natividad-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/north-valley-behavioral-health-llc-106514033.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/north-valley-behavioral-health-llc-yuba-city.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/north-valley-behavioral-health-llc.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/northbay-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/northern-ca-rehab.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/northern-inyo-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/northridge-hospital-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/novato-community-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/oak-valley-hospital-district.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/orange-county-global-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/orchard-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/oroville-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/pacifica-hospital-of-the-valley.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/palmdale-regional-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/palo-verde-health-care-district.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/palomar-medical-center-poway.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/palomar-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/palomar-rehabilitation-institute.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/paradise-valley-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/patients-hospital-of-redding.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/petaluma-valley-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/pih-health-whittier-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/pih-hospital-downey.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/pioneers-memorial-healthcare-district.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/placentia-linda-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/plumas-district-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/pomona-valley-hospital-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/porterville-developmental-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/provdence-st-mary-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/providence-holy-cross-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/providence-little-company-of-mary-mc-san-pedro.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/providence-little-company-of-mary-mc-torrance.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/providence-mission-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/providence-queen-of-the-valley-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/providence-redwood-memorial-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/providence-santa-rosa-memorial-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/providence-st-john-s-health-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/providence-st-joseph-hospital-eureka.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/providence-st-joseph-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/providence-st-joseph-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/providence-st-jude-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/providence-tarzana-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/rady-childrens-hospital-san-diego.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/rancho-los-amigos-national-rehabilitation-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/redlands-community-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/regional-medical-center-of-san-jose.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/resnick-neurospychiatric-hospital-at-ucla.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/restpadd-health-corp.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/restpadd-inc.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/ridgecrest-regional-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/riverside-community-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/riverside-university-health-system-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/ronald-reagan-ucla-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/sacramento-behavioral-healthcare-hospital-llc.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/sacramento-co-mental-health-treatment-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/sacramento-rehabilitation-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/salinas-valley-health-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/san-antonio-regional-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/san-diego-county-mental-health-services.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/san-dimas-community-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/san-gabriel-valley-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/san-gorgonio-memorial-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/san-joaquin-county-mental-health-facility.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/san-joaquin-general-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/san-joaquin-rehab.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/san-luis-obispo-county-behavioral-health-services-phf.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/san-mateo-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/san-ramon-regional-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/santa-barbara-cottage-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/santa-clara-valley-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/santa-cruz-phf.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/santa-monica-ucla-medical-center-and-orthopaedic-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/santa-ynez-valley-cottage-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/scripps-green-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/scripps-memorial-hospital-encinitas.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/scripps-memorial-hospital-la-jolla.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/scripps-mercy-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/sempervirens-psychiatric-health-facility.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/seneca-healthcare-district.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/sequoia-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/sharp-chula-vista-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/sharp-coronado-hospital-and-healthcare-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/sharp-grossmont-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/sharp-mcdonald-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/sharp-memorial-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/sharp-mesa-vista-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/shasta-regional-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/sherman-oaks-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/shriners-hospitals-for-children-northern-californai.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/sierra-nevada-memorial-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/sierra-view-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/sierra-vista-regional-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/sjbh-llc.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/sonoma-specialty-hosital-llc.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/sonoma-valley-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/south-bay-community-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/south-coast-global-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/southern-california-hospital-at-hollywood.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/southern-inyo-healthcare-district.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/southwest-healthcare-system-murrieta.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/st-agnes-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/st-bernardine-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/st-elizabeth-community-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/st-francis-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/st-francis-memorial-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/st-helena-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/st-john-s-regional-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/st-joseph-s-medical-center-of-stockton.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/st-jospehs-behavioral-health-cnt.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/st-mary-medical-center-long-beach.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/st-mary-s-medical-center-san-francisco.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/st-rose-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/stanford-health-care-tri-valley.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/stanford-health-care.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/stanislaus-phf.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/stanislaus-surgical-hospital-llc.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/star-view-adolescent-center-inc.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/state-of-ca-dept-of-state-hospitals-metropolitan.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/stockton-regional-rehabilitation-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/subacute-childrens-hospital-of-no-cal.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/surprise-valley-health-care-district.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/sutter-amador-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/sutter-auburn-faith-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/sutter-center-for-psychiatry.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/sutter-coast-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/sutter-davis-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/sutter-delta-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/sutter-lakeside-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/sutter-maternity-and-surgery-center-of-santa-cruz.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/sutter-medical-center-sacramento.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/sutter-roseville-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/sutter-santa-rosa-regional-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/sutter-solano-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/sutter-surgical-hospital-north-valley.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/sutter-tracy-community-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/sutter-yuba-phf.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/tahoe-forest-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/tarzana-treatment-centers-inc.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/telecare-heritage-psychiatric-health-facility.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/telecare-riverside-phf.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/telecare-willow-rock-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/temecula-valley-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/tenet-health-central-coast-twin-cities-community-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/thc-orange-county-inc-ontario.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/thc-orange-county-inc.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/tom-redgate-memorial-recovery-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/torrance-memorial-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/totallykids-rehabilitation-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/tri-city-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/trinity-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/uc-davis-rehabilitation-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/ucsf-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/uhs-of-madera-inc.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/university-of-california-davis-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/university-of-california-irvine-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/university-of-california-san-diego-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/usc-arcadia-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/usc-norris-cancer-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/usc-verdugo-hills-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/valley-childrens-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/valley-presbyterian-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/ventura-county-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/vibra-hospital-of-sacramento.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/vibra-hospital-of-san-diego-llc.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/vibra-rehabilitation-rancho-mirage.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/victor-valley-global-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/vista-behavioral-health.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/washington-hospital-fremont.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/watsonville-community-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/west-anaheim-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/west-hills-hospital-and-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/whittier-hospital-medical-center.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/woodland-memorial-hospital.html</loc></url>
+<url><loc>https://ckgk5hz-usc.github.io/hospital-price-watch/h/zuckerberg-san-francisco-general-hospital-trauma-center.html</loc></url>
 </urlset>

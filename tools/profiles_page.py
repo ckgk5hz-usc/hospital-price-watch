@@ -1,7 +1,7 @@
 """Hospital profiles: hospital.html plus one small data file per hospital (data/profiles/<oshpd_id>.json), an index for search,
 and statewide medians for comparison. Every figure is copied or computed from data/hospitals.json (HCAI annual disclosures),
 data/hospital_prices.json (HCAI Hospital Measurement dataset, CMS star ratings) and data/maternity.json. hospital.js renders."""
-import json, os, statistics as st
+import json, os, re, statistics as st
 from hospital_prices_page import pretty
 
 FIELDS = ['operating_margin', 'total_margin', 'net_patient_revenue', 'total_operating_expenses', 'operating_income', 'net_income', 'uncompensated_care_rate',
@@ -50,6 +50,15 @@ def build(root, H, head, header, tail, write):
             p = price.get(x['oshpd_id']) or {}
             out.append([x['oshpd_id'], pretty(p['name']) if p else pretty(x['name']), x['city'].title(), x['county'], x['licensed_beds'], m23(x), p.get('ip_x')])
         return out
+    def slugify(x): return re.sub(r'[^a-z0-9]+', '-', x.lower()).strip('-')
+    SLUG, seen = {}, set()
+    for h in sorted(hosp['hospitals'], key=lambda h: h['oshpd_id']):
+        p0 = price.get(h['oshpd_id']); nm = pretty(p0['name']) if p0 else pretty(h['name'])
+        for cand in (slugify(nm), slugify(nm + ' ' + (h['city'] or '')), slugify(nm + ' ' + h['oshpd_id'])):
+            if cand not in seen:
+                break
+        seen.add(cand); SLUG[h['oshpd_id']] = cand
+    profs = []
     d = root + '/data/profiles'
     os.makedirs(d, exist_ok=True)
     index = []
@@ -64,7 +73,8 @@ def build(root, H, head, header, tail, write):
                 'maternity': mat.get(i), 'similar': similar(h)}
         json.dump(prof, open('%s/%s.json' % (d, i), 'w'), separators=(',', ':'), allow_nan=False)
         last = max(h['annual']) if h['annual'] else None
-        index.append([i, name, prof['city'], h['county'] or '', 1 if h['is_general_acute'] is not False else 0, last])
+        index.append([i, name, prof['city'], h['county'] or '', 1 if h['is_general_acute'] is not False else 0, last, SLUG[i]])
+        profs.append(prof)
     keep = {x[0] for x in index}
     for f in os.listdir(d):
         if f.endswith('.json') and f[:-5] not in keep and f not in ('list.json', 'peers.json'):
@@ -95,4 +105,44 @@ def build(root, H, head, header, tail, write):
 </div></main>
 '''
     write('hospital.html', out + tail('<script src="hospital.js?v=%s"></script>\n' % ver('hospital.js')))
-    return len(index)
+
+    # ---- one page per hospital at h/<name>.html: its own title, description and key numbers in the page itself,
+    # then the same interactive profile (hospital.js reads the ID from the page instead of the address bar)
+    import seo
+    os.makedirs(root + '/h', exist_ok=True)
+    keep_pages = {SLUG[x['id']] + '.html' for x in profs}
+    for f in os.listdir(root + '/h'):
+        if f.endswith('.html') and f not in keep_pages:
+            os.remove(os.path.join(root, 'h', f))
+    main = out[out.index('<main id="main">'):]
+    css = out[out.index('<link rel="stylesheet" href="hospital-prices.css">'):out.index('</head>')]
+    sg = lambda v: ('+' if v >= 0 else '−') + '%.1f%%' % abs(100 * v)
+    cslug = lambda c: re.sub(r'[^a-z0-9]+', '-', (c or '').lower()).strip('-')
+    med = peers['median']['operating_margin'].get('2023')
+    for x in profs:
+        f = 'h/%s.html' % SLUG[x['id']]
+        a23 = (x['annual'].get('2023') or {}); m = a23.get('operating_margin'); pr = x['price'] or {}
+        where = '%s, %s County' % (x['city'], x['county']) if x['county'] else x['city']
+        facts = [('Location', where), ('Ownership', x['ownership'] or 'Not reported'), ('System', x['system'] or 'Independent or not reported'), ('Licensed beds', format(x['beds'] or 0, ','))]
+        if m is not None: facts.append(('Operating margin, FY2023', '%s (state median %s)' % (sg(m), sg(med))))
+        if pr.get('ip') is not None: facts.append(('Commercial payment per adjusted stay', '$%s, %s times what Medicare paid' % (format(round(pr['ip']), ','), '%.2f' % pr['ip_x'] if pr.get('ip_x') is not None else 'n/a')))
+        if pr.get('stars'): facts.append(('CMS overall quality rating', '%d of 5 stars' % pr['stars']))
+        if x.get('maternity'): facts.append(('Births', 'Reported natural births fell to zero from FY%d' % x['maternity']['first_year_zero']))
+        summary = '<section><h2>Key figures</h2><dl class="pf-facts">%s</dl><p class="sub">Loading the full profile: margins since 2012, payer mix, prices and similar hospitals.</p></section>' % ''.join('<div><dt>%s</dt><dd>%s</dd></div>' % (H(k), H(v)) for k, v in facts)
+        sub = '%s. %s%s.' % (where, x['ownership'] or 'Hospital', ', part of ' + x['system'] if x['system'] else '')
+        body = (main.replace('<h1 id="hp-name">Hospital profiles</h1>', '<h1 id="hp-name">%s</h1>' % H(x['name']))
+                    .replace(main[main.index('<p class="lede" id="hp-sub">'):main.index('</p>', main.index('<p class="lede" id="hp-sub">')) + 4], '<p class="lede" id="hp-sub">%s</p>' % H(sub))
+                    .replace('<div id="pf-body"></div>', '<div id="pf-body">%s</div>' % summary))
+        bits = [('FY2023 operating margin %s (state median %s)' % (sg(m), sg(med))) if m is not None else '', ('commercial insurers paid $%s per stay, %.2fx Medicare' % (format(round(pr['ip']), ','), pr['ip_x'])) if pr.get('ip') is not None and pr.get('ip_x') is not None else '', ('%d CMS stars' % pr['stars']) if pr.get('stars') else '']
+        desc = '%s in %s: %s. Finances, prices and quality from state filings.' % (x['name'], where, '; '.join(b for b in bits if b) or 'finances and payer mix since 2012')
+        ld = {'@context': 'https://schema.org', '@type': 'Hospital', 'name': x['name'], 'url': seo.BASE + f,
+              'address': {'@type': 'PostalAddress', 'addressLocality': x['city'], 'addressRegion': 'CA', 'addressCountry': 'US'}}
+        seo.EXTRA[f] = ([('Look up', 'index.html#lookup'), ('Hospitals', 'hospital.html')], x['name'])
+        nxt = []
+        if x['county']: nxt.append(('c/%s.html' % cslug(x['county']), '%s County' % x['county'], 'Every hospital in the county, next to the state'))
+        if x.get('similar'): nxt.append(('h/%s.html?vs=%s' % (SLUG[x['id']], x['similar'][0][0]), 'Compare with %s' % x['similar'][0][1], 'The most similar hospital, side by side'))
+        nxt.append(('hospital-prices.html', 'Compare every hospital’s prices', 'One sortable table of what insurers paid'))
+        seo.EXTRA_NEXT[f] = nxt[:3]
+        page = head('%s, %s: prices and finances | Hospital Price Watch' % (x['name'], x['city']), desc, f, css + seo.ld_tag(ld)) + header(f) + body
+        write(f, page + tail('<script>window.HPW_ID = "%s";</script>\n<script src="hospital.js"></script>\n' % x['id']))
+    return len(index), SLUG

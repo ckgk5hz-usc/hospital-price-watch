@@ -10,6 +10,8 @@
   function money(v){ return '$' + Math.round(v).toLocaleString('en-US'); }
   function num(v){ return Math.round(v).toLocaleString('en-US'); }
   function enc(c){ return encodeURIComponent(c).replace(/%20/g, '+'); }
+  function cpage(c, vs){ return 'c/' + c.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '.html' + (vs ? '?vs=' + enc(vs) : ''); }   // a county's own page
+  function hpage(id){ return D.hslug && D.hslug[id] ? 'h/' + D.hslug[id] + '.html' : 'hospital.html?id=' + id; }
   var M = function(pair){ return pair[0]; };
   // each row: label, value getter (null if missing), formatter, direction (+1 higher is better, -1 higher is worse, 0 none), "same" band, note
   var ROWS = [
@@ -105,7 +107,7 @@
     var zoomed = true, z = document.getElementById('co-zoom');
     mapState = null; setView([0, 0, 256, 292], false); setView(bbox([a, b].filter(Boolean)), true);
     z.addEventListener('click', function(){ zoomed = !zoomed; setView(zoomed ? bbox([a, b].filter(Boolean)) : [0, 0, 256, 292], true); z.textContent = zoomed ? 'Show all of California' : 'Zoom to ' + a; });
-    [].forEach.call(document.querySelectorAll('#co-g path'), function(p){ p.addEventListener('click', function(){ var c = p.getAttribute('data-c'); if (c === a) return; selA.value = c; render(); }); });
+    [].forEach.call(document.querySelectorAll('#co-g path'), function(p){ p.addEventListener('click', function(){ var c = p.getAttribute('data-c'); if (c === a) return; location.href = cpage(c); }); });
   }
 
   /* ---------- lists ---------- */
@@ -160,13 +162,13 @@
   function render(){
     var a = selA.value, b = selB.value === a ? '' : selB.value;
     var u = new URL(location.href); u.search = '';
-    if (a) u.searchParams.set('c', a); if (a && b) u.searchParams.set('vs', b); if (a && view === 'report') u.searchParams.set('view', 'report');
+    if (a && !window.CO_C) u.searchParams.set('c', a); if (a && b) u.searchParams.set('vs', b); if (a && view === 'report') u.searchParams.set('view', 'report');
     history.replaceState(null, '', u.toString().replace(/%20/g, '+'));
     copy.hidden = !a;
     if (!a) {
       document.getElementById('co-title').textContent = 'County profiles';
       var big = Object.keys(D.counties).sort(function(x, y){ return D.counties[y].pop - D.counties[x].pop; }).slice(0, 8);
-      body.innerHTML = '<div class="co-empty">Choose a county above, or start with one of the largest:<ul>' + big.map(function(c){ return '<li><a href="?c=' + enc(c) + '">' + esc(c) + '</a></li>'; }).join('') + '</ul></div>';
+      body.innerHTML = '<div class="co-empty">Choose a county above, or start with one of the largest:<ul>' + big.map(function(c){ return '<li><a href="' + cpage(c) + '">' + esc(c) + '</a></li>'; }).join('') + '</ul></div>';
       return;
     }
     var A = D.counties[a], B = b ? D.counties[b] : null;
@@ -187,11 +189,12 @@
   copy.addEventListener('click', function(){ navigator.clipboard && navigator.clipboard.writeText(location.href).then(function(){ copy.textContent = 'Link copied'; setTimeout(function(){ copy.textContent = 'Copy link'; }, 1600); }); });
   fetch('data/counties.json?v=' + (body.getAttribute('data-v') || '')).then(function(r){ return r.json(); }).then(function(d){
     D = d;
-    var p = new URLSearchParams(location.search), c = p.get('c'), vs = p.get('vs');
+    var p = new URLSearchParams(location.search), c = window.CO_C || p.get('c'), vs = p.get('vs');
+    if (!window.CO_C && c && D.counties[c]) { location.replace(cpage(c, vs)); return; }   // old ?c= links move to the county's page
     if (c && D.counties[c]) selA.value = c;
     if (vs && D.counties[vs]) selB.value = vs;
     if (p.get('view') === 'report') view = 'report';
-    selA.addEventListener('change', render); selB.addEventListener('change', render);
+    selA.addEventListener('change', function(){ if (selA.value) location.href = cpage(selA.value, selB.value); else render(); }); selB.addEventListener('change', render);
     render();
   }).catch(function(){ body.innerHTML = '<p class="co-empty">The county data did not load. Reload the page to try again.</p>'; });
 })();

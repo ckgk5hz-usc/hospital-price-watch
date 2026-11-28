@@ -64,3 +64,4 @@
 .co-mapkey i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
 .co-mapkey i.neg{background:#b42318}.co-mapkey i.pos{background:#11151c}
 @media(max-width:900px){.co-map{position:static;max-width:420px}}
+.co-static{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:6px;font-size:.95rem}.co-static span{color:var(--ink-3);font-size:.85rem}

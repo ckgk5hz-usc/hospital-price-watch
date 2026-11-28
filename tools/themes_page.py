@@ -104,6 +104,7 @@ READ_MAP = {'prices': ['prices'], 'markets': ['prices'], 'finances': ['finances'
 PAGE_THEMES = {'hospital-prices.html': ['prices'], 'county.html': ['finances', 'access'], 'hospital.html': ['prices', 'finances'], 'districts.html': ['affordability'], 'affordability.html': ['affordability', 'spending'],
                'affordability-data.html': ['affordability'], 'briefs.html': [], 'research.html': []}
 BYSLUG = {}
+SHORT = {'affordability': 'what coverage costs', 'spending': 'growth and where it goes', 'prices': 'what insurers pay', 'finances': 'who is losing money', 'access': 'closures and births'}
 
 
 def theme(slug):
@@ -194,8 +195,8 @@ def build(root, H, head, header, tail, write, EXN, r_ex, RESEARCH, BRIEFS):
         subs_html = ('<section class="ki" aria-labelledby="t-ex"><div class="ki-head"><h2 id="t-ex">Key insights</h2><p class="sub">%d findings, one chart at a time. Pick a finding to see its chart and source. '
                      '<a href="exhibits.html?theme=%s">All %s charts in the library</a></p></div><div class="ki-grid"><nav class="ki-list" aria-label="Findings">%s</nav>'
                      '<div class="ki-panel" id="ki-panel" aria-live="polite">%s</div></div></section>') % (len(t['exhibits']), t['slug'], H(t['name'].lower()), lst, panel)
-        out = head('%s: %s | Hospital Price Watch' % (t['name'], t['q'].rstrip('?')), t['intro'], f, '<link rel="stylesheet" href="themes.css">\n') + header(f)
-        out += '''<main id="main" class="theme" style="--tc:%s"><div class="theme-head"><div class="wrap"><p class="theme-kicker"><a href="index.html#topics">Themes</a></p><h1>%s</h1><p class="lede">%s</p><p class="theme-intro">%s</p>%s</div></div>
+        out = head('%s in California: %s | Hospital Price Watch' % (t['name'], SHORT[t['slug']]), t['intro'], f, '<link rel="stylesheet" href="themes.css">\n') + header(f)
+        out += '''<main id="main" class="theme" style="--tc:%s"><div class="theme-head"><div class="wrap"><h1>%s</h1><p class="lede">%s</p><p class="theme-intro">%s</p>%s</div></div>
 <div class="wrap theme-body">
 <section aria-labelledby="t-key"><h2 id="t-key">Key numbers</h2><div class="tk-row">%s</div></section>
 <section aria-labelledby="t-tools"><h2 id="t-tools">Tools for this theme</h2><div class="tt-row">%s</div></section>

@@ -337,3 +337,25 @@ body.gsheet-open{overflow:hidden}
 .gpop{position:absolute;z-index:70;display:flex;flex-direction:column;gap:6px;padding:12px 14px;background:#fff;border:1px solid var(--rule);border-radius:12px;box-shadow:0 12px 32px rgba(17,21,28,.16);font:400 .86rem/1.45 var(--sans);color:var(--ink-2)}
 .gpop b{font:600 .9rem var(--sans);color:var(--ink)}
 .gpop a{font-weight:600;font-size:.82rem}
+
+/* ---- breadcrumb trail (every page) ---- */
+.crumbs{border-bottom:1px solid var(--rule);background:var(--wash);font:500 .82rem var(--sans)}
+.crumbs .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 20px;padding-block:9px}
+.crumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:2px 0}
+.crumbs li{display:flex;align-items:center;color:var(--ink-3)}
+.crumbs li+li::before{content:'\203A';margin:0 8px;color:var(--ink-3)}
+.crumbs li a{color:var(--ink-2);text-decoration:none}
+.crumbs li a:hover{color:var(--accent);text-decoration:underline}
+.crumbs li[aria-current]{color:var(--ink);font-weight:600}
+.crumb-rel{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0}
+.crumb-rel span{color:var(--ink-3);margin-right:2px}
+.crumb-rel a{padding:2px 10px;border-radius:999px;background:color-mix(in srgb,var(--tc) 9%,#fff);color:var(--tc);text-decoration:none;font-weight:600}
+/* ---- where to next ---- */
+.next-steps{border-top:1px solid var(--rule);background:var(--wash);padding-block:36px 44px;margin-top:40px}
+.next-steps h2{font:500 1.45rem var(--serif);margin:0 0 14px}
+.ns-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}
+.ns{display:flex;flex-direction:column;gap:4px;padding:16px 18px;border-radius:14px;background:#fff;border:1px solid var(--rule);color:var(--ink);text-decoration:none;transition:border-color .15s,box-shadow .15s}
+.ns:hover{border-color:var(--rule-2);box-shadow:0 6px 18px rgba(17,21,28,.07);color:var(--ink)}
+.ns b{font:600 1rem var(--sans);color:var(--accent-ink)}
+.ns span{font-size:.86rem;color:var(--ink-3);line-height:1.4}
+.ns:focus-visible{outline:2px solid var(--focus);outline-offset:2px}

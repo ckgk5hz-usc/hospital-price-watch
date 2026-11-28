@@ -2,7 +2,7 @@
 with a second county (&vs=), always next to the state. Every figure is computed here from the same files the rest of the site uses:
 data/hospitals.json (HCAI annual disclosures), data/hospital_prices.json (HCAI Hospital Measurement dataset, CMS stars),
 data/maternity.json, data/closures.json, data/districts.json (Urban Institute) and data/county_pop.json (2020 Census)."""
-import json, math, statistics as st
+import json, math, os, re, statistics as st
 
 MIN_N = 3
 SWITCH = lambda cur: '<nav class="place-switch" aria-label="Places">%s</nav>' % ''.join('<a href="%s"%s>%s</a>' % (f, ' aria-current="page"' if f == cur else '', t) for f, t in (('county.html', 'Counties'), ('districts.html', 'Congressional districts')))   # medians of fewer hospitals are not shown
@@ -29,7 +29,7 @@ def ring_path(ring):
     return 'M' + 'L'.join('%g,%g' % p for p in pts) + 'Z'
 
 
-def build(root, H, head, header, tail, write):
+def build(root, H, head, header, tail, write, HSLUG=None):
     J = lambda f: json.load(open(root + '/data/' + f))
     hosp = J('hospitals.json'); hp = J('hospital_prices.json'); mat = J('maternity.json'); clo = J('closures.json')
     dz = J('districts.json'); pop = J('county_pop.json'); geo = J('ca_counties.geojson')
@@ -81,7 +81,8 @@ def build(root, H, head, header, tail, write):
                   'closures': [[x['name'], x['city'], x['closed_year'], x['status'] == 'ceased_inpatient_converted'] for x in sorted(clos, key=lambda x: x['closed_year'] or 0)]})
         out[c] = s
     state = stats(hosp['hospitals'], sum(pop['pop2020'].values()), mat['items'], verified)
-    data = {'odd': [hp['odd_low'], hp['odd_high']], 'generated': hosp['generated'], 'premium_year': dz['premium_year'], 'price_year': hp['year'], 'ca': state, 'nocounty': state['hosp'] - sum(v['hosp'] for v in out.values()), 'counties': out,
+    hs_ids = {r[0] for v in out.values() for r in v['hospitals']} | {m[0] for v in out.values() for m in v['maternity']}
+    data = {'hslug': {i: (HSLUG or {}).get(i) for i in sorted(hs_ids) if (HSLUG or {}).get(i)}, 'odd': [hp['odd_low'], hp['odd_high']], 'generated': hosp['generated'], 'premium_year': dz['premium_year'], 'price_year': hp['year'], 'ca': state, 'nocounty': state['hosp'] - sum(v['hosp'] for v in out.values()), 'counties': out,
             'sources': {'hcai': hosp['source'], 'prices': hp['source'], 'pop': pop['source'], 'pop_url': pop['url'], 'cms_date': hp['cms_date']}}
     blob = json.dumps(data, separators=(',', ':'), allow_nan=False)
     open(root + '/data/counties.json', 'w').write(blob)
@@ -110,4 +111,37 @@ def build(root, H, head, header, tail, write):
 </div></main>
 ''' % (SWITCH('county.html'), opts, opts, dv, MIN_N, hp['year'], dz['premium_year'])
     write(f, page + tail('<script src="county.js"></script>\n'))
+
+    # ---- one page per county at c/<county>.html: title, description, key numbers and hospital links in the page itself,
+    # then the same interactive profile (county.js reads the county from the page)
+    import seo
+    HSLUG = HSLUG or {}
+    cslug = lambda c: re.sub(r'[^a-z0-9]+', '-', c.lower()).strip('-')
+    os.makedirs(root + '/c', exist_ok=True)
+    main = page[page.index('<main id="main">'):]
+    css = page[page.index('<link rel="stylesheet" href="county.css">'):page.index('</head>')]
+    st = data['ca']; stl = st['losing'][0] / st['losing'][1]
+    sg = lambda v: ('+' if v >= 0 else '−') + '%.1f%%' % abs(100 * v)
+    for c, v in out.items():
+        f = 'c/%s.html' % cslug(c)
+        bits = ['%s residents' % format(v['pop'], ','), '%d general-acute hospital%s' % (v['hosp'], '' if v['hosp'] == 1 else 's')]
+        if v['losing'][1]: bits.append('%d of %d lost money on operations in FY2023 (California %d%%)' % (v['losing'][0], v['losing'][1], round(100 * stl)))
+        if v['ip'][0] is not None and v['ipx'][0] is not None: bits.append('median commercial payment $%s per stay, %.2fx Medicare' % (format(round(v['ip'][0]), ','), v['ipx'][0]))
+        if v['closed']: bits.append('%d hospital%s closed since 2012' % (v['closed'], '' if v['closed'] == 1 else 's'))
+        hl = ''.join('<li><a href="h/%s.html">%s</a>%s</li>' % (HSLUG.get(h[0], h[0]), H(h[1]), (' <span>%s, FY2023 margin %s</span>' % (H(h[2]), sg(h[4])) if h[4] is not None else ' <span>%s</span>' % H(h[2]))) for h in v['hospitals'])
+        summary = '<section><h2>%s County at a glance</h2><p class="co-lede">%s.</p>%s<p class="sub">Loading the full profile: comparison with California, map, prices, closures and districts.</p></section>' % (
+            H(c), H('; '.join(bits)), '<h3>Hospitals</h3><ul class="co-static">%s</ul>' % hl if hl else '')
+        body = (main.replace(main[main.index('<h1 id="co-title">'):main.index('</h1>') + 5], '<h1 id="co-title">%s County</h1>' % H(c))
+                    .replace('<div id="co-body" aria-live="polite" data-v="%s"></div>' % dv, '<div id="co-body" aria-live="polite" data-v="%s">%s</div>' % (dv, summary)))
+        desc = '%s County, California: %s. Hospital finances, prices and access from state filings.' % (c, '; '.join(bits))
+        ld = {'@context': 'https://schema.org', '@type': 'Place', 'name': '%s County, California' % c, 'url': seo.BASE + f,
+              'containedInPlace': {'@type': 'State', 'name': 'California'}}
+        seo.EXTRA[f] = ([('Look up', 'index.html#lookup'), ('Counties and districts', 'county.html')], '%s County' % c)
+        nx = []
+        if v['districts']: nx.append(('districts.html?d=%d' % v['districts'][0][0], 'District %d: %s' % (v['districts'][0][0], v['districts'][0][1]), 'Where most of the county lives: premiums and money strain'))
+        nx.append(('hospital-prices.html', 'Hospital prices', 'What insurers paid every hospital in California'))
+        nx.append(('theme-access.html', 'Access to care', 'Closures and birth units across California'))
+        seo.EXTRA_NEXT[f] = nx
+        out_page = head('%s County, CA: hospitals, prices and access | Hospital Price Watch' % c, desc, f, css + seo.ld_tag(ld)) + header(f) + body
+        write(f, out_page + tail('<script>window.CO_C = %s;</script>\n<script src="county.js"></script>\n' % json.dumps(c)))
     return len(out)

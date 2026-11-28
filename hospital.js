@@ -1,6 +1,7 @@
 (function(){
   var body = document.getElementById('pf-body'), q = document.getElementById('pf-q'), vs = document.getElementById('pf-vs'), msg = document.getElementById('pf-msg');
-  var IDX = [], PEERS = null, byLabel = {};
+  var IDX = [], PEERS = null, byLabel = {}, SLUG = {};
+  function HREF(id, vs){ return 'h/' + (SLUG[id] || id) + '.html' + (vs ? '?vs=' + vs : ''); }   // a hospital's own page
   function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
   function pct(v, k){ return v == null ? 'n/a' : (v * 100).toFixed(k == null ? 1 : k) + '%'; }
   function sgn(v){ return v == null ? 'n/a' : (v >= 0 ? '+' : '−') + Math.abs(v * 100).toFixed(1) + '%'; }
@@ -122,7 +123,7 @@
     body.innerHTML = tabs + '<section><h2>Overview</h2><div class="pf-cols' + (two ? ' two' : '') + '">' + ps.map(function(p){ return '<div>' + (two ? '<h3>' + esc(p.name) + '</h3>' : '') + facts(p) + '</div>'; }).join('') + '</div></section>' +
       (!two && a.similar && a.similar.length ? '<section><h2>Similar hospitals</h2><p class="sub lead2">Same setting (' + esc((a.setting || '').toLowerCase()) + ') and closest in size; same ownership and county count as closer. Compare any of them side by side.</p><div class="hp-tbl"><table class="pf-sim"><thead><tr><th scope="col">Hospital</th><th scope="col">Beds</th><th scope="col">Operating margin, FY2023</th><th scope="col">Commercial price × Medicare</th><th scope="col"></th></tr></thead><tbody>' +
         '<tr class="me"><th scope="row">' + esc(a.name) + ' <span class="sub">(this hospital)</span></th><td>' + num(a.beds) + '</td><td>' + (a.annual['2023'] && a.annual['2023'].operating_margin != null ? '<span class="v ' + (a.annual['2023'].operating_margin < 0 ? 'bad' : 'good') + '">' + sgn(a.annual['2023'].operating_margin) + '</span>' : '–') + '</td><td>' + (a.price && a.price.ip_x != null ? a.price.ip_x.toFixed(2) + 'x' : '–') + '</td><td></td></tr>' +
-        a.similar.map(function(r){ return '<tr><th scope="row"><a href="?id=' + r[0] + '">' + esc(r[1]) + '</a><span class="sub" style="display:block">' + esc(r[2]) + ', ' + esc(r[3]) + ' County</span></th><td>' + num(r[4]) + '</td><td>' + (r[5] != null ? '<span class="v ' + (r[5] < 0 ? 'bad' : 'good') + '">' + sgn(r[5]) + '</span>' : '–') + '</td><td>' + (r[6] != null ? r[6].toFixed(2) + 'x' : '–') + '</td><td><a class="btn ghost sm" href="?id=' + a.id + '&amp;vs=' + r[0] + '">Compare</a></td></tr>'; }).join('') + '</tbody></table></div></section>' : '') +
+        a.similar.map(function(r){ return '<tr><th scope="row"><a href="' + HREF(r[0]) + '">' + esc(r[1]) + '</a><span class="sub" style="display:block">' + esc(r[2]) + ', ' + esc(r[3]) + ' County</span></th><td>' + num(r[4]) + '</td><td>' + (r[5] != null ? '<span class="v ' + (r[5] < 0 ? 'bad' : 'good') + '">' + sgn(r[5]) + '</span>' : '–') + '</td><td>' + (r[6] != null ? r[6].toFixed(2) + 'x' : '–') + '</td><td><a class="btn ghost sm" href="' + HREF(a.id, r[0]) + '">Compare</a></td></tr>'; }).join('') + '</tbody></table></div></section>' : '') +
       '<section><h2>Key figures, FY' + y + '</h2><p class="sub lead2">Latest full fiscal year. State median: ' + PEERS.n_cohort + ' general-acute hospitals.</p>' + key + '<p class="v-key"><span><i class="good"></i>Better than the state median</span><span><i class="bad"></i>Worse</span><span>Uncolored: no better or worse, such as payer shares or size</span></p></section>' +
       '<section><h2>Operating margin since FY' + PEERS.years[0] + '</h2>' + chart(ps) + '<p class="sub">*FY2024 is preliminary. Points beyond ±60% are drawn at the edge; hover for the value.</p></section>' +
       '<section><h2>Who pays</h2><p class="sub lead2">Share of gross charges by payer, FY2023.</p>' + ps.map(function(p){ return (two ? '<h3 class="pf-h3">' + esc(p.name) + '</h3>' : '') + payer(p); }).join('') + '</section>' +
@@ -138,7 +139,7 @@
   }
 
   function load(){
-    var p = new URLSearchParams(location.search), id = p.get('id'), b = p.get('vs');
+    var p = new URLSearchParams(location.search), id = window.HPW_ID || p.get('id'), b = p.get('vs');
     document.getElementById('pf-vs-wrap').hidden = !id;
     if (!id) { body.innerHTML = ''; return; }
     var row = IDX.filter(function(r){ return r[0] === id; })[0];
@@ -149,24 +150,25 @@
     Promise.all([get('data/profiles/' + id + '.json')].concat(vrow ? [get('data/profiles/' + b + '.json')] : [])).then(render, function(){ body.innerHTML = '<p class="sub">The profile could not be loaded. Try again, or <a href="explorer.html">open the explorer</a>.</p>'; });
   }
 
-  function go(id, b){ var u = '?id=' + id + (b ? '&vs=' + b : ''); history.pushState(null, '', u); load(); window.scrollTo(0, 0); }
+  function go(id, b){ location.href = HREF(id, b); }
   function pick(input){ var r = byLabel[input.value.trim()]; if (r) return r[0];
     var t = input.value.trim().toLowerCase(), m = IDX.filter(function(r){ return (r[1] + ' ' + r[2]).toLowerCase().indexOf(t) > -1; }); return m.length === 1 ? m[0][0] : null; }
 
   q.addEventListener('change', function(){ var id = pick(q); if (id) { msg.textContent = ''; go(id); } else if (q.value.trim()) { showMatches(q.value); } });
-  vs.addEventListener('change', function(){ var b = pick(vs), id = new URLSearchParams(location.search).get('id'); if (b && id) go(id, b === id ? null : b); else if (!vs.value.trim() && id) go(id); });
+  vs.addEventListener('change', function(){ var b = pick(vs), id = window.HPW_ID || new URLSearchParams(location.search).get('id'); if (b && id) go(id, b === id ? null : b); else if (!vs.value.trim() && id) go(id); });
   document.getElementById('pf-form').addEventListener('submit', function(e){ e.preventDefault(); var id = pick(q); if (id) go(id); else showMatches(q.value); });
   function showMatches(t){
     t = t.trim().toLowerCase(); var m = IDX.filter(function(r){ return (r[1] + ' ' + r[2] + ' ' + r[3]).toLowerCase().indexOf(t) > -1; }); if (t) m = m.slice(0, 30);
     msg.textContent = !t ? 'All ' + m.length + ' hospitals, A to Z.' : m.length ? m.length + (m.length === 30 ? '+' : '') + ' matches.' : 'No hospital matches "' + t + '".';
-    document.getElementById('pf-pick').innerHTML = m.map(function(r){ return '<li><a href="?id=' + r[0] + '">' + esc(r[1]) + '</a> <span class="sub">' + esc(r[2]) + ', ' + esc(r[3]) + ' County' + (r[4] ? '' : ' · not general acute') + '</span></li>'; }).join('');
+    document.getElementById('pf-pick').innerHTML = m.map(function(r){ return '<li><a href="' + HREF(r[0]) + '">' + esc(r[1]) + '</a> <span class="sub">' + esc(r[2]) + ', ' + esc(r[3]) + ' County' + (r[4] ? '' : ' · not general acute') + '</span></li>'; }).join('');
   }
   window.addEventListener('popstate', load);
 
   Promise.all([get('data/profiles/list.json'), get('data/profiles/peers.json')]).then(function(r){
-    IDX = r[0]; PEERS = r[1];
+    IDX = r[0]; PEERS = r[1]; IDX.forEach(function(x){ SLUG[x[0]] = x[6]; });
+    var q0 = new URLSearchParams(location.search); if (!window.HPW_ID && q0.get('id') && SLUG[q0.get('id')]) { location.replace(HREF(q0.get('id'), q0.get('vs'))); return; }   // old ?id= links move to the hospital's page
     document.getElementById('pf-list').innerHTML = IDX.map(function(x){ byLabel[label(x)] = x; return '<option value="' + esc(label(x)) + '">'; }).join('');
-    if (!new URLSearchParams(location.search).get('id')) showMatches('');
+    if (!window.HPW_ID && !new URLSearchParams(location.search).get('id')) showMatches('');
     load();
   });
 })();
