@@ -186,10 +186,10 @@ def build(root, H, head, header, tail, write, EXN, r_ex, RESEARCH, BRIEFS):
         st = STORIES.get(t['slug'])
         story_btn = '<p class="theme-story">%s<a class="btn ghost" href="report-%s.html">Simple report</a></p>' % ('<a class="btn" href="%s">Read it as a story: %s</a>' % (st[0], H(st[1])) if st else '', t['slug'])
         subs = SUBS[t['slug']]
-        def plain(c): return re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', H(c))
+        def boldclaim(c): return re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', H(c))
         first = next(x for _, _, _, xs in subs for x in xs if x in EXN)
         lst = ''.join('<div class="ki-g" id="s-%s"><h3>%s</h3><ol>%s</ol></div>' % (sl, H(nm), ''.join(
-            '<li><button type="button" class="ki-i" data-x="%s" aria-controls="ki-panel" aria-pressed="%s">%s</button></li>' % (x, 'true' if x == first else 'false', plain(EXN[x]['claim'])) for x in xs if x in EXN))
+            '<li><button type="button" class="ki-i" data-x="%s" aria-controls="ki-panel" aria-pressed="%s">%s</button></li>' % (x, 'true' if x == first else 'false', boldclaim(EXN[x]['claim'])) for x in xs if x in EXN))
             for sl, nm, _, xs in subs)
         panel = ''.join(r_ex(EXN[x]).replace('<article class="ex"', '<article class="ex"%s' % ('' if x == first else ' hidden'), 1) for _, _, _, xs in subs for x in xs if x in EXN)
         subs_html = ('<section class="ki" aria-labelledby="t-ex"><div class="ki-head"><h2 id="t-ex">Key insights</h2><p class="sub">%d findings, one chart at a time. Pick a finding to see its chart and source. '
