@@ -1,9 +1,22 @@
 {
- "generated": "2026-11-28T18:53:51+00:00",
+ "generated": "2026-11-29T19:12:47+00:00",
  "queries": 109,
  "failed_queries": [],
- "count": 183,
+ "count": 184,
  "items": [
+  {
+   "id": "2535e9eb30f8",
+   "title": "Gov.-elect Xavier Becerra vows to protect health coverage as California braces for steep cuts",
+   "source": "The Mercury News",
+   "date": "2026-11-29",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQODVlQ2dwQXlLdmplMnliRk5qRzQwR1YxVEw4UWQyOEkyODFXRW1XMnFuVFhSQ3ZmY0w0MGtQZ1ZheEhsMEJENW96TDBFbEJSSk9xNUFsUDhuWlAyb1dGUTljc0dqNXUtb1FQZF9hZU9YdUlCSi15Vm1jZlVPd09RWE1BNHN2QQ?oc=5",
+   "place": "california",
+   "state": null,
+   "figure": null,
+   "found_via": "California",
+   "kind": "cost",
+   "tier": "metro"
+  },
   {
    "id": "b7fd922dab2e",
    "title": "Londonderry schools face $3.3M healthcare cost increase",
