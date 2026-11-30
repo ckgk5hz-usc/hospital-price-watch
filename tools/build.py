@@ -93,7 +93,7 @@ def ext(u): return ' target="_blank" rel="noopener"' if u.startswith('http') els
 # Site map: one list drives the top nav, the footer and the home-page directory. (label, page) or (group, [(page, label, what it shows)]).
 import themes_page
 SITE = [('Topics', [('theme-%s.html' % t['slug'], t['name'], t['q']) for t in themes_page.THEMES] + [('exhibits.html', 'All charts', 'Every chart on the site in one library, filtered by topic, with downloads')]),
-        ('Look up', [('hospital.html', 'Hospitals', "One hospital's finances, prices and quality, or two side by side"),
+        ('Look up', [('hospital.html', 'Hospitals', "Search by name or ZIP code: finances, prices and quality, or two side by side"),
                      ('hospital-prices.html', 'Hospital prices', 'What insurers and Medicare paid every hospital, in one sortable table'),
                      ('county.html', 'Counties and districts', 'Each of 58 counties, or each congressional district: hospitals, prices, premiums, closures'),
                      ('explorer.html', 'Data explorer', 'Chart, map and filter all 441 hospitals')]),

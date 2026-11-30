@@ -31,7 +31,10 @@ def ring_path(ring):
 
 def build(root, H, head, header, tail, write, HSLUG=None):
     J = lambda f: json.load(open(root + '/data/' + f))
-    hosp = J('hospitals.json'); hp = J('hospital_prices.json'); mat = J('maternity.json'); clo = J('closures.json')
+    hosp = J('hospitals.json'); LOCS = J('locations.json')['hospitals'] if os.path.exists(root + '/data/locations.json') else {}
+    for h in hosp['hospitals']:
+        if h['oshpd_id'] in LOCS: h['lat'], h['lon'] = LOCS[h['oshpd_id']]['lat'], LOCS[h['oshpd_id']]['lon']   # CDPH exact location over the city center
+    hp = J('hospital_prices.json'); mat = J('maternity.json'); clo = J('closures.json')
     dz = J('districts.json'); pop = J('county_pop.json'); geo = J('ca_counties.geojson')
     names = {r[0]: r[1] for r in J('profiles/list.json')}
     price = {h['id']: h for h in hp['hospitals'] if h.get('ip') is not None}

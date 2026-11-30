@@ -2,6 +2,10 @@
 import json
 Y = list(range(2012, 2025)); KEYS = ['operating_margin', 'uncompensated_care_rate', 'medical_discharge_share', 'natural_births']
 d = json.load(open('data/hospitals.json')); mat = json.load(open('data/maternity.json'))
+import os
+LOC = json.load(open('data/locations.json'))['hospitals'] if os.path.exists('data/locations.json') else {}
+for h in d['hospitals']:
+    if h['oshpd_id'] in LOC: h['lat'], h['lon'] = LOC[h['oshpd_id']]['lat'], LOC[h['oshpd_id']]['lon']   # CDPH exact location
 def series(h, k): return [h.get('annual', {}).get(str(y), {}).get(k) for y in Y]
 out = []
 for h in d['hospitals']:

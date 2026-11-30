@@ -40,8 +40,10 @@
   function stars(n){ return n ? '<span class="stars" aria-label="' + n + ' of 5 stars">' + '★'.repeat(n) + '<i>' + '★'.repeat(5 - n) + '</i></span>' : '<span class="na">no rating</span>'; }
 
   function facts(p){
-    var f = [['City', p.city + ', ' + (p.county || '') + ' County'], ['Ownership', p.ownership || 'n/a'], ['System', p.system || 'Independent or not reported'], ['Licensed beds', num(p.beds)],
+    var L = p.loc, f = [L ? ['Address', L.address + ', ' + L.city + ', CA ' + L.zip] : ['City', p.city + ', ' + (p.county || '') + ' County'], ['Ownership', p.ownership || 'n/a'], ['System', p.system || 'Independent or not reported'], ['Licensed beds', num(p.beds)],
              ['County', p.county ? '<a href="c/' + p.county.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '.html">' + esc(p.county) + ' County profile</a>' : 'n/a'], ['Setting', p.setting || 'n/a'], ['Safety-net (DSH)', p.safety_net == null ? 'n/a' : (p.safety_net ? 'Yes' : 'No')], ['CMS stars', p.price ? stars(p.price.stars) : '<span class="na">no rating</span>'], ['HCAI ID', p.id]];
+    if (L) f.splice(4, 0, ['Emergency department', L.er ? L.er + ' (state license)' : 'None licensed at this site']);
+    if (L && (L.trauma || L.trauma_ped)) f.splice(5, 0, ['Trauma center', [L.trauma && L.trauma + ' (adult)', L.trauma_ped && L.trauma_ped + ' (pediatric)'].filter(Boolean).join(', ')]);
     var flags = [];
     if (p.general_acute === false) flags.push('<span class="hc">Not a general-acute hospital</span> State medians below are for general-acute hospitals, so comparisons may not fit.');
     if (p.price && p.price.high_cost) flags.push('<span class="hc">OHCA high-cost hospital</span> Named by the state Office of Health Care Affordability as a high-cost hospital.');
@@ -120,7 +122,7 @@
       [].forEach.call(body.querySelectorAll('.co-views button'), function(x){ x.addEventListener('click', function(){ setView(x.dataset.v); }); });
       return;
     }
-    body.innerHTML = tabs + '<section><h2>Overview</h2><div class="pf-cols' + (two ? ' two' : '') + '">' + ps.map(function(p){ return '<div>' + (two ? '<h3>' + esc(p.name) + '</h3>' : '') + facts(p) + '</div>'; }).join('') + '</div></section>' +
+    body.innerHTML = tabs + '<section><h2>Overview</h2><div class="pf-cols' + (two ? ' two' : '') + '">' + ps.map(function(p){ return '<div>' + (two ? '<h3>' + esc(p.name) + '</h3>' : '') + facts(p) + '</div>'; }).join('') + '</div>' + (!two && a.nearby && a.nearby.length ? near(a) : '') + '</section>' +
       (!two && a.similar && a.similar.length ? '<section><h2>Similar hospitals</h2><p class="sub lead2">Same setting (' + esc((a.setting || '').toLowerCase()) + ') and closest in size; same ownership and county count as closer. Compare any of them side by side.</p><div class="hp-tbl"><table class="pf-sim"><thead><tr><th scope="col">Hospital</th><th scope="col">Beds</th><th scope="col">Operating margin, FY2023</th><th scope="col">Commercial price × Medicare</th><th scope="col"></th></tr></thead><tbody>' +
         '<tr class="me"><th scope="row">' + esc(a.name) + ' <span class="sub">(this hospital)</span></th><td>' + num(a.beds) + '</td><td>' + (a.annual['2023'] && a.annual['2023'].operating_margin != null ? '<span class="v ' + (a.annual['2023'].operating_margin < 0 ? 'bad' : 'good') + '">' + sgn(a.annual['2023'].operating_margin) + '</span>' : '–') + '</td><td>' + (a.price && a.price.ip_x != null ? a.price.ip_x.toFixed(2) + 'x' : '–') + '</td><td></td></tr>' +
         a.similar.map(function(r){ return '<tr><th scope="row"><a href="' + HREF(r[0]) + '">' + esc(r[1]) + '</a><span class="sub" style="display:block">' + esc(r[2]) + ', ' + esc(r[3]) + ' County</span></th><td>' + num(r[4]) + '</td><td>' + (r[5] != null ? '<span class="v ' + (r[5] < 0 ? 'bad' : 'good') + '">' + sgn(r[5]) + '</span>' : '–') + '</td><td>' + (r[6] != null ? r[6].toFixed(2) + 'x' : '–') + '</td><td><a class="btn ghost sm" href="' + HREF(a.id, r[0]) + '">Compare</a></td></tr>'; }).join('') + '</tbody></table></div></section>' : '') +
@@ -138,6 +140,32 @@
     });
   }
 
+  // nearest general-acute hospitals, straight-line distance between exact locations
+  function marg(v){ return v != null ? '<span class="v ' + (v < 0 ? 'bad' : 'good') + '">' + sgn(v) + '</span>' : '<span class="na">no FY2023 result</span>'; }
+  function near(a){
+    return '<h3 class="pf-h3">Nearest hospitals with an emergency department</h3><ol class="pf-near">' + a.nearby.map(function(r){
+      return '<li><a href="' + HREF(r[0]) + '">' + esc(r[1]) + '</a><span class="sub">' + esc(r[2]) + ' · ' + (r[3] < 0.05 ? 'same campus' : r[3].toFixed(1) + ' mi') + '</span><span class="pf-near-m">' + marg(r[4]) + '</span></li>'; }).join('') +
+      '</ol><p class="sub">Licensed by the state for emergency care at their own site; straight-line distance; FY2023 operating margin. <a href="' + HREF(a.id, a.nearby[0][0]) + '">Compare with the nearest</a> · <a href="hospital.html?zip=' + (a.loc ? a.loc.zip : '') + '">More near ZIP ' + (a.loc ? a.loc.zip : '') + '</a>.</p>';
+  }
+  // hospitals near a ZIP code: from the ZIP code's center (Census) to each hospital's licensed location (CDPH)
+  var ZIPS = null, ERW = {C: 'Comprehensive', B: 'Basic', S: 'Standby'};
+  function nearZip(z){
+    var go2 = function(){
+      var c = ZIPS[z];
+      if (!c) { msg.textContent = 'ZIP ' + z + ' is not in the Census list of California ZIP code areas (P.O. box-only ZIP codes are not). Try a nearby ZIP code or a city name.'; document.getElementById('pf-pick').innerHTML = ''; return; }
+      var R = Math.PI / 180, d = function(r){ var a = Math.sin((r[7] - c[0]) * R / 2), b = Math.sin((r[8] - c[1]) * R / 2); return 7917.6 * Math.asin(Math.sqrt(a * a + Math.cos(c[0] * R) * Math.cos(r[7] * R) * b * b)); };
+      var m = IDX.filter(function(r){ return r[9]; }).map(function(r){ return [d(r), r]; }).sort(function(x, y){ return x[0] - y[0]; }).slice(0, 10);
+      msg.innerHTML = 'The 10 hospitals with an emergency department closest to ZIP <b>' + z + '</b>, in straight-line miles from the ZIP code’s center. Driving distance is longer. In an emergency, call 911.';
+      var pk = document.getElementById('pf-pick'); pk.classList.add('near');
+      pk.innerHTML = m.map(function(x){ var r = x[1]; return '<li><a href="' + HREF(r[0]) + '">' + esc(r[1]) + '</a> <span class="sub">' + x[0].toFixed(1) + ' mi · ' + ERW[r[9]] + ' emergency · ' + esc(r[2]) + ', ' + esc(r[3]) + ' County</span></li>'; }).join('');
+      history.replaceState(null, '', '?zip=' + z);
+    };
+    if (ZIPS) return go2();
+    msg.textContent = 'Finding hospitals near ' + z + '…';
+    get('data/zip_points.json').then(function(r){ ZIPS = r.zips; go2(); }, function(){ msg.textContent = 'The ZIP code list could not be loaded. Search by name instead.'; });
+  }
+  function isZip(t){ return /^9\d{4}$/.test(t.trim()); }
+
   function load(){
     var p = new URLSearchParams(location.search), id = window.HPW_ID || p.get('id'), b = p.get('vs');
     document.getElementById('pf-vs-wrap').hidden = !id;
@@ -154,13 +182,14 @@
   function pick(input){ var r = byLabel[input.value.trim()]; if (r) return r[0];
     var t = input.value.trim().toLowerCase(), m = IDX.filter(function(r){ return (r[1] + ' ' + r[2]).toLowerCase().indexOf(t) > -1; }); return m.length === 1 ? m[0][0] : null; }
 
-  q.addEventListener('change', function(){ var id = pick(q); if (id) { msg.textContent = ''; go(id); } else if (q.value.trim()) { showMatches(q.value); } });
+  q.addEventListener('change', function(){ if (!window.HPW_ID && isZip(q.value)) return nearZip(q.value.trim()); var id = pick(q); if (id) { msg.textContent = ''; go(id); } else if (q.value.trim()) { showMatches(q.value); } });
   vs.addEventListener('change', function(){ var b = pick(vs), id = window.HPW_ID || new URLSearchParams(location.search).get('id'); if (b && id) go(id, b === id ? null : b); else if (!vs.value.trim() && id) go(id); });
-  document.getElementById('pf-form').addEventListener('submit', function(e){ e.preventDefault(); var id = pick(q); if (id) go(id); else showMatches(q.value); });
+  document.getElementById('pf-form').addEventListener('submit', function(e){ e.preventDefault(); if (isZip(q.value)) { if (window.HPW_ID) { location.href = 'hospital.html?zip=' + q.value.trim(); return; } return nearZip(q.value.trim()); } var id = pick(q); if (id) go(id); else showMatches(q.value); });
   function showMatches(t){
     t = t.trim().toLowerCase(); var m = IDX.filter(function(r){ return (r[1] + ' ' + r[2] + ' ' + r[3]).toLowerCase().indexOf(t) > -1; }); if (t) m = m.slice(0, 30);
     msg.textContent = !t ? 'All ' + m.length + ' hospitals, A to Z.' : m.length ? m.length + (m.length === 30 ? '+' : '') + ' matches.' : 'No hospital matches "' + t + '".';
-    document.getElementById('pf-pick').innerHTML = m.map(function(r){ return '<li><a href="' + HREF(r[0]) + '">' + esc(r[1]) + '</a> <span class="sub">' + esc(r[2]) + ', ' + esc(r[3]) + ' County' + (r[4] ? '' : ' · not general acute') + '</span></li>'; }).join('');
+    document.getElementById('pf-pick').classList.remove('near');
+    document.getElementById('pf-pick').innerHTML = m.map(function(r){ return '<li><a href="' + HREF(r[0]) + '">' + esc(r[1]) + '</a> <span class="sub">' + esc(r[2]) + ', ' + esc(r[3]) + ' County' + (r[4] ? '' : ' · not in the finance comparisons') + '</span></li>'; }).join('');
   }
   window.addEventListener('popstate', load);
 
@@ -168,7 +197,9 @@
     IDX = r[0]; PEERS = r[1]; IDX.forEach(function(x){ SLUG[x[0]] = x[6]; });
     var q0 = new URLSearchParams(location.search); if (!window.HPW_ID && q0.get('id') && SLUG[q0.get('id')]) { location.replace(HREF(q0.get('id'), q0.get('vs'))); return; }   // old ?id= links move to the hospital's page
     document.getElementById('pf-list').innerHTML = IDX.map(function(x){ byLabel[label(x)] = x; return '<option value="' + esc(label(x)) + '">'; }).join('');
-    if (!window.HPW_ID && !new URLSearchParams(location.search).get('id')) showMatches('');
+    var z0 = q0.get('zip');
+    if (!window.HPW_ID && z0 && isZip(z0)) { q.value = z0; nearZip(z0); }
+    else if (!window.HPW_ID && !q0.get('id')) showMatches('');
     load();
   });
 })();

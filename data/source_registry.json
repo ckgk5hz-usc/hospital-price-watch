@@ -37,6 +37,12 @@
     "url": "https://www.newyorkfed.org/microeconomics/hhdc",
     "use": "Household debt context",
     "limit": "From a credit-record panel; the U.S. line on this site is a computed weighted figure, marked as such."
+   },
+   {
+    "name": "U.S. Census Bureau, 2020 Gazetteer Files, ZIP Code Tabulation Areas",
+    "url": "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html",
+    "use": "The center point of each California ZIP code, for \"hospitals near a ZIP code\"",
+    "limit": "ZIP code areas approximate postal ZIP codes; P.O. box-only ZIP codes have no area."
    }
   ]
  },
@@ -68,10 +74,10 @@
     "limit": "Covers DMHC-regulated plans only."
    },
    {
-    "name": "California Department of Public Health, facility listing",
+    "name": "California Department of Public Health, facility locations and services",
     "url": "https://data.chhs.ca.gov/dataset/healthcare-facility-locations",
-    "use": "The exact link between state hospital IDs and CMS numbers",
-    "limit": "An administrative list: a hospital missing a CMS number shows no rating."
+    "use": "The link between state hospital IDs and CMS numbers; each hospital’s address, licensed emergency department and trauma level; distances in nearby lists",
+    "limit": "An administrative list: a hospital missing a CMS number shows no rating. Distances are straight lines, not driving routes."
    },
    {
     "name": "Covered California, Data and Research",

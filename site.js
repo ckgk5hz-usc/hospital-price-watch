@@ -93,8 +93,8 @@
     var q = inp.value.trim().toLowerCase(), words = q.split(/\s+/).filter(Boolean);
     if (!words.length) { out.innerHTML = '<p class="srch-empty">Try <button type="button" data-q="Kaiser">Kaiser</button> <button type="button" data-q="Fresno">Fresno</button> <button type="button" data-q="premium">premium</button> <button type="button" data-q="operating margin">operating margin</button> <button type="button" data-q="Medi-Cal">Medi-Cal</button></p>';
       [].forEach.call(out.querySelectorAll('[data-q]'), function(b){ b.onclick = function(){ inp.value = b.dataset.q; run(); inp.focus(); }; }); return; }
-    // a five-digit ZIP code goes straight to its congressional district (premium and money strain) on the districts page
-    if (/^9\d{4}$/.test(q)) { out.innerHTML = '<div class="srch-g"><h3>ZIP code</h3><a href="districts.html?zip=' + q + '" role="option"><b>ZIP ' + q + ': your congressional district</b><span>Its benchmark Marketplace premium, how many people fall short of a secure budget, and the counties and hospitals around it.</span></a></div>'; return; }
+    // a five-digit ZIP code: hospitals nearby, or its congressional district (premium and money strain)
+    if (/^9\d{4}$/.test(q)) { out.innerHTML = '<div class="srch-g"><h3>ZIP code</h3><a href="hospital.html?zip=' + q + '" role="option"><b>Hospitals near ' + q + '</b><span>The 10 closest hospitals with an emergency department, with their finances, prices and quality.</span></a><a href="districts.html?zip=' + q + '" role="option"><b>ZIP ' + q + ': your congressional district</b><span>Its benchmark Marketplace premium, how many people fall short of a secure budget, and the counties and hospitals around it.</span></a></div>'; return; }
     var hits = IDX.map(function(r){ var t = r[1].toLowerCase(), s = 0;
       for (var i = 0; i < words.length; i++) { var w = words[i]; if (r[4].indexOf(w) < 0) return null; s += t.indexOf(w) === 0 ? 6 : (t.indexOf(' ' + w) > -1 ? 4 : (t.indexOf(w) > -1 ? 3 : 1)); }
       return [s, r]; }).filter(Boolean).sort(function(a, b){ return b[0] - a[0]; });

@@ -71,6 +71,10 @@ Some figures come from published reports instead of data files: the KFF Employer
 
 Downloads are written to `data/downloads/`: `hospital_prices.csv` and `affordability_states.csv`. The "Try it with your own numbers" chapter on the story page runs only in the browser and stores nothing.
 
+### Hospitals near a ZIP code (`data/locations.json`, `data/zip_points.json`)
+
+`tools/data/build_locations.py` matches each HCAI hospital to the CDPH licensed facility locations file by the file's own `HCAI_ID` column (CMS number as a fallback), and reads the CDPH licensed services file for the emergency department level at the hospital's own site. ZIP code center points come from the Census 2020 Gazetteer (ZCTAs). The hospital page takes a ZIP code (`hospital.html?zip=93721`) and lists the 10 closest hospitals with a licensed emergency department; each profile shows its address, emergency department, trauma level and its five nearest emergency hospitals. Distances are straight lines. Kaiser hospitals are left out of the finance comparisons but included here. The affordability workflow refreshes the files; if a download fails the last good copy is kept and the run reports `LOCATIONS_STALE`.
+
 ### Source policy (`data/source_policy.json`, `sources.html`)
 
 Premium watch publishes a headline only when its publisher is named in `source_policy.json`. Everything else is logged to `data/premiums_excluded.json` for review; adding a publisher is a human decision. California coverage: `CA_SITES` in `fetch_premiums.py` searches 39 California publishers one by one, and seven more are read from their own feeds. `aliases` maps Google News names to one publisher name. Publishers in `california_only` count as California unless the headline names another state. Identical headlines at several publishers are listed once (official and research first). Headlines marked as opinion are dropped by rule; unmarked ones go in `blocked_titles`. The California tab also lists California cost, coverage and affordability stories (`kind: cost`, rules `ca_cost` / `ca_cost_exclude` in `taxonomy.json`); premium stories are `kind: premium`.

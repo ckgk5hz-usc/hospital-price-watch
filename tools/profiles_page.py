@@ -15,6 +15,7 @@ def build(root, H, head, header, tail, write):
     hosp = json.load(open(root + '/data/hospitals.json'))
     hp = json.load(open(root + '/data/hospital_prices.json'))
     mat = {m['oshpd_id']: m for m in json.load(open(root + '/data/maternity.json'))['items']}
+    LOC = json.load(open(root + '/data/locations.json'))['hospitals'] if os.path.exists(root + '/data/locations.json') else {}   # CDPH exact locations
     price = {h['id']: h for h in hp['hospitals']}
     ga = [h for h in hosp['hospitals'] if h['is_general_acute'] is not False]
     years = sorted({y for h in hosp['hospitals'] for y in h['annual']})
@@ -50,6 +51,20 @@ def build(root, H, head, header, tail, write):
             p = price.get(x['oshpd_id']) or {}
             out.append([x['oshpd_id'], pretty(p['name']) if p else pretty(x['name']), x['city'].title(), x['county'], x['licensed_beds'], m23(x), p.get('ip_x')])
         return out
+    # nearest general-acute hospitals by straight-line distance between exact locations (CDPH)
+    def miles(a, b):
+        la1, lo1, la2, lo2 = map(math.radians, (a['lat'], a['lon'], b['lat'], b['lon']))
+        return 3958.8 * 2 * math.asin(math.sqrt(math.sin((la2 - la1) / 2) ** 2 + math.cos(la1) * math.cos(la2) * math.sin((lo2 - lo1) / 2) ** 2))
+    near_pool = [x for x in hosp['hospitals'] if LOC.get(x['oshpd_id'], {}).get('er')]   # licensed emergency department at the hospital (CDPH); includes Kaiser
+    def nearby(h):
+        me = LOC.get(h['oshpd_id'])
+        if not me:
+            return []
+        out = []
+        for d, x in sorted(((miles(me, LOC[x['oshpd_id']]), x) for x in near_pool if x['oshpd_id'] != h['oshpd_id']), key=lambda t: t[0])[:5]:
+            p = price.get(x['oshpd_id']) or {}
+            out.append([x['oshpd_id'], pretty(p['name']) if p else pretty(x['name']), x['city'].title(), round(d, 1), m23(x), LOC[x['oshpd_id']]['er']])
+        return out
     def slugify(x): return re.sub(r'[^a-z0-9]+', '-', x.lower()).strip('-')
     SLUG, seen = {}, set()
     for h in sorted(hosp['hospitals'], key=lambda h: h['oshpd_id']):
@@ -70,10 +85,11 @@ def build(root, H, head, header, tail, write):
                 'setting': sg.get('setting'), 'payer_mix_2023': h.get('payer_mix'), 'low_income_share': h.get('low_income_share'),
                 'annual': {y: {f: a.get(f) for f in FIELDS} for y, a in sorted(h['annual'].items())},
                 'price': {k: p.get(k) for k in ('period_end', 'ip', 'ip_mcr', 'ip_x', 'stays', 'op', 'op_mcr', 'op_x', 'visits', 'ccn', 'cah', 'stars', 'ip_odd', 'op_odd', 'high_cost')} if p else None,
-                'maternity': mat.get(i), 'similar': similar(h)}
+                'maternity': mat.get(i), 'similar': similar(h), 'nearby': nearby(h),
+                'loc': {k: LOC[i][k] for k in ('address', 'city', 'zip', 'trauma', 'trauma_ped', 'er')} if i in LOC else None}
         json.dump(prof, open('%s/%s.json' % (d, i), 'w'), separators=(',', ':'), allow_nan=False)
         last = max(h['annual']) if h['annual'] else None
-        index.append([i, name, prof['city'], h['county'] or '', 1 if h['is_general_acute'] is not False else 0, last, SLUG[i]])
+        index.append([i, name, prof['city'], h['county'] or '', 1 if h['is_general_acute'] is not False else 0, last, SLUG[i]] + ([LOC[i]['lat'], LOC[i]['lon'], LOC[i]['er'][0]] if LOC.get(i, {}).get('er') else [None, None, None]))
         profs.append(prof)
     keep = {x[0] for x in index}
     for f in os.listdir(d):
@@ -89,7 +105,7 @@ def build(root, H, head, header, tail, write):
 <p class="lede" id="hp-sub">Finances, prices and quality for each California hospital, from its own filings with the state, next to the state median.</p></div></div>
 <div class="wrap hp" id="hp-root">
 <section aria-labelledby="pf-find"><h2 id="pf-find" class="sr">Find a hospital</h2>
-<form class="hp-tools" id="pf-form" role="search"><label>Hospital name or city<input id="pf-q" list="pf-list" autocomplete="off" placeholder="e.g. Cedars-Sinai, Fresno"></label><datalist id="pf-list"></datalist>
+<form class="hp-tools" id="pf-form" role="search"><label>Hospital name, city or ZIP code<input id="pf-q" list="pf-list" autocomplete="off" placeholder="e.g. Cedars-Sinai, Fresno, 90033"></label><datalist id="pf-list"></datalist>
 <label id="pf-vs-wrap" hidden>Compare with<input id="pf-vs" list="pf-list" autocomplete="off" placeholder="Another hospital"></label>
 <p class="sub" id="pf-msg" aria-live="polite"></p></form>
 <ul class="pf-pick" id="pf-pick"></ul></section>
@@ -100,6 +116,7 @@ def build(root, H, head, header, tail, write):
 <li><b>State median</b> is the middle hospital among general-acute hospitals with data that year (the explorer's default group), so a few outliers do not move it.</li>
 <li><b>Payer mix</b> is each payer's share of gross charges, not of payments; charges are list prices that few payers pay in full.</li>
 <li><b>Prices</b> are what commercial insurers and Medicare actually paid per case-mix adjusted stay and per adjusted outpatient visit, from HCAI's Hospital Measurement dataset; shown only for hospitals with at least 100 commercial stays or 1,000 visits. <b>Stars</b> are the CMS Overall Hospital Quality Star Rating.</li>
+<li><b>Address, emergency department and trauma level</b> come from the California Department of Public Health's licensed facility locations and services. Nearby lists include only hospitals licensed for emergency care at their own site (comprehensive, basic or standby), Kaiser hospitals included. Distances are straight lines between exact locations, or from the center of a ZIP code, so driving distances are longer.</li>
 <li><b>Not shown:</b> days of cash on hand. Systems sweep cash to the parent, so a facility's own figure is misleading.</li>
 </ul><p class="sub">Every hospital's figures can be downloaded from its profile. Profiles are rebuilt whenever the underlying data are refreshed.</p></section>
 </div></main>
@@ -123,12 +140,16 @@ def build(root, H, head, header, tail, write):
         f = 'h/%s.html' % SLUG[x['id']]
         a23 = (x['annual'].get('2023') or {}); m = a23.get('operating_margin'); pr = x['price'] or {}
         where = '%s, %s County' % (x['city'], x['county']) if x['county'] else x['city']
-        facts = [('Location', where), ('Ownership', x['ownership'] or 'Not reported'), ('System', x['system'] or 'Independent or not reported'), ('Licensed beds', format(x['beds'] or 0, ','))]
+        lc = x.get('loc') or {}
+        facts = [('Address', '%s, %s, CA %s' % (lc['address'], lc['city'], lc['zip'])) if lc else ('Location', where), ('County', '%s County' % x['county'] if x['county'] else 'Not reported'), ('Ownership', x['ownership'] or 'Not reported'), ('System', x['system'] or 'Independent or not reported'), ('Licensed beds', format(x['beds'] or 0, ','))]
         if m is not None: facts.append(('Operating margin, FY2023', '%s (state median %s)' % (sg(m), sg(med))))
         if pr.get('ip') is not None: facts.append(('Commercial payment per adjusted stay', '$%s, %s times what Medicare paid' % (format(round(pr['ip']), ','), '%.2f' % pr['ip_x'] if pr.get('ip_x') is not None else 'n/a')))
+        if lc: facts.append(('Emergency department', '%s (state license)' % lc['er'] if lc.get('er') else 'None licensed at this site'))
+        if lc.get('trauma') or lc.get('trauma_ped'): facts.append(('Trauma center', ', '.join(b for b in (lc.get('trauma') and lc['trauma'] + ' (adult)', lc.get('trauma_ped') and lc['trauma_ped'] + ' (pediatric)') if b)))
         if pr.get('stars'): facts.append(('CMS overall quality rating', '%d of 5 stars' % pr['stars']))
         if x.get('maternity'): facts.append(('Births', 'Reported natural births fell to zero from FY%d' % x['maternity']['first_year_zero']))
-        summary = '<section><h2>Key figures</h2><dl class="pf-facts">%s</dl><p class="sub">Loading the full profile: margins since 2012, payer mix, prices and similar hospitals.</p></section>' % ''.join('<div><dt>%s</dt><dd>%s</dd></div>' % (H(k), H(v)) for k, v in facts)
+        summary = '<section><h2>Key figures</h2><dl class="pf-facts">%s</dl>%s<p class="sub">Loading the full profile: margins since 2012, payer mix, prices and similar hospitals.</p></section>' % (''.join('<div><dt>%s</dt><dd>%s</dd></div>' % (H(k), H(v)) for k, v in facts),
+            '<h3>Nearest hospitals with an emergency department</h3><ul class="co-static">%s</ul>' % ''.join('<li><a href="h/%s.html">%s</a> <span>%s, %s</span></li>' % (SLUG[n[0]], H(n[1]), H(n[2]), 'same campus' if n[3] < .05 else '%.1f miles' % n[3]) for n in x['nearby']) if x.get('nearby') else '')
         sub = '%s. %s%s.' % (where, x['ownership'] or 'Hospital', ', part of ' + x['system'] if x['system'] else '')
         body = (main.replace('<h1 id="hp-name">Hospital profiles</h1>', '<h1 id="hp-name">%s</h1>' % H(x['name']))
                     .replace(main[main.index('<p class="lede" id="hp-sub">'):main.index('</p>', main.index('<p class="lede" id="hp-sub">')) + 4], '<p class="lede" id="hp-sub">%s</p>' % H(sub))
@@ -136,7 +157,8 @@ def build(root, H, head, header, tail, write):
         bits = [('FY2023 operating margin %s (state median %s)' % (sg(m), sg(med))) if m is not None else '', ('commercial insurers paid $%s per stay, %.2fx Medicare' % (format(round(pr['ip']), ','), pr['ip_x'])) if pr.get('ip') is not None and pr.get('ip_x') is not None else '', ('%d CMS stars' % pr['stars']) if pr.get('stars') else '']
         desc = '%s in %s: %s. Finances, prices and quality from state filings.' % (x['name'], where, '; '.join(b for b in bits if b) or 'finances and payer mix since 2012')
         ld = {'@context': 'https://schema.org', '@type': 'Hospital', 'name': x['name'], 'url': seo.BASE + f,
-              'address': {'@type': 'PostalAddress', 'addressLocality': x['city'], 'addressRegion': 'CA', 'addressCountry': 'US'}}
+              'address': dict({'@type': 'PostalAddress', 'addressLocality': x['city'], 'addressRegion': 'CA', 'addressCountry': 'US'}, **({'streetAddress': lc['address'], 'postalCode': lc['zip']} if lc else {}))}
+        if x['id'] in LOC: ld['geo'] = {'@type': 'GeoCoordinates', 'latitude': LOC[x['id']]['lat'], 'longitude': LOC[x['id']]['lon']}
         seo.EXTRA[f] = ([('Look up', 'index.html#lookup'), ('Hospitals', 'hospital.html')], x['name'])
         nxt = []
         if x['county']: nxt.append(('c/%s.html' % cslug(x['county']), '%s County' % x['county'], 'Every hospital in the county, next to the state'))
