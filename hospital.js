@@ -9,7 +9,8 @@
   function bigMoney(v){ if (v == null) return 'n/a'; var a = Math.abs(v), s = v < 0 ? '−$' : '$'; return a >= 1e9 ? s + (a / 1e9).toFixed(2) + 'B' : a >= 1e6 ? s + (a / 1e6).toFixed(1) + 'M' : s + Math.round(a).toLocaleString('en-US'); }
   function num(v){ return v == null ? 'n/a' : Math.round(v).toLocaleString('en-US'); }
   function label(r){ return r[1] + ' — ' + r[2]; }
-  function get(u){ return fetch(u).then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); }); }
+  var DV = (document.getElementById('hp-root') || {dataset: {}}).dataset.v;   // data version stamp from the page
+  function get(u){ return fetch(u + (DV ? '?v=' + DV : '')).then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); }); }
   function lastFull(p){ var ys = Object.keys(p.annual).filter(function(y){ return y !== '2024' && p.annual[y].operating_margin != null; }); return ys.length ? ys[ys.length - 1] : Object.keys(p.annual).pop(); }
 
   // one axis, one unit: operating margin by year for each hospital and the state median

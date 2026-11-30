@@ -97,13 +97,18 @@ def build(root, H, head, header, tail, write):
             os.remove(os.path.join(d, f))
     json.dump(sorted(index, key=lambda x: x[1]), open(d + '/list.json', 'w'), separators=(',', ':'))
     json.dump(peers, open(d + '/peers.json', 'w'), separators=(',', ':'), allow_nan=False)
+    # one version stamp for every data file the page reads, so a browser never mixes a new page with old cached data
+    hv = hashlib.sha1()
+    for f in sorted(os.listdir(d)) + ['../zip_points.json']:
+        if f.endswith('.json') and os.path.exists(os.path.join(d, f)): hv.update(open(os.path.join(d, f), 'rb').read())
+    dv = hv.hexdigest()[:10]
 
     out = head('Hospital profiles: finances, prices and quality for each California hospital | Hospital Price Watch',
                'A profile of each California hospital: operating margin since 2012, payer mix, free care, commercial prices against Medicare and the CMS star rating, compared with the state median and with any other hospital.',
                'hospital.html', '<link rel="stylesheet" href="hospital-prices.css">\n<link rel="stylesheet" href="hospital.css?v=%s">\n<link rel="stylesheet" href="report.css">\n' % ver('hospital.css')) + header('hospital.html')
     out += '''<main id="main"><div class="page-head"><div class="wrap"><h1 id="hp-name">Hospital profiles</h1>
 <p class="lede" id="hp-sub">Finances, prices and quality for each California hospital, from its own filings with the state, next to the state median.</p></div></div>
-<div class="wrap hp" id="hp-root">
+<div class="wrap hp" id="hp-root" data-v="%s">
 <section aria-labelledby="pf-find"><h2 id="pf-find" class="sr">Find a hospital</h2>
 <form class="hp-tools" id="pf-form" role="search"><label>Hospital name, city or ZIP code<input id="pf-q" list="pf-list" autocomplete="off" placeholder="e.g. Cedars-Sinai, Fresno, 90033"></label><datalist id="pf-list"></datalist>
 <label id="pf-vs-wrap" hidden>Compare with<input id="pf-vs" list="pf-list" autocomplete="off" placeholder="Another hospital"></label>
@@ -120,7 +125,7 @@ def build(root, H, head, header, tail, write):
 <li><b>Not shown:</b> days of cash on hand. Systems sweep cash to the parent, so a facility's own figure is misleading.</li>
 </ul><p class="sub">Every hospital's figures can be downloaded from its profile. Profiles are rebuilt whenever the underlying data are refreshed.</p></section>
 </div></main>
-'''
+''' % dv
     write('hospital.html', out + tail('<script src="hospital.js?v=%s"></script>\n' % ver('hospital.js')))
 
     # ---- one page per hospital at h/<name>.html: its own title, description and key numbers in the page itself,
