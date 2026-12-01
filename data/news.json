@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T19:12:40+00:00",
+ "generated": "2026-12-01T00:02:35+00:00",
  "mode": "rules-only (no ANTHROPIC_API_KEY)",
  "model": null,
  "feeds": [
@@ -31,9 +31,9 @@
    "id": "fierce",
    "name": "Fierce Healthcare",
    "url": "https://www.fiercehealthcare.com/rss/xml",
-   "ok": true,
-   "items": 25,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "id": "stat",
@@ -124,8 +124,211 @@
    "error": null
   }
  ],
- "count": 308,
+ "count": 318,
  "items": [
+  {
+   "id": "927133cc4565",
+   "title": "The Regulation of Private Health Insurance",
+   "url": "https://www.kff.org/patient-consumer-protections/health-policy-101-the-regulation-of-private-health-insurance/",
+   "source": "KFF",
+   "date": "2026-11-30",
+   "summary": "This Health Policy 101 chapter explores the complex landscape of private health insurance regulation in the United States, detailing the interplay between state and federal regulations that shape access, affordability, and the adequacy of private health coverage. It focuses on key laws such as the…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance"
+   ],
+   "subtopics": [
+    "insurance/coverage-insurers"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-01T00:02:35+00:00"
+  },
+  {
+   "id": "aeed936cce18",
+   "title": "Health Care Costs and Affordability",
+   "url": "https://www.kff.org/health-costs/health-policy-101-health-care-costs-and-affordability/",
+   "source": "KFF",
+   "date": "2026-11-30",
+   "summary": "This Health Policy 101 chapter explores trends in health care costs in the U.S. and the factors that contribute to this spending. It also examines how health care spending varies across the population, the impact of costs on care affordability and individuals' overall financial vulnerability.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "prices"
+   ],
+   "subtopics": [
+    "prices/affordability-spending"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-01T00:02:35+00:00"
+  },
+  {
+   "id": "279ec2f5c87a",
+   "title": "The Uninsured Population and Health Coverage",
+   "url": "https://www.kff.org/uninsured/health-policy-101-the-uninsured-population-and-health-coverage/",
+   "source": "KFF",
+   "date": "2026-11-30",
+   "summary": "This Health Policy 101 chapter examines the share of the United States population who are uninsured, highlighting their demographics and the challenges they face because of the lack of coverage. Economic conditions, federal and state policy decisions, and major health crises like the COVID-19…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance"
+   ],
+   "subtopics": [
+    "insurance/coverage-insurers"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-01T00:02:35+00:00"
+  },
+  {
+   "id": "925cb87517ee",
+   "title": "Medicaid 101",
+   "url": "https://www.kff.org/medicaid/health-policy-101-medicaid/",
+   "source": "KFF",
+   "date": "2026-11-30",
+   "summary": "This Health Policy 101 chapter explores Medicaid, the primary U.S. program providing comprehensive coverage of health care and long-term care to about 81 million low-income people. Originating in 1965 and expanding with the Affordable Care Act, the chapter reviews Medicaid's evolution, including…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "access",
+    "prices",
+    "insurance"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts",
+    "prices/affordability-spending",
+    "insurance/marketplace-premiums"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-01T00:02:35+00:00"
+  },
+  {
+   "id": "0ae8b6a7a023",
+   "title": "The Affordable Care Act 101",
+   "url": "https://www.kff.org/affordable-care-act/health-policy-101-the-affordable-care-act/",
+   "source": "KFF",
+   "date": "2026-11-30",
+   "summary": "This Health Policy 101 chapter provides an overview of the Affordable Care Act (ACA), a major reform of the U.S. health care system aimed at reducing high uninsured rates and alleviating issues like high out-of-pocket costs and coverage exclusions for preexisting conditions. The ACA significantly…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "prices",
+    "insurance",
+    "access"
+   ],
+   "subtopics": [
+    "prices/affordability-spending",
+    "insurance/marketplace-premiums",
+    "access/charity-medical-debt"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-01T00:02:35+00:00"
+  },
+  {
+   "id": "dca91ab72ff5",
+   "title": "UHS to sell South Carolina hospital to Piedmont for $500M",
+   "url": "https://www.healthcaredive.com/news/uhs-to-sell-south-carolina-hospital-to-piedmont-for-500m/875867/",
+   "source": "Healthcare Dive",
+   "date": "2026-11-30",
+   "summary": "UHS is offloading its only acute care hospital in the Palmetto State as the health system bets on shedding isolated markets ahead of Medicaid funding cuts.",
+   "place": "state",
+   "state": "South Carolina",
+   "topics": [
+    "markets",
+    "access"
+   ],
+   "subtopics": [
+    "markets/mergers",
+    "access/medicaid-cuts"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-01T00:02:35+00:00"
+  },
+  {
+   "id": "0517cdcadbfe",
+   "title": "STAT+: Medicare Advantage threats, and ‘shocking’ employer costs",
+   "url": "https://www.statnews.com/2026/11/30/medicare-advantage-2027-outlook-unitedhealth-optum-new-york-clinics/?utm_campaign=rss",
+   "source": "STAT",
+   "date": "2026-11-30",
+   "summary": "A Medicare Advantage vibe check, and UnitedHealth faces questions about clinic plans.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance"
+   ],
+   "subtopics": [
+    "insurance/medicare-advantage",
+    "insurance/employer-coverage"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-01T00:02:35+00:00"
+  },
+  {
+   "id": "5db1cb2ab1f0",
+   "title": "STAT+: From slashed quality scores to ‘Medicare for All,’ Medicare Advantage faces regulatory tidal wave",
+   "url": "https://www.statnews.com/2026/11/30/medicare-advantage-2027-forecast-audits-cuts-political-pressure/?utm_campaign=rss",
+   "source": "STAT",
+   "date": "2026-11-30",
+   "summary": "The Medicare Advantage industry is staring down a future that could cut tens of billions of dollars annually from budgets.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance"
+   ],
+   "subtopics": [
+    "insurance/medicare-advantage"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-01T00:02:35+00:00"
+  },
+  {
+   "id": "a788795cc1c8",
+   "title": "Temple Health, UnitedHealthcare reach Medicaid contract after nearly 4-year split",
+   "url": "https://www.beckershospitalreview.com/finance/temple-health-unitedhealthcare-reach-medicaid-contract-after-nearly-4-year-split/",
+   "source": "Becker's Hospital Review",
+   "date": "2026-11-30",
+   "summary": "Philadelphia-based Temple Health has reached a multiyear agreement with UnitedHealthcare covering people enrolled in UnitedHealthcare Community Plan of Pennsylvania’s Medicaid and CHIP plans, effective Dec. 1, according to a joint Nov. 30 news release. The deal returns Temple University Hospital…",
+   "place": "state",
+   "state": "Pennsylvania",
+   "topics": [
+    "access",
+    "insurance"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts",
+    "insurance/insurer-performance"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-01T00:02:35+00:00"
+  },
+  {
+   "id": "01c782b9cfc3",
+   "title": "New Jersey board to weigh disputed hospital closure",
+   "url": "https://www.beckershospitalreview.com/finance/new-jersey-board-to-weigh-disputed-hospital-closure/",
+   "source": "Becker's Hospital Review",
+   "date": "2026-11-30",
+   "summary": "The New Jersey State Health Planning Board will meet Dec. 3 to consider an application to close Heights University Hospital in Jersey City, the Jersey Vindicator reported Nov. 30. Operator Hudson Regional Health maintains it withdrew the application in April and that the board’s action is…",
+   "place": "state",
+   "state": "New Jersey",
+   "topics": [
+    "access"
+   ],
+   "subtopics": [
+    "access/closures-service-cuts"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-01T00:02:35+00:00"
+  },
   {
    "id": "caccca95b105",
    "title": "STAT+: The grueling struggle to find a primary care doctor in the ‘medical capital’ of America",
