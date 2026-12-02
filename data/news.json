@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T00:02:35+00:00",
+ "generated": "2026-12-02T08:55:56+00:00",
  "mode": "rules-only (no ANTHROPIC_API_KEY)",
  "model": null,
  "feeds": [
@@ -31,9 +31,9 @@
    "id": "fierce",
    "name": "Fierce Healthcare",
    "url": "https://www.fiercehealthcare.com/rss/xml",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "items": 25,
+   "error": null
   },
   {
    "id": "stat",
@@ -124,8 +124,175 @@
    "error": null
   }
  ],
- "count": 318,
+ "count": 326,
  "items": [
+  {
+   "id": "1218268852ae",
+   "title": "The Calculated Risk of Going Without Health Insurance",
+   "url": "https://kffhealthnews.org/insurance/healthq-cost-vs-risk-of-going-without-health-insurance/",
+   "source": "KFF Health News",
+   "date": "2026-12-01",
+   "summary": "Weighing the cost of health coverage against the risk of going without it? Here’s what to consider before making that call.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance",
+    "prices"
+   ],
+   "subtopics": [
+    "insurance/coverage-insurers",
+    "prices/commercial-rates"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-02T08:55:56+00:00"
+  },
+  {
+   "id": "41096f6c86a5",
+   "title": "Medicare Advantage 2027 Spotlight: A First Look at Plan Premiums, Benefits, and Out-of-Pocket Limits",
+   "url": "https://www.kff.org/medicare/medicare-advantage-2027-spotlight-a-first-look-at-plan-premiums-benefits-and-out-of-pocket-limits/",
+   "source": "KFF",
+   "date": "2026-12-01",
+   "summary": "This brief provides an overview of premiums, supplemental benefits, and out-of-pocket limits in Medicare Advantage plans that are available for 2027 and key trends over time.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance"
+   ],
+   "subtopics": [
+    "insurance/medicare-advantage",
+    "insurance/employer-coverage",
+    "insurance/coverage-insurers"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-02T08:55:56+00:00"
+  },
+  {
+   "id": "95d7cde12723",
+   "title": "States’ Management of Medicaid Home Care Spending in 2026",
+   "url": "https://www.kff.org/medicaid/states-management-of-medicaid-home-care-spending-in-2026/",
+   "source": "KFF",
+   "date": "2026-12-01",
+   "summary": "This issue brief examines the mechanisms states currently use to limit Medicaid home care spending—such as capping enrollment, limiting covered services, or restricting payment rates—and what states are planning for FY 2027. Nearly all responding states (46 of 49) limit home care waiver enrollment…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "access",
+    "policy"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts",
+    "policy/state-policy"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-02T08:55:56+00:00"
+  },
+  {
+   "id": "373c4d86ff2b",
+   "title": "Medicaid Home Care (HCBS) in 2026",
+   "url": "https://www.kff.org/medicaid/medicaid-home-care-hcbs-in-2026/",
+   "source": "KFF",
+   "date": "2026-12-01",
+   "summary": "Using data from KFF's 2026 survey of state Medicaid home care programs, this brief describes how home care (HCBS) works, who qualifies, what services states cover, and how states deliver these services.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "access"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts",
+    "access/behavioral-health-access"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-02T08:55:56+00:00"
+  },
+  {
+   "id": "8f41edd9ca85",
+   "title": "Tenor Health’s Pennsylvania hospital turnaround ends in bankruptcy",
+   "url": "https://www.healthcaredive.com/news/tenors-pa-hospital-turnaround-ends-in-bankruptcy/875959/",
+   "source": "Healthcare Dive",
+   "date": "2026-12-01",
+   "summary": "The nonprofit acquired the shuttered Steward Health Care facility last year but couldn’t overcome inherited debt, missed bills and a license revocation.",
+   "place": "state",
+   "state": "Pennsylvania",
+   "topics": [
+    "finances",
+    "access",
+    "markets"
+   ],
+   "subtopics": [
+    "finances/distress-layoffs",
+    "access/closures-service-cuts",
+    "markets/mergers"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-02T08:55:56+00:00"
+  },
+  {
+   "id": "5df60b6aac19",
+   "title": "HHS OIG: Hospitals likely taking advantage of Medicare's loose sepsis definition for higher payments",
+   "url": "https://www.fiercehealthcare.com/providers/hhs-oig-hospitals-likely-taking-advantage-medicares-loose-sepsis-definition-higher",
+   "source": "Fierce Healthcare",
+   "date": "2026-12-01",
+   "summary": "A government review of inpatient sepsis stays billed to Medicare found $2.2 billion the program could have repurposed if it embraced a more precise, widely adopted definition of a sepsis diagnosis.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "policy"
+   ],
+   "subtopics": [
+    "policy/federal-rules"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-02T08:55:56+00:00"
+  },
+  {
+   "id": "97b75abeb9c3",
+   "title": "Florida hospital faces 6-month closure, 316 temporary layoffs",
+   "url": "https://www.beckershospitalreview.com/finance/florida-hospital-to-close-for-6-months-after-flooding-affecting-316-employees/",
+   "source": "Becker's Hospital Review",
+   "date": "2026-12-01",
+   "summary": "Melbourne, Fla.-based Sea Pines Rehabilitation Hospital will place 316 employees on temporary layoff after flooding forced the facility to close, according to a Nov. 30 WARN notice filed with the Florida Department of Commerce and shared with Becker’s. The 90-bed hospital operates as a joint…",
+   "place": "state",
+   "state": "Florida",
+   "topics": [
+    "finances",
+    "access"
+   ],
+   "subtopics": [
+    "finances/distress-layoffs",
+    "access/closures-service-cuts"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-02T08:55:56+00:00"
+  },
+  {
+   "id": "cb5362aece92",
+   "title": "New York safety-net hospital plans to move to new nonprofit, seeks partners amid turnaround",
+   "url": "https://www.beckershospitalreview.com/finance/new-york-safety-net-hospital-plans-to-move-to-new-nonprofit-seeks-partners-amid-turnaround/",
+   "source": "Becker's Hospital Review",
+   "date": "2026-12-01",
+   "summary": "Nassau Health Care Corp., the public safety-net operator of Nassau University Medical Center in East Meadow, N.Y., plans to move the hospital into a new nonprofit organization as part of a strategic plan released Dec. 1. Here are seven things to know: 1. Under the plan, the corporation’s hospital…",
+   "place": "state",
+   "state": "New York",
+   "topics": [
+    "finances",
+    "access"
+   ],
+   "subtopics": [
+    "finances/margins-profits",
+    "access/rural-safety-net"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-02T08:55:56+00:00"
+  },
   {
    "id": "927133cc4565",
    "title": "The Regulation of Private Health Insurance",
