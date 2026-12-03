@@ -151,3 +151,41 @@
     document.addEventListener('keydown', function(e){ if (e.key === 'Escape') pop.hidden = true; });
   });
 })();
+
+// chart cards: the card's button (or a #<chart id> link) opens its detail view, built from the card's <template>
+(function(){
+  var dlg = null, cur = null, last = null;
+  function make(){
+    dlg = document.createElement('dialog'); dlg.className = 'xsheet'; dlg.setAttribute('aria-labelledby', 'xs-h');
+    dlg.innerHTML = '<div class="xs-bar"><div class="xs-meta"></div><button type="button" class="xs-x" aria-label="Close"><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div><div class="xs-in"></div>';
+    document.body.appendChild(dlg);
+    dlg.querySelector('.xs-x').addEventListener('click', function(){ dlg.close(); });
+    dlg.addEventListener('click', function(e){ if (e.target === dlg) dlg.close(); });   // the dimmed area
+    dlg.addEventListener('close', function(){
+      document.documentElement.classList.remove('xs-lock');
+      if (cur && location.hash === '#' + cur) history.replaceState(null, '', location.pathname + location.search);
+      cur = null; if (last && document.contains(last)) last.focus();
+    });
+  }
+  function open(id){
+    var t = document.getElementById('x-' + id); if (!t) return false;
+    if (!dlg) make();
+    var f = t.content.cloneNode(true), m = f.querySelector('.sh-meta');
+    dlg.querySelector('.xs-meta').innerHTML = m ? m.innerHTML : ''; if (m) m.remove();
+    var inn = dlg.querySelector('.xs-in'); inn.innerHTML = ''; inn.appendChild(f);
+    var card = document.getElementById(id); if (card) dlg.style.setProperty('--tc', getComputedStyle(card).getPropertyValue('--tc'));
+    cur = id;
+    if (!dlg.open) { dlg.showModal(); document.documentElement.classList.add('xs-lock'); }
+    inn.scrollTop = 0; dlg.scrollTop = 0;
+    var h = inn.querySelector('.sh-h'); if (h) { h.id = 'xs-h'; h.setAttribute('tabindex', '-1'); h.focus({preventScroll: true}); }
+    if (location.hash !== '#' + id) history.replaceState(null, '', '#' + id);
+    return true;
+  }
+  document.addEventListener('click', function(e){
+    var b = e.target.closest && e.target.closest('[data-sheet]'); if (!b) return;
+    last = b; open(b.dataset.sheet);
+  });
+  function fromHash(){ var h = decodeURIComponent(location.hash.slice(1)); if (h && h !== cur && document.getElementById('x-' + h)) { last = document.querySelector('[data-sheet="' + h + '"]'); open(h); } }
+  window.addEventListener('hashchange', fromHash);
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fromHash); else fromHash();
+})();

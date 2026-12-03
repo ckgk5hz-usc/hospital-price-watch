@@ -117,3 +117,7 @@
 .ki-panel .claim:focus{outline:none}
 @media(max-width:900px){.ki-grid{grid-template-columns:1fr}.ki-panel{position:static;order:-1}}
 .ki-panel .tags{display:none}
+/* ---- Key insights: card columns grouped by sub-topic ---- */
+.ki .ki-g{margin-top:26px}
+.ki .ki-g h3{font-size:.95rem;margin-bottom:2px}
+.ki .ki-g>.sub{margin:0 0 12px;font-size:.88rem}

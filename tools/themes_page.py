@@ -186,15 +186,10 @@ def build(root, H, head, header, tail, write, EXN, r_ex, RESEARCH, BRIEFS):
         st = STORIES.get(t['slug'])
         story_btn = '<p class="theme-story">%s<a class="btn ghost" href="report-%s.html">Simple report</a></p>' % ('<a class="btn" href="%s">Read it as a story: %s</a>' % (st[0], H(st[1])) if st else '', t['slug'])
         subs = SUBS[t['slug']]
-        def boldclaim(c): return re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', H(c))
-        first = next(x for _, _, _, xs in subs for x in xs if x in EXN)
-        lst = ''.join('<div class="ki-g" id="s-%s"><h3>%s</h3><ol>%s</ol></div>' % (sl, H(nm), ''.join(
-            '<li><button type="button" class="ki-i" data-x="%s" aria-controls="ki-panel" aria-pressed="%s">%s</button></li>' % (x, 'true' if x == first else 'false', boldclaim(EXN[x]['claim'])) for x in xs if x in EXN))
-            for sl, nm, _, xs in subs)
-        panel = ''.join(r_ex(EXN[x]).replace('<article class="ex"', '<article class="ex"%s' % ('' if x == first else ' hidden'), 1) for _, _, _, xs in subs for x in xs if x in EXN)
-        subs_html = ('<section class="ki" aria-labelledby="t-ex"><div class="ki-head"><h2 id="t-ex">Key insights</h2><p class="sub">%d findings, one chart at a time. Pick a finding to see its chart and source. '
-                     '<a href="exhibits.html?theme=%s">All %s charts in the library</a></p></div><div class="ki-grid"><nav class="ki-list" aria-label="Findings">%s</nav>'
-                     '<div class="ki-panel" id="ki-panel" aria-live="polite">%s</div></div></section>') % (len(t['exhibits']), t['slug'], H(t['name'].lower()), lst, panel)
+        groups = ''.join('<div class="ki-g" id="s-%s"><h3>%s</h3><p class="sub">%s</p><div class="xgrid">%s</div></div>' % (
+            sl, H(nm), H(desc), ''.join(r_ex(EXN[x]) for x in xs if x in EXN)) for sl, nm, desc, xs in subs if any(x in EXN for x in xs))
+        subs_html = ('<section class="ki" aria-labelledby="t-ex"><div class="ki-head"><h2 id="t-ex">Key insights</h2><p class="sub">%d findings. Open any card for the data, what it means and related news. '
+                     '<a href="exhibits.html?theme=%s">All %s charts in the library</a></p></div>%s</section>') % (len(t['exhibits']), t['slug'], H(t['name'].lower()), groups)
         out = head('%s in California: %s | Hospital Price Watch' % (t['name'], SHORT[t['slug']]), t['intro'], f, '<link rel="stylesheet" href="themes.css">\n') + header(f)
         out += '''<main id="main" class="theme" style="--tc:%s"><div class="theme-head"><div class="wrap"><h1>%s</h1><p class="lede">%s</p><p class="theme-intro">%s</p>%s</div></div>
 <div class="wrap theme-body">
@@ -209,7 +204,7 @@ def build(root, H, head, header, tail, write, EXN, r_ex, RESEARCH, BRIEFS):
 <nav class="theme-others" aria-label="Other themes"><span>Other themes</span>%s</nav>
 </div></main>
 ''' % (t['color'], H(t['name']), H(t['q']), H(t['intro']), story_btn, keynums, tools, subs_html, nlist, t['slug'], H(t['name'].lower()), rlist, t['slug'], H(t['name'].lower()), olist, others)
-        write(f, out + tail('<script src="themes.js"></script>\n'))
+        write(f, out + tail())
 
 
 def tiles(H, EXN):

@@ -239,6 +239,8 @@ def tags(i):
              '<a class="chip ttag" style="--tc:%s" href="theme-%s.html"><b>%s</b></a>' % (c, ts, H(tn))) for ts, tn, ss, sn, c in i['tags']))
     return '<div class="tags"><span class="chip accent">%s</span>%s</div>' % (PLACES[i['place']], ''.join('<span class="chip">%s</span>' % TOPICS[t] for t in i['topics']))
 
+import cards
+cards.load(os.getcwd())
 KIND = {'computed': 'Computed from data', 'published': 'Published finding'}
 def r_ex(e):
     t, u = e['link']
@@ -248,9 +250,7 @@ def r_ex(e):
     plain = re.sub(r'\*\*', '', e['claim'])
     cite = 'Hospital Price Watch, "%s" Exhibit, %s. Source: %s %sexhibits.html#%s' % (plain, e['date'][:7], e['source'], BASE, e['id'])
     acts = '<div class="exacts"><a href="data/downloads/exhibits/%s.csv" download>Data (CSV)</a><button type="button" class="link-btn" data-copy="%sexhibits.html#%s">Copy link</button><button type="button" class="link-btn" data-copy="%s">Copy citation</button><button type="button" class="link-btn" data-copy="%s">Embed</button></div>' % (e['id'], BASE, e['id'], H(cite), H('<iframe src="%sembed/%s.html" title="%s" width="100%%" height="%d" style="border:0;max-width:640px" loading="lazy"></iframe>' % (BASE, e['id'], plain, embed_height(e))))
-    more = '<details class="exmore"><summary>Share and download</summary><div class="exmore-in"><p class="src-full">%s</p>%s%s</div></details>' % (H(e['source']), table, acts)
-    return '<article class="ex" id="%s" %s><div class="exkind %s">%s<span>Updated %s</span></div><h2 class="claim">%s</h2>%s<p class="src" title="%s">%s</p><div class="exbar"><a class="exlink" href="%s"%s>%s</a>%s</div>%s</article>' % (
-        e['id'], attrs(e), e['kind'], KIND[e['kind']], H(e['date']), bold(e['claim']), chart(e), H(e['source']), H(e['source']), H(u), ext(u), H(t), more, tags(e))
+    return cards.card(e, attrs(e), chart, ex_rows, table.replace('<details class="extable"><summary>Show the numbers</summary>', '').replace('</div></details>', '</div>'), acts, KIND[e['kind']], tags(e))
 
 def embed_height(e):
     kind, items = e['chart'][0], e['chart'][1]
