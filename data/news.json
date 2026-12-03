@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T08:55:56+00:00",
+ "generated": "2026-12-03T13:19:08+00:00",
  "mode": "rules-only (no ANTHROPIC_API_KEY)",
  "model": null,
  "feeds": [
@@ -124,8 +124,217 @@
    "error": null
   }
  ],
- "count": 326,
+ "count": 336,
  "items": [
+  {
+   "id": "5e576c609b07",
+   "title": "Rising health care costs are not affecting states equally",
+   "url": "https://www.statnews.com/2026/12/03/health-news-rising-health-care-costs-are-not-affecting-states-equally/?utm_campaign=rss",
+   "source": "STAT",
+   "date": "2026-12-03",
+   "summary": "Americans' likelihood to feel the strain of health costs varies dramatically by the state they live in, polling finds. That gap could widen with coming state policies.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance",
+    "prices"
+   ],
+   "subtopics": [
+    "insurance/premium-increases",
+    "prices/affordability-spending"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-03T13:19:08+00:00"
+  },
+  {
+   "id": "f695a51d4706",
+   "title": "STAT+: As Medicaid work requirements loom, states face uncertainty about how to proceed",
+   "url": "https://www.statnews.com/2026/12/03/medicaid-work-requirements-states-uncertain-hold-harmless-option/?utm_campaign=rss",
+   "source": "STAT",
+   "date": "2026-12-03",
+   "summary": "Less than a month before new Medicaid work requirements are supposed to take effect, many states are still struggling with how to implement them.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "access"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-03T13:19:08+00:00"
+  },
+  {
+   "id": "d2e0497831e8",
+   "title": "House passes Medicare Advantage prior authorization reform bill",
+   "url": "https://www.beckershospitalreview.com/finance/house-passes-medicare-advantage-prior-authorization-reform-bill/",
+   "source": "Becker's Hospital Review",
+   "date": "2026-12-03",
+   "summary": "The House has passed the Improving Seniors’ Timely Access to Care Act in an effort to streamline prior authorization decisions within the Medicare Advantage program. “Data shows that 81% of prior authorization denials are overturned when a senior appeals the decision,” Ways and Means Committee…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance",
+    "policy"
+   ],
+   "subtopics": [
+    "insurance/medicare-advantage",
+    "insurance/denials-prior-auth",
+    "policy/congress"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-03T13:19:08+00:00"
+  },
+  {
+   "id": "3453855e9d7e",
+   "title": "Hundreds of thousands of immigrants face Medicare loss from Big Beautiful Bill",
+   "url": "https://www.healthcaredive.com/news/thousands-of-immigrants-face-medicare-loss-from-big-beautiful-bill/876126/",
+   "source": "Healthcare Dive",
+   "date": "2026-12-02",
+   "summary": "Far more beneficiaries than the CMS initially projected are at risk of losing coverage by Feb. 1, as the agency verifies eligibility under new immigration status requirements, according to the KFF.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "access",
+    "insurance"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts",
+    "insurance/coverage-insurers"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-03T13:19:08+00:00"
+  },
+  {
+   "id": "d949c1e289fa",
+   "title": "House passes bill aimed at reforming prior auth in Medicare Advantage",
+   "url": "https://www.fiercehealthcare.com/regulatory/house-passes-bill-aimed-reforming-prior-auth-medicare-advantage",
+   "source": "Fierce Healthcare",
+   "date": "2026-12-02",
+   "summary": "Provider groups are cheering a House vote on Wednesday to pass a key piece of legislation that would streamline prior authorization.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance",
+    "policy"
+   ],
+   "subtopics": [
+    "insurance/medicare-advantage",
+    "policy/congress"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-03T13:19:08+00:00"
+  },
+  {
+   "id": "b86cc37a1520",
+   "title": "NY behavioral health provider to pay $7.1M in COVID-19-era Medicaid fraud scheme",
+   "url": "https://www.fiercehealthcare.com/regulatory/ny-behavioral-health-provider-pay-71m-covid-19-era-medicare-fraud-scheme",
+   "source": "Fierce Healthcare",
+   "date": "2026-12-02",
+   "summary": "An investigation found the provider submitted approximately 50,000 fraudulent claims for telehealth calls during the onset of the COVID-19 pandemic",
+   "place": "state",
+   "state": "New York",
+   "topics": [
+    "access",
+    "policy"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts",
+    "policy/courts-enforcement"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-03T13:19:08+00:00"
+  },
+  {
+   "id": "62eb937c64c6",
+   "title": "43 senators push leadership for another physician pay extension",
+   "url": "https://www.fiercehealthcare.com/providers/43-senators-push-leadership-another-physician-pay-extension",
+   "source": "Fierce Healthcare",
+   "date": "2026-12-02",
+   "summary": "Dozens of bipartisan senators are pushing their leadership to again punt statutory cuts to doctors’ Medicare payments that are set to take effect with the new year.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "policy",
+    "access",
+    "insurance"
+   ],
+   "subtopics": [
+    "policy/congress",
+    "access/workforce-staffing",
+    "insurance/medicare-advantage"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-03T13:19:08+00:00"
+  },
+  {
+   "id": "aefbc69ff4ef",
+   "title": "Bipartisan group of lawmakers oppose Medicare pay cut for doctors",
+   "url": "https://www.statnews.com/2026/12/02/health-news-bipartisan-lawmakers-oppose-medicare-pay-cut-for-doctors/?utm_campaign=rss",
+   "source": "STAT",
+   "date": "2026-12-02",
+   "summary": "A bipartisan group of senators is pushing to stop a scheduled Medicare pay cut for doctors, according to a draft letter reviewed by STAT.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance",
+    "policy"
+   ],
+   "subtopics": [
+    "insurance/coverage-insurers",
+    "policy/federal-rules"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-03T13:19:08+00:00"
+  },
+  {
+   "id": "5a97a3141e9a",
+   "title": "STAT+: How Shaq’s company piggybacked onto a $16 million Medicaid contract",
+   "url": "https://www.statnews.com/2026/12/02/how-states-use-piggyback-contracts-medicaid-work-rules/?utm_campaign=rss",
+   "source": "STAT",
+   "date": "2026-12-02",
+   "summary": "States are bypassing standard bidding practices and using piggyback contracts in their race to develop new compliance systems for Medicaid work.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "access"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-03T13:19:08+00:00"
+  },
+  {
+   "id": "d350bd7deef2",
+   "title": "The unexpected costs rural hospital CEOs juggled in 2026",
+   "url": "https://www.beckershospitalreview.com/finance/the-unexpected-costs-rural-hospital-ceos-juggled-in-2026/",
+   "source": "Becker's Hospital Review",
+   "date": "2026-12-02",
+   "summary": "Rural hospital leaders face well-documented financial pressure. What they did not fully anticipate was where specific costs would hit hardest in 2026. More than 40% of the roughly 1,800 U.S. rural hospitals operate at a negative operating margin, according to an October report from the American…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "access",
+    "finances"
+   ],
+   "subtopics": [
+    "access/rural-safety-net",
+    "finances/margins-profits"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-03T13:19:08+00:00"
+  },
   {
    "id": "1218268852ae",
    "title": "The Calculated Risk of Going Without Health Insurance",

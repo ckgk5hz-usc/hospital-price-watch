@@ -1,9 +1,35 @@
 {
- "generated": "2026-12-02T08:56:06+00:00",
+ "generated": "2026-12-03T13:19:20+00:00",
  "queries": 109,
  "failed_queries": [],
  "count": 184,
  "items": [
+  {
+   "id": "5e576c609b07",
+   "title": "Rising health care costs are not affecting states equally",
+   "source": "STAT",
+   "date": "2026-12-03",
+   "url": "https://www.statnews.com/2026/12/03/health-news-rising-health-care-costs-are-not-affecting-states-equally/?utm_campaign=rss",
+   "place": "national",
+   "state": null,
+   "figure": null,
+   "found_via": "direct feed",
+   "kind": "premium",
+   "tier": "trade"
+  },
+  {
+   "id": "955e80948df2",
+   "title": "Health care costs will jump in 2027. How to save",
+   "source": "The Fresno Bee",
+   "date": "2026-12-01",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wUk9TS0ZITEd2THl1cEg2WWtWNFBTV19zOUZ5UmNzUXRkVnBmb0JVUF9hY1NpWldfamU3bVplVW1kN1ZmUWp4cEdENjAyelZhYlo0ZEF4QUwtRF92eWlQYkNqUzdNR0hwTVl6MnJfc1VaaTUyOXdHQjVQSUdPWVU?oc=5",
+   "place": "national",
+   "state": null,
+   "figure": null,
+   "found_via": "California",
+   "kind": "premium",
+   "tier": "metro"
+  },
   {
    "id": "2535e9eb30f8",
    "title": "Gov.-elect Xavier Becerra vows to protect health coverage as California braces for steep cuts",
@@ -2369,32 +2395,6 @@
    "found_via": "California",
    "kind": "cost",
    "tier": "metro"
-  },
-  {
-   "id": "74fe3866505d",
-   "title": "California nearly achieved universal healthcare. Now, millions are losing coverage",
-   "source": "CapRadio",
-   "date": "2026-08-04",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVWQtYjlOWEUxVTl6TDJGZVVvalZXRURDMjR0MTZPRmtRblFJdXhGcEtvS2EtZGZHb1hOaFVobGY2NjVKd2NyMzBPZzZmU1kxNERSN1JYcE9PaUd4MlZTSGRjN2ZJX00td2tVUVBmRXFNTzVmT3hldXVBT0V6cTlmdWhJM19iemxHaFR0VHhaeFBmSTVFRFpaM1dsSTBrZkZKenJzRWRSZC03WFRFNGFGWGI1Y0k3Ql9EbjBkeVdfSzJCTnQ0?oc=5",
-   "place": "california",
-   "state": null,
-   "figure": null,
-   "found_via": "California",
-   "kind": "cost",
-   "tier": "public_media"
-  },
-  {
-   "id": "ea466d1c3a14",
-   "title": "California nearly achieved universal health care. Now, millions are losing coverage",
-   "source": "KPBS",
-   "date": "2026-08-04",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTGhIQXdNaU1wZkVOLXRGU2RmNlVvT1p2QTh6ekpNOGU0bFp0RnhmamlrYTh5S05rdGlhRVFIWkZUejRGeUNzSHl2QTFkbXJXNDhSc3JQQTBYWGtfaE5UNGJRREs1ZmhfQ1pKZTllQWtsdThHMU11QXlYdExtS0VHSTI0dlZIeUw3Qng3T2lCSG1xUFdtTTEyNGkxUnV5c3VsRW1qWGMwdDZOSmJnLVhZM3lhaGRUckhPbWVaa3FmTXdMZU0?oc=5",
-   "place": "california",
-   "state": null,
-   "figure": null,
-   "found_via": "California",
-   "kind": "cost",
-   "tier": "public_media"
   }
  ]
 }
