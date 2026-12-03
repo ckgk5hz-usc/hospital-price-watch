@@ -1,6 +1,88 @@
 {
- "note": "Publicly available interviews, talks, testimony and podcasts involving Glenn Melnick or the Center. Add entries BY HAND after opening the link and confirming it. tools/news/scan_events.py lists candidates in data/events_candidates.json for review; nothing there is published until it is copied here.",
+ "note": "Publicly available interviews, talks, testimony and podcasts involving Glenn Melnick or the Center. Add entries BY HAND after opening the link and confirming it. tools/news/scan_events.py lists candidates in data/events_candidates.json for review; nothing there is published until it is copied here. Each entry's 'subs' lists the chart sub-topics (theme/sub) it speaks to; matching chart cards list it first under Related news.",
  "items": [
+  {
+   "date": "2026-11-19",
+   "datelabel": "November 19, 2026",
+   "format": "Podcast and story",
+   "title": "California Sued a Hospital Giant Over High Prices. Did Anything Change?",
+   "host": "Tradeoffs (podcast, reported by Melanie Evans)",
+   "url": "https://tradeoffs.org/2026/11/19/california-sued-a-hospital-giant-over-high-prices-did-anything-change/",
+   "about": "Glenn Melnick explains how the Sutter Health court records let researchers see the all-or-nothing contract terms behind Sutter's prices, and what his study with Katya Fonkych found.",
+   "quote": "The legal case actually opened up a little treasure chest for researchers like me.",
+   "subs": [
+    "prices/power"
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "date": "2026-11-18",
+   "datelabel": "November 18, 2026",
+   "format": "Quoted in the news",
+   "title": "For rural hospitals the struggle is real but unpredictable",
+   "host": "Capitol Weekly",
+   "url": "https://capitolweekly.net/for-rural-hospitals-the-struggle-is-real-but-unpredictable/",
+   "about": "On Ridgecrest Regional Hospital: Glenn Melnick on why small rural hospitals cannot cut staff the way large ones can, why paying on volume leaves them on the edge, and the lesson of Madera Community Hospital.",
+   "quote": "They're much more always on the edge.",
+   "subs": [
+    "finances/who",
+    "finances/margins"
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "date": "2026-10-30",
+   "datelabel": "October 30, 2026",
+   "format": "Quoted in the news",
+   "title": "For Californians Drowning in Healthcare Costs, Governor's Race Offers Few Answers",
+   "host": "KFF Health News (republished by U.S. News & World Report)",
+   "url": "http://www.usnews.com/news/health-news/articles/2026-10-30/for-californians-drowning-in-healthcare-costs-governors-race-offers-few-answers",
+   "about": "Glenn Melnick on why lowering health care costs is a heavy lift in Sacramento, and why the legislature will have to hold the line on spending.",
+   "quote": "It's a big, complicated system, and the money is so gigantic.",
+   "subs": [
+    "spending/growth"
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "date": "2026-06-10",
+   "datelabel": "June 10, 2026",
+   "format": "Quoted in the news",
+   "title": "Looming Medicaid Cuts Supercharge California's Latest Labor-Industry Fight",
+   "host": "KFF Health News (also in the Los Angeles Times)",
+   "url": "https://kffhealthnews.org/medicaid/seiu-uhw-union-healthcare-industry-california-ballot-initiatives-clinic-executive-pay/",
+   "about": "On the SEIU-UHW ballot initiative to cap pay for health care executives: Glenn Melnick doubts that, even if fully carried out, it would lower what patients pay for care.",
+   "subs": [],
+   "checked": "2026-12-03"
+  },
+  {
+   "date": "2026-04-08",
+   "datelabel": "April 8, 2026",
+   "format": "Quoted in the news",
+   "title": "Federal cuts threaten South L.A.'s only safety-net hospital",
+   "host": "Los Angeles Wave",
+   "url": "https://wavepublication.com/federal-cuts-threaten-south-l-a-s-only-public-hospital/",
+   "about": "On Martin Luther King Jr. Community Hospital: Glenn Melnick explains that, unlike most hospitals, it has few commercially insured patients to offset losses on Medi-Cal, and calls for payment models that account for those differences.",
+   "subs": [
+    "finances/who"
+   ],
+   "checked": "2026-12-03"
+  },
+  {
+   "date": "2025-10-31",
+   "datelabel": "October 31, 2025",
+   "format": "TV interview",
+   "title": "Navigating the costs of health coverage as open enrollment begins",
+   "host": "ABC 10News San Diego (KGTV)",
+   "url": "https://www.10news.com/consumer/navigating-the-costs-of-health-coverage-as-open-enrollment-begins",
+   "about": "Glenn Melnick on rising hospital prices as a main driver of premium increases in California, and why families should compare the total cost of each plan option rather than renew on autopilot.",
+   "quote": "One of the biggest factors is rising hospital prices in California.",
+   "subs": [
+    "affordability/employer",
+    "affordability/marketplace"
+   ],
+   "checked": "2026-12-03"
+  },
   {
    "date": "2026-10-07",
    "datelabel": "October 7, 2026",
@@ -10,7 +92,8 @@
    "url": "https://www.marketplace.org/story/2026/10/07/can-californias-wealth-tax-offset-trumps-healthcare-cuts",
    "about": "Glenn Melnick is quoted on how ballot measures are worded to win support and what that leaves open for how the money is used. Text story with an audio version.",
    "checked": "2026-10-12",
-   "check_note": "Read in full on the check date. The site blocks automated link checkers."
+   "check_note": "Read in full on the check date. The site blocks automated link checkers.",
+   "subs": []
   },
   {
    "date": "2020-10-27",
@@ -30,7 +113,10 @@
      "url": "https://ahea.assembly.ca.gov/sites/ahea.assembly.ca.gov/files/Dr.%20Melnick%20Hearing%20Slides%20Deck%202%20Setting%20Targets%2010%2023%202020.pdf"
     }
    ],
-   "checked": "2026-10-12"
+   "checked": "2026-10-12",
+   "subs": [
+    "spending/growth"
+   ]
   },
   {
    "date": "",
@@ -41,7 +127,10 @@
    "url": "https://www.apg.org/press-release/9582/",
    "about": "Melnick discusses how consolidation affects prices and quality. The episode refers to his October 27 testimony, which points to a recording made in late 2020 or 2021.",
    "checked": "2026-10-12",
-   "check_note": "Read in full on the check date. The site blocks automated link checkers."
+   "check_note": "Read in full on the check date. The site blocks automated link checkers.",
+   "subs": [
+    "prices/power"
+   ]
   },
   {
    "date": "2026-10-25",
@@ -51,7 +140,10 @@
    "host": "Los Angeles Times",
    "url": "https://www.latimes.com/business/story/2026-10-25/ucla-health-expansion-raises-costs-concerns",
    "about": "Melnick, who has documented how hospital consolidation in Northern California raised costs, says mergers have continued in Southern California and that rising premiums leave employers little room for raises.",
-   "check_note": "Opened and read on 2026-11-27."
+   "check_note": "Opened and read on 2026-11-27.",
+   "subs": [
+    "prices/power"
+   ]
   },
   {
    "date": "2026-10-01",
@@ -61,7 +153,10 @@
    "host": "Minnesota Senate Health and Human Services Committee",
    "url": "https://assets.senate.mn/committees/2025-2026/3123_Committee_on_Health_and_Human_Services/Presentation-Final-for-Submission-9-30-2026-1pm-PST.pdf",
    "about": "Committee briefing on health care mergers, drawing on the Sutter Health case study (Melnick and Fonkych, 2024): Sutter prices were similar to controls before systemwide contracting and about 30% higher afterward. Slides are public.",
-   "check_note": "Opened and read on 2026-11-27."
+   "check_note": "Opened and read on 2026-11-27.",
+   "subs": [
+    "prices/power"
+   ]
   },
   {
    "date": "2026-08-19",
@@ -71,7 +166,10 @@
    "host": "Monks & Merrill, KFI AM 640 (iHeart)",
    "url": "https://www.iheart.com/podcast/1248-monks-merrill-323543803/episode/skyrocketing-health-costs-the-digital-341704487",
    "about": "On what family coverage costs workers: for someone earning $40,000 with employer family coverage, the premium share taken from the paycheck is close to $7,000 a year, the largest deduction from take-home pay.",
-   "check_note": "Opened and read on 2026-11-27."
+   "check_note": "Opened and read on 2026-11-27.",
+   "subs": [
+    "affordability/employer"
+   ]
   },
   {
    "date": "2026-07-24",
@@ -82,7 +180,10 @@
    "url": "https://www.cbsnews.com/sanfrancisco/news/rising-health-insurance-costs-force-bay-area-small-businesses-into-tough-choices",
    "about": "On how premium growth holds down pay, and how hospital consolidation shifted bargaining power from health plans to hospitals.",
    "quote": "Rising health care spending slows down wage growth, particularly for middle- and low-wage workers.",
-   "check_note": "Opened and read on 2026-11-27."
+   "check_note": "Opened and read on 2026-11-27.",
+   "subs": [
+    "affordability/employer"
+   ]
   },
   {
    "date": "2026-07-16",
@@ -93,7 +194,10 @@
    "url": "https://www.latimes.com/business/story/2026-07-16/california-employer-health-premiums-will-cost-as-much-as-new-car-in-2027",
    "about": "On employer premiums passing the price of a new car, and large systems that can set the price they charge insurers.",
    "quote": "It's going to erode the standard of living for lots of California families.",
-   "check_note": "Opened and read on 2026-11-27."
+   "check_note": "Opened and read on 2026-11-27.",
+   "subs": [
+    "affordability/employer"
+   ]
   },
   {
    "date": "2026-04-10",
@@ -103,7 +207,11 @@
    "host": "CalMatters Commentary",
    "url": "https://calmatters.org/commentary/2026/04/hospital-bills-california-cost-limits",
    "about": "Melnick argues that hospital prices feed employer premiums, which crowd out wage growth, and makes the case for California limits on cost growth.",
-   "check_note": "Opened and read on 2026-11-27."
+   "check_note": "Opened and read on 2026-11-27.",
+   "subs": [
+    "spending/growth",
+    "prices/paid"
+   ]
   },
   {
    "date": "2026-02-14",
@@ -114,7 +222,10 @@
    "url": "https://calmatters.org/health/2026/02/glenn-county-comeback-soria-funding",
    "about": "On Glenn Medical Center: since a federal decision led to its closure, federal money for reopening would make sense; failing that, the state.",
    "quote": "Here’s the thing, most of these rural hospitals are on a shoestring.",
-   "check_note": "Opened and read on 2026-11-27."
+   "check_note": "Opened and read on 2026-11-27.",
+   "subs": [
+    "access/closures"
+   ]
   },
   {
    "date": "2025-12-11",
@@ -125,7 +236,10 @@
    "url": "https://kffhealthnews.org/health-care-costs/health-industry-consolidation-mergers-hospitals-doctors-rising-costs-obamacare-not-key-culprit",
    "about": "On whether the Affordable Care Act drove hospital consolidation.",
    "quote": "The consolidation trend was in place before the ACA and just continued.",
-   "check_note": "Opened and read on 2026-11-27."
+   "check_note": "Opened and read on 2026-11-27.",
+   "subs": [
+    "prices/power"
+   ]
   },
   {
    "date": "2025-10-24",
@@ -135,7 +249,11 @@
    "host": "KTVU FOX 2",
    "url": "https://www.ktvu.com/video/1729524",
    "about": "Live interview before open enrollment on why premiums are rising about twice as fast as inflation and what workers and employers can expect.",
-   "check_note": "Opened and read on 2026-11-27."
+   "check_note": "Opened and read on 2026-11-27.",
+   "subs": [
+    "affordability/employer",
+    "affordability/marketplace"
+   ]
   },
   {
    "date": "2024-08-09",
@@ -146,7 +264,10 @@
    "url": "https://sf.gazetteer.co/ucsf-hospital-merger",
    "about": "On UCSF's purchase of two Dignity Health hospitals and the risk of higher prices from shared market power.",
    "quote": "So this is how they will increase profits — not through efficiency and competition, but shared market power.",
-   "check_note": "Opened and read on 2026-11-27."
+   "check_note": "Opened and read on 2026-11-27.",
+   "subs": [
+    "prices/power"
+   ]
   },
   {
    "date": "2023-12-15",
@@ -156,7 +277,10 @@
    "host": "USC Price School",
    "url": "https://priceschool.usc.edu/news/california-hospital-bankruptcy-covid",
    "about": "Melnick explains how the pandemic disrupted hospital finances, why labor costs stayed high, and the case for the Office of Health Care Affordability, drawing on his Health Affairs Scholar study.",
-   "check_note": "Opened and read on 2026-11-27."
+   "check_note": "Opened and read on 2026-11-27.",
+   "subs": [
+    "finances/margins"
+   ]
   },
   {
    "date": "2023-04-06",
@@ -167,7 +291,10 @@
    "url": "https://calmatters.org/health/2023/04/hospital-closures-california",
    "about": "On the state emergency loan program for distressed hospitals.",
    "quote": "There are a few that genuinely appear to be at risk if this cost surge continues.",
-   "check_note": "Opened and read on 2026-11-27."
+   "check_note": "Opened and read on 2026-11-27.",
+   "subs": [
+    "access/closures"
+   ]
   }
  ]
 }

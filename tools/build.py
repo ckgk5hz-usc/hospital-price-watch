@@ -332,11 +332,29 @@ _, HSLUG = profiles_page.build(os.getcwd(), H, head, header, tail, write)
 counties_page.build(os.getcwd(), H, head, header, tail, write, HSLUG)
 
 # ---------------- home ----------------
-latest = sorted(NEWS, key=lambda n: n['date'], reverse=True)[:4]
-home_news = ''.join('<li><a href="%s" target="_blank" rel="noopener">%s</a><span>%s, %s</span></li>' % (H(n['url']), H(n['title']), H(n['outlet']), H(n['datelabel'])) for n in latest)
 reading = list({r['title']: r for r in sorted(BRIEFS + RESEARCH, key=lambda r: r['date'])}.values())[::-1][:4]   # newest first, one per title
 home_read = ''.join('<li><a href="%s"%s>%s</a><span>%s, %s</span></li>' % (H(r['url']), ext(r['url']), H(r['title']), H(r.get('by', '').split(',')[0].split('.')[0]), H(r['datelabel'])) for r in reading)
 _look = dict(SITE)['Look up']
+# latest news from the daily feed (data/news.json), California and national only
+latest = sorted([n for n in cards.NEWS if n.get('place') != 'state'], key=lambda n: n.get('date') or '', reverse=True)[:4]
+home_news = ''.join('<li><a href="%s" target="_blank" rel="noopener">%s</a><span>%s, %s</span></li>' % (H(n['url']), H(n['title']), H(n['source']), cards.month(n.get('date') or '', True)) for n in latest)
+import json as _j, datetime as _dt
+_evs = sorted(_j.load(open('data/events.json'))['items'], key=lambda e: e.get('date') or '0000', reverse=True)[:3]
+home_mel = ''.join('<li><a href="%s" target="_blank" rel="noopener">%s</a><span>%s, %s</span></li>' % (H(e['url']), H(e['title']), H(e['host'].split(' (')[0]), H(e['datelabel'])) for e in _evs)
+# "In the news this month": the chart sub-topics with the most news items in the last 30 days (a count, not a pick)
+_back = {}
+for _c, _fs in cards.NEWS_MAP.items():
+    for _f in _fs: _back.setdefault(_f, _c)   # a feed tag shared by two sub-topics counts for the first
+_cut = (_dt.date.today() - _dt.timedelta(days=30)).isoformat()
+_cnt = {}
+for _it in cards.NEWS:
+    if (_it.get('date') or '') >= _cut and _it.get('place') != 'state':
+        for _c in {_back[f] for f in (_it.get('subtopics') or []) if f in _back}:
+            _cnt[_c] = _cnt.get(_c, 0) + 1
+_subname = {'%s/%s' % (t, sl): nm for t, xs in themes_page.SUBS.items() for sl, nm, _, _ in xs}
+_top = sorted(_cnt, key=lambda c: -_cnt[c])[:3]
+home_trend = ('<p class="trend"><span>In the news this month</span>%s</p>' % ''.join(
+    '<a href="theme-%s.html#s-%s">%s</a>' % (c.split('/')[0], c.split('/')[1], H(_subname[c])) for c in _top)) if len(_top) == 3 else ''
 home_look = ''.join('<a class="lk" href="%s">%s<b>%s</b><span>%s</span></a>' % (f, nav.icon(f), t, d) for f, t, d in _look)
 home_about = ''.join('<a href="%s">%s</a>' % (f, t) for f, t, _ in dict(SITE)['About'])
 home = head('Hospital Price Watch: California hospital finances and prices', "Real financial data from every California hospital, plus the research that explains it. Charts, issue briefs, news, and a data explorer built on the state's public disclosures.", 'index.html') + header('index.html')
@@ -349,6 +367,7 @@ home += """<main id="main">
       <svg width="20" height="20" viewBox="0 0 17 17" aria-hidden="true"><circle cx="7" cy="7" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M11.2 11.2 L15.5 15.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
       <input id="hq" type="search" autocomplete="off" placeholder="Search a hospital, county, ZIP code or topic"></form>
     <p class="hero-go"><a href="#topics">Browse the five topics</a><a href="#lookup">Look up a hospital or place</a></p>
+    %s
   </div>
   <figure class="hero-map" aria-label="Map of California hospitals that cycles through four measures">
     <div class="map-tabs" id="map-tabs" role="group" aria-label="Map measure"></div>
@@ -371,13 +390,14 @@ home += """<main id="main">
 <section class="band"><div class="wrap nr-grid">
   <div><div class="band-head"><h2>News</h2><a href="news.html">All news</a></div><ul class="feed">%s</ul></div>
   <div><div class="band-head"><h2>Research</h2><a href="briefs.html">Issue briefs</a></div><ul class="feed">%s</ul><p class="feed-more"><a href="research.html">Reports and research</a></p></div>
+  <div><div class="band-head"><h2>Interviews</h2><a href="news.html#events">All</a></div><p class="feed-sub">Glenn Melnick, quoted and on air</p><ul class="feed">%s</ul></div>
 </div></section>
 <section class="band tinted"><div class="wrap method">
   <div><h2>About the numbers</h2></div>
   <div><p>Hospital-level figures come from California's Hospital Annual Financial Disclosure data. Everything else is a published finding, cited by author, outlet and date. If a method is borrowed, we say whose it is.</p><p class="about-links">%s</p></div>
 </div></section>
 </main>
-""" % (themes_page.tiles(H, _EXN), home_look, home_news, home_read, home_about)
+""" % (home_trend, themes_page.tiles(H, _EXN), home_look, home_news, home_read, home_mel, home_about)
 home = home.replace('<link rel="stylesheet" href="site.css">\n', '<link rel="stylesheet" href="site.css">\n<link rel="stylesheet" href="home.css">\n<link rel="stylesheet" href="themes.css">\n')
 home = home.replace('</head>', '</head>', 1)
 write('index.html', home + tail('<script src="home.js"></script>\n'))

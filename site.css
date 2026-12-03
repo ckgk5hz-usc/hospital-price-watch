@@ -238,6 +238,7 @@ body.srch-on{overflow:hidden}
 .gt-main{display:flex;flex-direction:column;gap:4px;text-decoration:none;color:var(--ink)}
 .gt-main b{font:600 1rem var(--sans);color:var(--tc)}
 .gt-main span{font:500 1.02rem/1.3 var(--serif);color:var(--ink)}
+.gt-main small{font:400 .82rem/1.4 var(--sans);color:var(--ink-3)}
 .gt-main:hover b{text-decoration:underline;text-underline-offset:3px}
 .gt-subs{display:flex;flex-direction:column;gap:2px}
 .gt-subs a{font:500 .86rem/1.35 var(--sans);color:var(--ink-2);text-decoration:none;padding:3px 0}

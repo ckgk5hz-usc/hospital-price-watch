@@ -54,8 +54,8 @@ def header(SITE, cur):
         bar.append('<li><button type="button" class="gb%s" aria-expanded="false" aria-controls="%s">%s</button></li>' % (on, pid, label))
         if label == 'Topics':
             cards = ''.join(
-                '<div class="gt" style="--tc:%s"><a class="gt-main" href="theme-%s.html"%s><b>%s</b><span>%s</span></a><div class="gt-subs">%s</div>%s</div>' % (
-                    th['color'], th['slug'], cc('theme-%s.html' % th['slug']), th['name'], th['q'],
+                '<div class="gt" style="--tc:%s"><a class="gt-main" href="theme-%s.html"%s><b>%s</b><span>%s</span><small>%s</small></a><div class="gt-subs">%s</div>%s</div>' % (
+                    th['color'], th['slug'], cc('theme-%s.html' % th['slug']), th['name'], th['q'], th['blurb'],
                     ''.join('<a href="theme-%s.html#s-%s">%s</a>' % (th['slug'], sl, nm) for sl, nm, _, _ in themes_page.SUBS[th['slug']]),
                     '<a class="gt-story" href="%s"%s>Story: %s</a>' % (themes_page.STORIES[th['slug']][0], cc(themes_page.STORIES[th['slug']][0]), themes_page.STORIES[th['slug']][1])
                     if th['slug'] in themes_page.STORIES else '')

@@ -7,6 +7,7 @@ import datetime, html, json, math, os, re
 H = lambda s: html.escape(str(s), quote=True)
 NOTES = {}
 NEWS = []
+EVENTS = []   # Melnick's interviews and quotes (data/events.json), tagged by chart sub-topic
 
 # chart sub-topic -> the news feed's own sub-topics that count as a close match. No entry: no related news.
 NEWS_MAP = {
@@ -58,11 +59,14 @@ def need(x, it, txt):
 
 
 def load(root):
-    global NOTES, NEWS
+    global NOTES, NEWS, EVENTS
     p = os.path.join(root, 'data', 'exhibit_notes.json')
     NOTES = {k: v for k, v in json.load(open(p)).items() if not k.startswith('_')} if os.path.exists(p) else {}
     p = os.path.join(root, 'data', 'news.json')
     NEWS = json.load(open(p))['items'] if os.path.exists(p) else []
+    p = os.path.join(root, 'data', 'events.json')
+    EVENTS = [dict(title=e['title'], url=e['url'], source=e['host'], date=e.get('date') or '', summary=e['about'], subs=e.get('subs') or [])
+              for e in (json.load(open(p))['items'] if os.path.exists(p) else [])]
 
 
 def bold(s):
@@ -85,9 +89,11 @@ def related(e, n=3):
     subs = ['%s/%s' % (g[0], g[2]) for g in e['tags'] if g[2]]
     want = {s for x in subs for s in NEWS_MAP.get(x, [])}
     words = [NEWS_WORDS[x] for x in subs if x in NEWS_WORDS]
+    # Melnick's own interviews on the same sub-topic come first (at most two), newest first
+    out = sorted([ev for ev in EVENTS if set(ev['subs']) & set(subs)], key=lambda ev: ev['date'], reverse=True)[:2]
+    seen = {re.sub(r'\W+', ' ', ev['title'].lower()).strip() for ev in out}
     if not want and not words:
-        return []
-    out, seen = [], set()
+        return out
     for it in NEWS:
         txt = it['title'] + ' ' + (it.get('summary') or '')
         hit = [x for x in subs if (set(NEWS_MAP.get(x, [])) & set(it.get('subtopics') or []) or (x in NEWS_WORDS and re.search(NEWS_WORDS[x], it['title'], re.I)))
@@ -100,8 +106,9 @@ def related(e, n=3):
         seen.add(k)
         out.append(it)
     mel = lambda it: 'melnick' in (it['title'] + ' ' + (it.get('summary') or '')).lower()
-    out.sort(key=lambda it: (not mel(it), it.get('place') != 'california', ''.join(chr(255 - ord(c)) for c in it.get('date', ''))))
-    return out[:n]
+    ev, rest = [x for x in out if x in EVENTS], [x for x in out if x not in EVENTS]
+    rest.sort(key=lambda it: (not mel(it), it.get('place') != 'california', ''.join(chr(255 - ord(c)) for c in it.get('date', ''))))
+    return (ev + rest)[:n]
 
 
 def mini(e, rows):
@@ -144,7 +151,7 @@ def card(e, attrs, chart, ex_rows, table, acts, kind_label, tags_html):
         '<h3>Yes, but</h3><p>%s</p>' % H(n['but']) if n.get('but') else '',
         ('<h3>Related news</h3><ul class="sh-news">%s</ul>' % ''.join(
             '<li><a href="%s" target="_blank" rel="noopener">%s</a>%s<span class="src">%s · %s</span></li>' % (
-                H(it['url']), H(it['title']), '<span class="gm">Melnick</span>' if 'melnick' in (it['title'] + ' ' + (it.get('summary') or '')).lower() else '',
+                H(it['url']), H(it['title']), '<span class="gm">Melnick</span>' if it in EVENTS or 'melnick' in (it['title'] + ' ' + (it.get('summary') or '')).lower() else '',
                 H(it['source']), month(it.get('date', ''), True)) for it in news)) if news else '',
         '<h3>Go deeper</h3><div class="sh-deeper">%s</div>' % ''.join(deeper),
         '<div class="sh-foot"><p>Source: %s</p>%s%s</div>' % (H(e['source']), acts, tags_html),
