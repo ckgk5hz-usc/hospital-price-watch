@@ -3,6 +3,9 @@ opens a detail view (summary, why it matters, what it means, the full chart and 
 where to go next, source and downloads). Text comes from data/exhibit_notes.json; related news from data/news.json.
 site.js opens the detail view from the card's <template>."""
 import datetime, html, json, math, os, re
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'news'))
+import badges
 
 H = lambda s: html.escape(str(s), quote=True)
 NOTES = {}
@@ -151,7 +154,7 @@ def card(e, attrs, chart, ex_rows, table, acts, kind_label, tags_html):
         '<h3>Yes, but</h3><p>%s</p>' % H(n['but']) if n.get('but') else '',
         ('<h3>Related news</h3><ul class="sh-news">%s</ul>' % ''.join(
             '<li><a href="%s" target="_blank" rel="noopener">%s</a>%s<span class="src">%s · %s</span></li>' % (
-                H(it['url']), H(it['title']), '<span class="gm">Melnick</span>' if it in EVENTS or 'melnick' in (it['title'] + ' ' + (it.get('summary') or '')).lower() else '',
+                H(it['url']), H(it['title']), '<span class="gm">Melnick</span>' if it in EVENTS or 'melnick' in (it['title'] + ' ' + (it.get('summary') or '')).lower() else badges.html_badges(it),
                 H(it['source']), month(it.get('date', ''), True)) for it in news)) if news else '',
         '<h3>Go deeper</h3><div class="sh-deeper">%s</div>' % ''.join(deeper),
         '<div class="sh-foot"><p>Source: %s</p>%s%s</div>' % (H(e['source']), acts, tags_html),

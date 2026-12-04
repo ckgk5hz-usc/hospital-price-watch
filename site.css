@@ -421,3 +421,14 @@ dialog.xsheet[open]{animation:xs-in .22s ease-out}
 .sh-foot p{line-height:1.5}
 .sh-foot .tags{margin-top:10px}
 @media(max-width:600px){.xs-in{padding:18px 18px 40px}.xs-bar{padding-left:18px}}
+
+/* news badges: scope, type, topic, paywall */
+.nbs{display:inline-flex;flex-wrap:wrap;gap:4px 5px;vertical-align:middle}
+.nb{display:inline-block;font:600 .7rem/1 var(--sans);padding:4px 7px;border-radius:999px;border:1px solid transparent;white-space:nowrap}
+.nb-national{background:#e9edf3;color:#2f3a4b}
+.nb-california{background:var(--accent-wash);color:var(--accent-ink)}
+.nb-state{background:#e3f1ef;color:#0f5b52}
+.nb-k{background:var(--paper);border-color:var(--rule-2);color:var(--ink-2);font-weight:500}
+.nb-t{background:color-mix(in srgb,var(--tc) 12%,#fff);color:var(--tc)}
+.nb-pay{background:#fff4e0;color:#8a4b08}
+.tags .nbs{margin-right:4px}

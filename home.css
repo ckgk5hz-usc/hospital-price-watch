@@ -117,3 +117,4 @@
 .lr-count{margin:10px 0 0;font:500 .8rem var(--sans);color:var(--ink-3)}
 @media(prefers-reduced-motion:reduce){.lc.in{animation:none}.lc a,.lc-m img,.lr-thumb{transition:none}.lc a:hover{transform:none}}
 @media(max-width:600px){.lr-tabs{order:3;flex:1 0 100%;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:0 16px}.lr-tabs::-webkit-scrollbar{display:none}.lt{flex:none}.lr-nav{margin-left:auto}.lr-btn{display:none}}
+.lc-b .nbs{margin-top:-2px}

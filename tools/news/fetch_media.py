@@ -21,8 +21,10 @@ def links():
     from content import BRIEFS, RESEARCH
     urls = [x['url'] for x in BRIEFS + RESEARCH]
     urls += [e['url'] for e in json.load(open(os.path.join(ROOT, 'data', 'events.json')))['items']]
-    news = sorted([n for n in json.load(open(os.path.join(ROOT, 'data', 'news.json')))['items'] if n.get('place') != 'state'],
-                  key=lambda n: n.get('date') or '', reverse=True)[:16]
+    allnews = json.load(open(os.path.join(ROOT, 'data', 'news.json')))['items']
+    news = []
+    for sc in ('california', 'national', 'state'):   # every scope the Latest rail shows
+        news += sorted([n for n in allnews if n.get('place') == sc], key=lambda n: n.get('date') or '', reverse=True)[:8]
     return list(dict.fromkeys(urls + [n['url'] for n in news]))
 
 
