@@ -112,3 +112,54 @@
   function go(){ if (!window.openSearch) return; var v = hq.value; hq.value = ''; hq.blur(); window.openSearch(v); }
   hq.addEventListener('focus', go);
 })();
+
+/* Latest rail: tabs, arrows, drag, scrubber */
+(function(){
+  var sec = document.getElementById('latest'); if (!sec) return;
+  var lr = sec.querySelector('.lr'), thumb = sec.querySelector('.lr-thumb'), scrub = sec.querySelector('.lr-scrub'),
+      count = sec.querySelector('.lr-count'), all = sec.querySelector('.lr-all'), btns = sec.querySelectorAll('.lr-btn'),
+      cards = [].slice.call(lr.children);
+  var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // a publisher image that fails to load falls back to the publisher tile underneath
+  sec.querySelectorAll('.lc-m img').forEach(function(im){ im.addEventListener('error', function(){ im.remove(); }); });
+  function vis(){ return cards.filter(function(c){ return !c.hidden; }); }
+  function step(){ var c = vis()[0]; return c ? c.getBoundingClientRect().width + 18 : 300; }
+  function update(){
+    var max = lr.scrollWidth - lr.clientWidth, f = max > 0 ? lr.scrollLeft / max : 0, w = lr.clientWidth / lr.scrollWidth;
+    thumb.style.width = Math.max(8, w * 100) + '%';
+    thumb.style.left = (f * (100 - Math.max(8, w * 100))) + '%';
+    btns[0].disabled = lr.scrollLeft < 4; btns[1].disabled = lr.scrollLeft > max - 4;
+    var n = vis().length, per = Math.max(1, Math.round(lr.clientWidth / step())), a = Math.min(n, Math.round(lr.scrollLeft / step()) + 1);
+    count.textContent = n ? a + '–' + Math.min(n, a + per - 1) + ' of ' + n : '';
+  }
+  function go(x){ lr.scrollTo({left: x, behavior: reduced ? 'auto' : 'smooth'}); }
+  btns.forEach(function(b){ b.addEventListener('click', function(){ go(lr.scrollLeft + (+b.dataset.d) * Math.max(step(), lr.clientWidth - step())); }); });
+  sec.querySelectorAll('.lt').forEach(function(t){
+    t.addEventListener('click', function(){
+      sec.querySelectorAll('.lt').forEach(function(x){ x.setAttribute('aria-pressed', x === t ? 'true' : 'false'); });
+      var k = t.dataset.k, i = 0;
+      cards.forEach(function(c){
+        c.hidden = k === 'all' ? !c.hasAttribute('data-all') : c.dataset.kind !== k;
+        c.classList.remove('in');
+        if (!c.hidden && i < 6) { void c.offsetWidth; c.style.setProperty('--i', i++); c.classList.add('in'); }
+      });
+      all.href = t.dataset.href; all.textContent = k === 'all' ? 'See all' : 'All ' + t.textContent.toLowerCase();
+      lr.scrollLeft = 0; update();
+    });
+  });
+  cards.forEach(function(c){ c.hidden = !c.hasAttribute('data-all'); });
+  // drag with a mouse; touch and trackpads scroll natively
+  var down = null, moved = false;
+  lr.addEventListener('pointerdown', function(e){ if (e.pointerType !== 'mouse' || e.button) return; down = {x: e.clientX, s: lr.scrollLeft}; moved = false; });
+  window.addEventListener('pointermove', function(e){ if (!down) return; var dx = e.clientX - down.x; if (Math.abs(dx) > 5) { moved = true; lr.classList.add('drag'); } if (moved) lr.scrollLeft = down.s - dx; });
+  window.addEventListener('pointerup', function(){ if (!down) return; down = null; if (moved) { var s = step(); lr.classList.remove('drag'); go(Math.round(lr.scrollLeft / s) * s); } });
+  lr.addEventListener('click', function(e){ if (moved) { e.preventDefault(); moved = false; } }, true);
+  lr.addEventListener('keydown', function(e){ if (e.target !== lr) return; if (e.key === 'ArrowRight') { go(lr.scrollLeft + step()); e.preventDefault(); } if (e.key === 'ArrowLeft') { go(lr.scrollLeft - step()); e.preventDefault(); } });
+  // the scrubber: click or drag anywhere on the track
+  function seek(e){ var r = scrub.getBoundingClientRect(); lr.scrollLeft = Math.min(1, Math.max(0, (e.clientX - r.left) / r.width)) * (lr.scrollWidth - lr.clientWidth); }
+  scrub.addEventListener('pointerdown', function(e){ seek(e); scrub.setPointerCapture(e.pointerId); scrub.onpointermove = seek; });
+  scrub.addEventListener('pointerup', function(){ scrub.onpointermove = null; });
+  lr.addEventListener('scroll', function(){ requestAnimationFrame(update); }, {passive: true});
+  window.addEventListener('resize', update);
+  update();
+})();

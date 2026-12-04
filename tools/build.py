@@ -240,6 +240,7 @@ def tags(i):
     return '<div class="tags"><span class="chip accent">%s</span>%s</div>' % (PLACES[i['place']], ''.join('<span class="chip">%s</span>' % TOPICS[t] for t in i['topics']))
 
 import cards
+import latest
 cards.load(os.getcwd())
 KIND = {'computed': 'Computed from data', 'published': 'Published finding'}
 def r_ex(e):
@@ -332,15 +333,8 @@ _, HSLUG = profiles_page.build(os.getcwd(), H, head, header, tail, write)
 counties_page.build(os.getcwd(), H, head, header, tail, write, HSLUG)
 
 # ---------------- home ----------------
-reading = list({r['title']: r for r in sorted(BRIEFS + RESEARCH, key=lambda r: r['date'])}.values())[::-1][:4]   # newest first, one per title
-home_read = ''.join('<li><a href="%s"%s>%s</a><span>%s, %s</span></li>' % (H(r['url']), ext(r['url']), H(r['title']), H(r.get('by', '').split(',')[0].split('.')[0]), H(r['datelabel'])) for r in reading)
 _look = dict(SITE)['Look up']
-# latest news from the daily feed (data/news.json), California and national only
-latest = sorted([n for n in cards.NEWS if n.get('place') != 'state'], key=lambda n: n.get('date') or '', reverse=True)[:4]
-home_news = ''.join('<li><a href="%s" target="_blank" rel="noopener">%s</a><span>%s, %s</span></li>' % (H(n['url']), H(n['title']), H(n['source']), cards.month(n.get('date') or '', True)) for n in latest)
 import json as _j, datetime as _dt
-_evs = sorted(_j.load(open('data/events.json'))['items'], key=lambda e: e.get('date') or '0000', reverse=True)[:3]
-home_mel = ''.join('<li><a href="%s" target="_blank" rel="noopener">%s</a><span>%s, %s</span></li>' % (H(e['url']), H(e['title']), H(e['host'].split(' (')[0]), H(e['datelabel'])) for e in _evs)
 # "In the news this month": the chart sub-topics with the most news items in the last 30 days (a count, not a pick)
 _back = {}
 for _c, _fs in cards.NEWS_MAP.items():
@@ -377,6 +371,7 @@ home += """<main id="main">
     <figcaption><span class="key" id="map-key"></span><span class="small" id="map-note">Dots sit at city centers, not street addresses. FY2024 is preliminary.</span></figcaption>
   </figure>
 </div></section>
+%s
 <section class="band themes-band" id="topics"><div class="wrap">
   <div class="band-head"><h2>Topics</h2><a href="exhibits.html">All charts</a></div>
   <p class="band-lede">Five questions about California health care costs. Each topic has its key numbers, a short visual story, charts by sub-topic, news and research.</p>
@@ -387,17 +382,12 @@ home += """<main id="main">
   <p class="band-lede">Find one hospital, county or district, or chart them all yourself.</p>
   <div class="lk-grid">%s</div>
 </div></section>
-<section class="band"><div class="wrap nr-grid">
-  <div><div class="band-head"><h2>News</h2><a href="news.html">All news</a></div><ul class="feed">%s</ul></div>
-  <div><div class="band-head"><h2>Research</h2><a href="briefs.html">Issue briefs</a></div><ul class="feed">%s</ul><p class="feed-more"><a href="research.html">Reports and research</a></p></div>
-  <div><div class="band-head"><h2>Interviews</h2><a href="news.html#events">All</a></div><p class="feed-sub">Glenn Melnick, quoted and on air</p><ul class="feed">%s</ul></div>
-</div></section>
 <section class="band tinted"><div class="wrap method">
   <div><h2>About the numbers</h2></div>
   <div><p>Hospital-level figures come from California's Hospital Annual Financial Disclosure data. Everything else is a published finding, cited by author, outlet and date. If a method is borrowed, we say whose it is.</p><p class="about-links">%s</p></div>
 </div></section>
 </main>
-""" % (home_trend, themes_page.tiles(H, _EXN), home_look, home_news, home_read, home_mel, home_about)
+""" % (home_trend, latest.rail(os.getcwd(), BRIEFS, RESEARCH, cards.NEWS), themes_page.tiles(H, _EXN), home_look, home_about)
 home = home.replace('<link rel="stylesheet" href="site.css">\n', '<link rel="stylesheet" href="site.css">\n<link rel="stylesheet" href="home.css">\n<link rel="stylesheet" href="themes.css">\n')
 home = home.replace('</head>', '</head>', 1)
 write('index.html', home + tail('<script src="home.js"></script>\n'))
