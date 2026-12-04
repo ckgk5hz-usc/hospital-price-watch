@@ -219,7 +219,7 @@ TILE_SRC = {'cafamily': 'KFF and CHCF, California Health Benefits Survey 2025',
 
 
 def tiles(H, EXN):
-    """Home-page tiles: Affordability and Spending large, then the rest."""
+    """Home-page tiles: five equal topics in a row."""
     out = []
     for i, t in enumerate(THEMES):
         x = TILE.get(t['slug'], t['lead'][0])
@@ -229,5 +229,5 @@ def tiles(H, EXN):
         links = ''.join('<li><a href="theme-%s.html#s-%s">%s</a></li>' % (t['slug'], sl, H(nm)) for sl, nm, _, _ in SUBS[t['slug']])
         if t['slug'] in STORIES: links = '<li><a class="tile-story" href="%s">Story: %s</a></li>' % (STORIES[t['slug']][0], H(STORIES[t['slug']][1])) + links
         out.append('<article class="tile%s" style="--tc:%s"><a class="tile-main" href="theme-%s.html"><span class="tile-name">%s</span><span class="tile-q">%s</span><b class="tile-stat">%s</b><span class="tile-cap">%s</span>%s<span class="tile-go">Open %s</span></a><ul class="tile-links">%s</ul></article>' % (
-            ' big' if i < 2 else '', t['color'], t['slug'], H(t['name']), H(t['q']), H(stat_of(e)), H(re.sub(r'\*\*', '', e['claim']) + (' ' + TILE_NOTE[x] if x in TILE_NOTE else '')), src, H(t['name'].lower()), links))
+            '', t['color'], t['slug'], H(t['name']), H(t['q']), H(stat_of(e)), H(re.sub(r'\*\*', '', e['claim']) + (' ' + TILE_NOTE[x] if x in TILE_NOTE else '')), src, H(t['name'].lower()), links))
     return '<div class="tiles">%s</div>' % ''.join(out)
