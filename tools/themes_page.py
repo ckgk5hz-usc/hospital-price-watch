@@ -207,14 +207,27 @@ def build(root, H, head, header, tail, write, EXN, r_ex, RESEARCH, BRIEFS):
         write(f, out + tail())
 
 
+# The home tile's number answers the first half of the topic's question; it is the lead chart unless named here.
+TILE = {'affordability': 'cafamily'}   # "What do households pay": the family premium, not the skipped-care share
+TILE_NOTE = {'cafamily': 'Workers paid $7,312 of it directly.'}   # from the same survey (see the chart's source)
+# Short source line under each tile's number (the chart's full source is one click away).
+TILE_SRC = {'cafamily': 'KFF and CHCF, California Health Benefits Survey 2025',
+            'ohcagrowth': 'HCAI Office of Health Care Affordability, spending report for 2023 to 2024',
+            'ipprice': 'HCAI hospital measurement data, 2023, computed on this site',
+            'losing': 'HCAI hospital financial filings, computed on this site',
+            'maternity': 'HCAI hospital filings, 2014 to 2024, computed on this site'}
+
+
 def tiles(H, EXN):
     """Home-page tiles: Affordability and Spending large, then the rest."""
     out = []
     for i, t in enumerate(THEMES):
-        e = EXN[t['lead'][0]]
+        x = TILE.get(t['slug'], t['lead'][0])
+        e = EXN[x]
+        src = '<span class="tile-src">Source: %s</span>' % H(TILE_SRC.get(x, e['source'].split('.')[0]))
         links = ''.join('<li><a href="%s">%s</a></li>' % (H(f), H(n)) for f, n, _ in t['tools'][:3])
         links = ''.join('<li><a href="theme-%s.html#s-%s">%s</a></li>' % (t['slug'], sl, H(nm)) for sl, nm, _, _ in SUBS[t['slug']])
         if t['slug'] in STORIES: links = '<li><a class="tile-story" href="%s">Story: %s</a></li>' % (STORIES[t['slug']][0], H(STORIES[t['slug']][1])) + links
-        out.append('<article class="tile%s" style="--tc:%s"><a class="tile-main" href="theme-%s.html"><span class="tile-name">%s</span><span class="tile-q">%s</span><b class="tile-stat">%s</b><span class="tile-cap">%s</span><span class="tile-go">Open %s</span></a><ul class="tile-links">%s</ul></article>' % (
-            ' big' if i < 2 else '', t['color'], t['slug'], H(t['name']), H(t['q']), H(stat_of(e)), H(re.sub(r'\*\*', '', e['claim'])), H(t['name'].lower()), links))
+        out.append('<article class="tile%s" style="--tc:%s"><a class="tile-main" href="theme-%s.html"><span class="tile-name">%s</span><span class="tile-q">%s</span><b class="tile-stat">%s</b><span class="tile-cap">%s</span>%s<span class="tile-go">Open %s</span></a><ul class="tile-links">%s</ul></article>' % (
+            ' big' if i < 2 else '', t['color'], t['slug'], H(t['name']), H(t['q']), H(stat_of(e)), H(re.sub(r'\*\*', '', e['claim']) + (' ' + TILE_NOTE[x] if x in TILE_NOTE else '')), src, H(t['name'].lower()), links))
     return '<div class="tiles">%s</div>' % ''.join(out)

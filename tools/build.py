@@ -374,7 +374,7 @@ home += """<main id="main">
 %s
 <section class="band themes-band" id="topics"><div class="wrap">
   <div class="band-head"><h2>Topics</h2><a href="exhibits.html">All charts</a></div>
-  <p class="band-lede">Five questions about California health care costs. Each topic has its key numbers, a short visual story, charts by sub-topic, news and research.</p>
+  <p class="band-lede">Five questions, from what a family pays for coverage to whether the local hospital stays open. Each topic has key numbers, a short story, charts by sub-topic, news and research.</p>
   %s
 </div></section>
 <section class="band tinted" id="lookup"><div class="wrap">

@@ -13,6 +13,7 @@
 .tile-stat{font:500 2.3rem/1.05 var(--serif);margin-top:10px;font-variant-numeric:tabular-nums;color:var(--tc)}
 .tile.big .tile-stat{font-size:2.9rem}
 .tile-cap{font-size:.9rem;color:var(--ink-2);line-height:1.45}
+.tile-src{margin-top:6px;font-size:.78rem;color:var(--ink-3);line-height:1.4}
 .tile-go{margin-top:auto;padding-top:10px;font:600 .9rem var(--sans);color:var(--tc)}
 .tile-main:hover .tile-go{text-decoration:underline}
 .tile-links{list-style:none;margin:0;padding:10px 22px 16px;display:flex;flex-wrap:wrap;gap:6px 16px;border-top:1px solid color-mix(in srgb,var(--tc) 18%,var(--rule));font-size:.875rem}
