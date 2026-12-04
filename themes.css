@@ -119,3 +119,5 @@
 .ki .ki-g{margin-top:26px}
 .ki .ki-g h3{font-size:.95rem;margin-bottom:2px}
 .ki .ki-g>.sub{margin:0 0 12px;font-size:.88rem}
+/* line up the "Open …" links: each tile spans two shared rows (main, links) */
+@supports(grid-template-rows:subgrid){@media(min-width:621px){.tiles .tile{display:grid;grid-row:span 2;grid-template-rows:subgrid;row-gap:0}}}
