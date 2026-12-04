@@ -1,9 +1,35 @@
 {
- "generated": "2026-12-03T13:19:20+00:00",
+ "generated": "2026-12-04T19:42:03+00:00",
  "queries": 109,
  "failed_queries": [],
- "count": 184,
+ "count": 186,
  "items": [
+  {
+   "id": "0bbc7277bfd2",
+   "title": "Tackling California’s Health Care Affordability Crisis",
+   "source": "California Health Care Foundation",
+   "date": "2026-12-04",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16LTg3VFo0WUFfbC1jRzl4N0xXak8zcURVMTNBSjJyRGJxZEV1MTRXVGxBSDdTV2ttSVVLbXBWSUhfN2t2YmE2cWtvVUpMYmJGWHBTSzJ2MVh0LTcwQnhjdVEzUUtsdWZCTi04ZWlTVERCLTcxdXRsQ1V1Yw?oc=5",
+   "place": "california",
+   "state": null,
+   "figure": null,
+   "found_via": "California",
+   "kind": "cost",
+   "tier": "research"
+  },
+  {
+   "id": "4eeb7ddaf119",
+   "title": "State funds may offset some Obamacare cuts, but many Californians don’t know it",
+   "source": "Times of San Diego",
+   "date": "2026-12-04",
+   "url": "https://timesofsandiego.com/health/2026/12/04/state-funds-may-offset-some-obamacare-cuts-but-many-californians-dont-know-it/",
+   "place": "california",
+   "state": null,
+   "figure": null,
+   "found_via": "direct feed",
+   "kind": "cost",
+   "tier": "metro"
+  },
   {
    "id": "5e576c609b07",
    "title": "Rising health care costs are not affecting states equally",
@@ -2332,6 +2358,19 @@
    "tier": "official"
   },
   {
+   "id": "284cb64ba904",
+   "title": "California nearly achieved universal healthcare. Now, millions are losing coverage",
+   "source": "Los Angeles Times",
+   "date": "2026-08-21",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRkxBYnVad1hST2dCdDZsT3psY0lBTFNpY1piVmdkYlY5NXRpd2tEVTRmMHltTGtkckttRE9SOEVGdlFPZVJTR3hMbTVnS0ppRVJ4ZlhCU3BReVJ0UDMwWkVjNWs1SWRsVV81OXgxTkxaZXZSY21Za3pOQlFUVml5WWdxMG15UG92SW5IeGtHWHZnb05FMUVUYklvYW45SlNTdzh2TnBRcWVmcS04SUpGNHRMMjZnUzRSQjFJZWpwWUYyS3V4YllBUEN0RUI?oc=5",
+   "place": "california",
+   "state": null,
+   "figure": null,
+   "found_via": "California",
+   "kind": "cost",
+   "tier": "national"
+  },
+  {
    "id": "f4f97b81130a",
    "title": "State Lists Santa Barbara Cottage Hospital as One of 7 ‘High-Cost Outliers’",
    "source": "Noozhawk",
@@ -2382,19 +2421,6 @@
    "found_via": "California",
    "kind": "cost",
    "tier": "public_media"
-  },
-  {
-   "id": "58dfd0323415",
-   "title": "Santa Barbara’s Cottage Health Braces for $40M Spike in Uninsured Patients",
-   "source": "The Santa Barbara Independent",
-   "date": "2026-08-05",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPclAzWFhqZS1POWdNS3REc3FXTU1pNDV6ZWpFZ1VTUnZFMVV1b0RSLXV3c0pya3dIVG5nX2pCRkI5MGFjaXhDR3U1MHE0dHhocmZjR3RvSDRrNzFkUnJocjNRS090SndxNWswRmhvRXB5VGw5RXFUVEt1MmZjcDNaX2QwTThIcnFsMF9KZndRWjZxdUhsbnRlOFlVNWVla1RoNnVBMnBPcmFhSTZiRkNKVXJ3?oc=5",
-   "place": "california",
-   "state": null,
-   "figure": null,
-   "found_via": "California",
-   "kind": "cost",
-   "tier": "metro"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T13:19:08+00:00",
+ "generated": "2026-12-04T19:41:50+00:00",
  "mode": "rules-only (no ANTHROPIC_API_KEY)",
  "model": null,
  "feeds": [
@@ -124,8 +124,168 @@
    "error": null
   }
  ],
- "count": 336,
+ "count": 353,
  "items": [
+  {
+   "id": "f7363374a2f4",
+   "title": "A Billionaire and a Senator Propose Ideas To Fix US Healthcare",
+   "url": "https://kffhealthnews.org/health-care-costs/mark-cuban-andy-kim-how-would-you-fix-it-american-healthcare-wamu-health-hub/",
+   "source": "KFF Health News",
+   "date": "2026-12-04",
+   "summary": "Many Americans feel that the U.S. healthcare system is broken. How to fix it? KFF Health News chief Washington correspondent Julie Rovner appeared on WAMU’s “Health Hub” to share ideas she heard from entrepreneur Mark Cuban and Senate health committee member Andy Kim of New Jersey.",
+   "place": "state",
+   "state": "New Jersey",
+   "topics": [
+    "policy"
+   ],
+   "subtopics": [
+    "policy/congress"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-04T19:41:50+00:00"
+  },
+  {
+   "id": "10a8eaebe9ed",
+   "title": "How Shaq’s Company Piggybacked Onto a $16M Medicaid Contract",
+   "url": "https://kffhealthnews.org/medicaid/shaquille-oneal-medicaid-eligibility-work-requirements-contract-piggybacking-missouri/",
+   "source": "KFF Health News",
+   "date": "2026-12-04",
+   "summary": "The GOP’s One Big Beautiful Bill Act represents a big business opportunity for companies looking to cash in on lucrative government contracts.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "access"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-04T19:41:50+00:00"
+  },
+  {
+   "id": "b99097711c27",
+   "title": "A Look at Medicaid Enrollment Trends Using Different Data Sources",
+   "url": "https://www.kff.org/medicaid/a-look-at-medicaid-enrollment-trends-using-different-data-sources/",
+   "source": "KFF",
+   "date": "2026-12-04",
+   "summary": "There are several sources of Medicaid enrollment and coverage data, and the different data sources can be useful for answering different research questions. This data note describes the various sources of Medicaid enrollment and coverage data and examines what they tell us about Medicaid enrollment…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "access"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-04T19:41:50+00:00"
+  },
+  {
+   "id": "3ea18d826c85",
+   "title": "Medicare Program Integrity: Efforts to Reduce Improper Payments, Fraud, Waste and Abuse",
+   "url": "https://www.kff.org/medicare/medicare-program-integrity-efforts-to-reduce-improper-payments-fraud-waste-and-abuse/",
+   "source": "KFF",
+   "date": "2026-12-04",
+   "summary": "This brief explains fraud, waste, abuse, and improper payments in Medicare, describes actions taken to promote Medicare program integrity, including those that predated the Trump administration, and highlights Trump administration initiatives related to reducing fraud, waste, and abuse in Medicare…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "policy"
+   ],
+   "subtopics": [
+    "policy/courts-enforcement"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-04T19:41:50+00:00"
+  },
+  {
+   "id": "734550fc5a84",
+   "title": "Repealing Big Beautiful Bill’s healthcare provisions would cost $2T, conservative think tank warns",
+   "url": "https://www.healthcaredive.com/news/repealing-big-beautiful-bills-healthcare-provisions-would-cost-2t-conser/876418/",
+   "source": "Healthcare Dive",
+   "date": "2026-12-04",
+   "summary": "Democrats want to undo the reconciliation law's healthcare provisions. But the Paragon Health Institute says a repeal would balloon federal spending, hike up premiums and benefit powerful hospitals and insurers.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "access",
+    "insurance",
+    "policy"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts",
+    "insurance/coverage-insurers",
+    "policy/congress"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-04T19:41:50+00:00"
+  },
+  {
+   "id": "8cce7f1ce1ec",
+   "title": "UnitedHealthcare, Temple Health secure new Medicaid contract agreement",
+   "url": "https://www.fiercehealthcare.com/payers/unitedhealthcare-temple-health-secure-new-medicaid-contract-agreement",
+   "source": "Fierce Healthcare",
+   "date": "2026-12-04",
+   "summary": "The two organizations are also working to invest in initiatives aimed at addressing barriers to better health and expanding care access for underserved populations across Pennsylvania.",
+   "place": "state",
+   "state": "Pennsylvania",
+   "topics": [
+    "access",
+    "insurance"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts",
+    "insurance/insurer-performance"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-04T19:41:50+00:00"
+  },
+  {
+   "id": "a636ca8f3034",
+   "title": "Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding",
+   "url": "https://www.statnews.com/2026/12/04/indian-health-service-tribal-patients-doctors/?utm_campaign=rss",
+   "source": "STAT",
+   "date": "2026-12-04",
+   "summary": "“There is a trust and treaty obligation going unmet, and Congress should close the gap,” write physicians Adriann Begay and Sriram Shamasunder.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "policy"
+   ],
+   "subtopics": [
+    "policy/congress"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-04T19:41:50+00:00"
+  },
+  {
+   "id": "ea3cfc167cc6",
+   "title": "Healthcare billing fraud: 10 recent cases",
+   "url": "https://www.beckershospitalreview.com/legal-regulatory-issues/healthcare-billing-fraud-10-recent-cases-47/",
+   "source": "Becker's Hospital Review",
+   "date": "2026-12-04",
+   "summary": "From a former Las Vegas physician who billed Medicaid while traveling abroad to a Mississippi businessman sentenced for his role in a $19 million scheme, here are 10 healthcare billing fraud cases Becker’s has reported since Nov. 12: 1. A Garden Grove, Calif., hospice owner was sentenced to 15…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "policy",
+    "access"
+   ],
+   "subtopics": [
+    "policy/courts-enforcement",
+    "access/medicaid-cuts"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-04T19:41:50+00:00"
+  },
   {
    "id": "5e576c609b07",
    "title": "Rising health care costs are not affecting states equally",
@@ -187,6 +347,170 @@
    "verified_by": "rules-only",
    "link_ok": null,
    "fetched_at": "2026-12-03T13:19:08+00:00"
+  },
+  {
+   "id": "52269b307590",
+   "title": "5 Questions and Answers About Medicaid Enrollees Who Use Long-Term Care (LTC)",
+   "url": "https://www.kff.org/medicaid/5-questions-and-answers-about-medicaid-enrollees-who-use-long-term-care-ltc/",
+   "source": "KFF",
+   "date": "2026-12-03",
+   "summary": "Medicaid factors that could put pressure on states to restrict spending and access to long-term care (LTC) include tightening fiscal conditions for state budgets, major reductions in federal Medicaid spending from the 2025 reconciliation law, and new federal efforts to address fraud, waste, and…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "access",
+    "policy"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts",
+    "access/behavioral-health-access",
+    "policy/congress"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-04T19:41:50+00:00"
+  },
+  {
+   "id": "f0418df38a60",
+   "title": "Pauses in Federal Medicaid Funding for California: A Timeline of Events",
+   "url": "https://www.kff.org/medicaid/pauses-in-federal-medicaid-funding-for-california-a-timeline-of-events/",
+   "source": "KFF",
+   "date": "2026-12-03",
+   "summary": "Between May and October 2026, the Centers for Medicare and Medicaid Services paused a cumulative $3.4 billion in federal Medicaid funding for California, $2.8 billion of which was spent on home care services provided through the state’s In-Home Supportive Services program. This policy watch…",
+   "place": "california",
+   "state": null,
+   "topics": [
+    "access"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-04T19:41:50+00:00"
+  },
+  {
+   "id": "08f9a512d0af",
+   "title": "Pauses in Federal Medicaid Funding for Minnesota: A Timeline of Events",
+   "url": "https://www.kff.org/medicaid/pauses-in-federal-medicaid-funding-for-minnesota-a-timeline-of-events/",
+   "source": "KFF",
+   "date": "2026-12-03",
+   "summary": "Between February and July 2026, the Centers for Medicare and Medicaid Services paused a cumulative $549.7 million in federal Medicaid funding for Minnesota, $519.2 million of which has been contested by the state. This policy watch provides a timeline of events related to federal payment deferral…",
+   "place": "state",
+   "state": "Minnesota",
+   "topics": [
+    "access"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-04T19:41:50+00:00"
+  },
+  {
+   "id": "0eb13948f8af",
+   "title": "UnitedHealthcare pledges fewer coverage changes, faster doctor payments in 2027",
+   "url": "https://www.healthcaredive.com/news/unitedhealthcare-limits-coverage-changes-speeds-payment-noel-pledge/876187/",
+   "source": "Healthcare Dive",
+   "date": "2026-12-03",
+   "summary": "The changes, announced by CEO Tim Noel at a healthcare conference Wednesday, come as the insurance juggernaut works to improve its often acrimonious relationship with clinicians.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance"
+   ],
+   "subtopics": [
+    "insurance/insurer-performance"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-04T19:41:50+00:00"
+  },
+  {
+   "id": "40f0674edb7a",
+   "title": "UnitedHealthcare CEO Tim Noel says insurer has new targets for a simpler provider experience",
+   "url": "https://www.fiercehealthcare.com/payers/unitedhealthcare-ceo-tim-noel-says-insurer-aiming-simplify-provider-experience",
+   "source": "Fierce Healthcare",
+   "date": "2026-12-03",
+   "summary": "UnitedHealthcare is poised to release a set of commitments aimed at smoothing out the insurer's relationship with providers, CEO Tim Noel said at a conference this week.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance"
+   ],
+   "subtopics": [
+    "insurance/coverage-insurers",
+    "insurance/insurer-performance"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-04T19:41:50+00:00"
+  },
+  {
+   "id": "c96fa7db19e0",
+   "title": "Sutter Health, Community Memorial Healthcare exploring affiliation",
+   "url": "https://www.fiercehealthcare.com/providers/sutter-health-community-memorial-healthcare-exploring-affiliation",
+   "source": "Fierce Healthcare",
+   "date": "2026-12-03",
+   "summary": "Community Memorial Healthcare, a two-hospital nonprofit in Southern California, would potentially join the larger system in the wake of its major merger with Allina Health.",
+   "place": "california",
+   "state": null,
+   "topics": [
+    "markets",
+    "finances"
+   ],
+   "subtopics": [
+    "markets/antitrust",
+    "finances/margins-profits"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-04T19:41:50+00:00"
+  },
+  {
+   "id": "acb1f61586ca",
+   "title": "STAT+: Will states delay enforcement of Medicaid work requirements?",
+   "url": "https://www.statnews.com/2026/12/03/medicaid-work-requirements-loom-measles-outbreak-vaccines-dc-diagnosis/?utm_campaign=rss",
+   "source": "STAT",
+   "date": "2026-12-03",
+   "summary": "States are struggling with new Medicaid rules, and how to curb the measles crisis.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "access",
+    "policy"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts",
+    "policy/state-policy"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-04T19:41:50+00:00"
+  },
+  {
+   "id": "2376bee53c08",
+   "title": "Georgetown CHIR-Urban Institute Comments on CMS’ Implementation of Marketplace Changes",
+   "url": "https://chir.georgetown.edu/georgetown-chir-urban-institute-comments-on-cms-implementation-of-marketplace-changes/",
+   "source": "Georgetown CHIR",
+   "date": "2026-12-03",
+   "summary": "CHIR and Urban Institute experts recently teamed up to respond to CMS' proposed rule implementing the most dramatic changes to Marketplace rules and operations since the Affordable Care Act was first implemented. Although CMS made some efforts to mitigate the worst harms to consumers, their comment…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance",
+    "policy",
+    "prices"
+   ],
+   "subtopics": [
+    "insurance/marketplace-premiums",
+    "policy/federal-rules",
+    "prices/affordability-spending"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-04T19:41:50+00:00"
   },
   {
    "id": "3453855e9d7e",
@@ -334,6 +658,27 @@
    "verified_by": "rules-only",
    "link_ok": null,
    "fetched_at": "2026-12-03T13:19:08+00:00"
+  },
+  {
+   "id": "ceee916fb953",
+   "title": "Tracking Medicare Advantage star ratings lawsuits",
+   "url": "https://www.healthcaredive.com/news/medicare-advantage-star-ratings-lawsuits-tracker/875839/",
+   "source": "Healthcare Dive",
+   "date": "2026-12-02",
+   "summary": "Billion of dollars in Medicare payments are on the line. Follow the flood of star ratings lawsuits threatening the CMS' quality scoring system.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance",
+    "policy"
+   ],
+   "subtopics": [
+    "insurance/medicare-advantage",
+    "policy/courts-enforcement"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-04T19:41:50+00:00"
   },
   {
    "id": "1218268852ae",

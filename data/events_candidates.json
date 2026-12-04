@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T13:19:54+00:00",
+ "generated": "2026-12-04T19:42:33+00:00",
  "feeds": [
   {
    "feed": "https://schaeffer.usc.edu/feed/",
@@ -15,16 +15,9 @@
  "candidates": [
   {
    "source": "USC Price School",
-   "title": "Melnick interviewed for a story exploring whether a lawsuit against Sutter Health actually lowered hospital prices",
-   "url": "https://priceschool.usc.edu/news/melnick-interviewed-for-a-story-exploring-whether-a-lawsuit-against-sutter-health-actually-lowered-hospital-prices/",
-   "date": "2026-11-19",
-   "snippet": ""
-  },
-  {
-   "source": "USC Price School",
-   "title": "Melnick interviewed in a story about struggling rural hospitals",
-   "url": "https://priceschool.usc.edu/news/melnick-interviewed-in-a-story-about-struggling-rural-hospitals/",
-   "date": "2026-11-18",
+   "title": "Melnick interviewed about the healthcare challenges facing California Gov.-elect Xavier Becerra",
+   "url": "https://priceschool.usc.edu/news/melnick-interviewed-about-the-healthcare-challenges-facing-california-gov-elect-xavier-becerra/",
+   "date": "2026-12-04",
    "snippet": ""
   }
  ]
