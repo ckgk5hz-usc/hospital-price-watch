@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T19:41:50+00:00",
+ "generated": "2026-12-05T19:13:39+00:00",
  "mode": "rules-only (no ANTHROPIC_API_KEY)",
  "model": null,
  "feeds": [
@@ -124,8 +124,27 @@
    "error": null
   }
  ],
- "count": 353,
+ "count": 359,
  "items": [
+  {
+   "id": "edafb4b53654",
+   "title": "Journalists Discuss Iowa Lead Detonation, ‘Medicare for All,’ and ACA Open Enrollment",
+   "url": "https://kffhealthnews.org/on-air/december-5-2026-caregiving-m4a-iowa-lead-upf-measles-aca-open-enrollment/",
+   "source": "KFF Health News",
+   "date": "2026-12-05",
+   "summary": "KFF Health News journalists made the rounds on national and local media recently to discuss topical stories. Here’s a collection of their appearances.",
+   "place": "state",
+   "state": "Iowa",
+   "topics": [
+    "insurance"
+   ],
+   "subtopics": [
+    "insurance/marketplace-premiums"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-05T19:13:39+00:00"
+  },
   {
    "id": "f7363374a2f4",
    "title": "A Billionaire and a Senator Propose Ideas To Fix US Healthcare",
@@ -285,6 +304,89 @@
    "verified_by": "rules-only",
    "link_ok": null,
    "fetched_at": "2026-12-04T19:41:50+00:00"
+  },
+  {
+   "id": "9086d85e5344",
+   "title": "Sutter Health eyes deal to add two-hospital Southern California system",
+   "url": "https://www.healthcaredive.com/news/sutter-health-community-memorial-deal-california-hospitals/876434/",
+   "source": "Healthcare Dive",
+   "date": "2026-12-04",
+   "summary": "The affiliation is Sutter Health’s second major partnership push of the year. It would add two hospitals and dozens of outpatient sites in Southern California to Sutter’s network.",
+   "place": "california",
+   "state": null,
+   "topics": [
+    "markets"
+   ],
+   "subtopics": [
+    "markets/mergers",
+    "markets/antitrust"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-05T19:13:39+00:00"
+  },
+  {
+   "id": "0c44932faf0a",
+   "title": "CBO analyzes potential impact, savings from hospital price caps",
+   "url": "https://www.fiercehealthcare.com/regulatory/cbo-analyzes-potential-impact-savings-hospital-price-caps",
+   "source": "Fierce Healthcare",
+   "date": "2026-12-04",
+   "summary": "A recent report from the Congressional Budget Office examines policy changes to lower costs in commercial plans—and payers are leaning in.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "prices",
+    "policy"
+   ],
+   "subtopics": [
+    "prices/price-transparency",
+    "prices/commercial-rates",
+    "policy/federal-rules"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-05T19:13:39+00:00"
+  },
+  {
+   "id": "882c70713cd6",
+   "title": "23 states planning to delay Medicaid work rules enforcement",
+   "url": "https://www.beckershospitalreview.com/finance/3-states-planning-to-delay-medicaid-work-rules-enforcement/",
+   "source": "Becker's Hospital Review",
+   "date": "2026-12-04",
+   "summary": "While Medicaid work requirements are set to kick off Jan. 1, states now have the option to take advantage of a six-month grace period. Some are jumping at the opportunity. Under the work rules, set up by HR 1, many adults enrolled in Medicaid through expansion or similar waivers would need to work…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "access",
+    "policy"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts",
+    "policy/state-policy"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-05T19:13:39+00:00"
+  },
+  {
+   "id": "bb4f231203a1",
+   "title": "Nonprofit hospitals’ neutral outlook nears tipping point: Fitch",
+   "url": "https://www.beckershospitalreview.com/finance/nonprofit-hospitals-neutral-outlook-nears-tipping-point-fitch/",
+   "source": "Becker's Hospital Review",
+   "date": "2026-12-04",
+   "summary": "Nonprofit hospitals and health systems have about one more year before federal cuts begin to shrink margins across the sector, according to a Fitch Ratings report shared with Becker’s. On Dec. 4, Fitch kept its 2027 sector outlook for U.S. nonprofit hospitals and health systems at “neutral.” The…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "finances"
+   ],
+   "subtopics": [
+    "finances/margins-profits",
+    "finances/nonprofit-status"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-05T19:13:39+00:00"
   },
   {
    "id": "5e576c609b07",
@@ -4008,6 +4110,29 @@
    "fetched_at": "2026-11-04T18:37:17+00:00"
   },
   {
+   "id": "b334e5b54e5d",
+   "title": "Explaining Health Savings Accounts in the Affordable Care Act Marketplaces",
+   "url": "https://www.healthsystemtracker.org/access-affordability/explaining-health-savings-accounts-in-the-affordable-care-act-marketplaces/",
+   "source": "Peterson-KFF Health System Tracker",
+   "date": "2026-11-02",
+   "summary": "The 2025 federal budget reconciliation law (“The One Big Beautiful Bill Act” or “OBBBA”) aimed to promote the use of health savings accounts (HSAs) for Marketplace enrollees through a variety of provisions, including allowing all ACA-compliant individual market bronze and catastrophic plans sold on…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "prices",
+    "insurance",
+    "access"
+   ],
+   "subtopics": [
+    "prices/affordability-spending",
+    "insurance/marketplace-premiums",
+    "access/medicaid-cuts"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-05T19:13:39+00:00"
+  },
+  {
    "id": "3176f8d1c703",
    "title": "Rural Ohio system waiting on $80M in CMS payments",
    "url": "https://www.beckershospitalreview.com/finance/rural-ohio-system-waiting-on-80m-in-cms-payments/",
@@ -5547,6 +5672,25 @@
    "fetched_at": "2026-10-26T17:20:33+00:00"
   },
   {
+   "id": "efa22b34fb05",
+   "title": "How much is health spending expected to grow?",
+   "url": "https://www.healthsystemtracker.org/spending/how-much-is-health-spending-expected-to-grow/",
+   "source": "Peterson-KFF Health System Tracker",
+   "date": "2026-10-22",
+   "summary": "This chart collection explores how health spending is expected to grow in coming years, based on National Health Expenditure (NHE) projections data and analysis from federal actuaries and economists. A related chart collection explores how U.S. health spending has changed over time using historical…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "prices"
+   ],
+   "subtopics": [
+    "prices/affordability-spending"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-05T19:13:39+00:00"
+  },
+  {
    "summary": "",
    "state": null,
    "verified_by": "hand-checked",
@@ -6913,6 +7057,28 @@
    "fetched_at": "2026-10-20T22:46:54+00:00"
   },
   {
+   "id": "e5d76bb1109c",
+   "title": "First Look at New Hospital Price Transparency Provisions: Some Factors Complicate Price Comparisons",
+   "url": "https://www.healthsystemtracker.org/spending/first-look-at-new-hospital-price-transparency-provisions-some-factors-complicate-price-comparisons/",
+   "source": "Peterson-KFF Health System Tracker",
+   "date": "2026-10-07",
+   "summary": "Introduction The hospital price transparency (HPT) rule, promulgated by the Centers for Medicare & Medicaid Services (CMS) in 2021, requires most non-federal hospitals to publish their standard charges for each item and service they provide. Hospitals must release a machine-readable file (MRF) with…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "prices",
+    "access"
+   ],
+   "subtopics": [
+    "prices/price-transparency",
+    "prices/commercial-rates",
+    "access/medicaid-cuts"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-05T19:13:39+00:00"
+  },
+  {
    "id": "b39bee2e0f60",
    "title": "Midterm Election Update: The Affordable Care Act Marketplaces",
    "url": "https://www.kff.org/elections/midterm-election-update-the-affordable-care-act-marketplaces/",
@@ -7325,46 +7491,6 @@
    "verified_by": "rules-only",
    "link_ok": null,
    "fetched_at": "2026-10-20T22:47:41+00:00"
-  },
-  {
-   "id": "84a608b2cd7d",
-   "title": "How much and why premiums are going up for small businesses in 2027",
-   "url": "https://www.healthsystemtracker.org/brief/how-much-and-why-premiums-are-going-up-for-small-businesses-in-2027/",
-   "source": "Peterson-KFF Health System Tracker",
-   "date": "2026-08-06",
-   "summary": "Each year, health insurers submit rate filings to state regulators outlining their expectations for the coming year and proposing premium changes for Affordable Care Act (ACA)-compliant plans. This analysis examines filings in the small group market, which covers plans offered …",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "insurance",
-    "prices"
-   ],
-   "subtopics": [
-    "insurance/coverage-insurers",
-    "prices/affordability-spending"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-20T22:47:41+00:00"
-  },
-  {
-   "id": "d7c91c3b0181",
-   "title": "Keeping Medi-Cal Coverage Within Reach for People Experiencing Homelessness",
-   "url": "https://www.chcf.org/blog/2026/08/06/keeping-medi-cal-coverage-within-reach-people-experiencing-homelessness/",
-   "source": "California Health Care Foundation",
-   "date": "2026-08-06",
-   "summary": "States should have flexibility to create simplified pathways for documenting exemptions, reduce reporting burdens, and protect coverage during periods of instability.",
-   "place": "california",
-   "state": null,
-   "topics": [
-    "access"
-   ],
-   "subtopics": [
-    "access/medicaid-cuts"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-21T15:56:17+00:00"
   },
   {
    "summary": "Commentary written by Glenn Melnick.",

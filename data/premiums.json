@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-04T19:42:03+00:00",
+ "generated": "2026-12-05T19:13:51+00:00",
  "queries": 109,
  "failed_queries": [],
- "count": 186,
+ "count": 187,
  "items": [
   {
    "id": "0bbc7277bfd2",
@@ -1134,6 +1134,19 @@
    "found_via": "California",
    "tier": "official",
    "kind": "premium"
+  },
+  {
+   "id": "f06066a9f8c0",
+   "title": "With Rising Healthcare Costs, netWell™ HealthShare Announces No Rate Increase for 2027",
+   "source": "Bergen Record",
+   "date": "2026-10-13",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSnNDT3hDMFhOVExuajY3azNEZ1BUSVNEUzlHcmEyS1VFWktzUkRuT1Qtc1dVRFFCTndnMk9GTm03RWgzWjNoVHNTbko5M1hsX0QzeTBKTWgtUDNxTTZMMUFTTHRwazhlTGk2SHdET2gwU0FURi1jZFBYbXM4UTRTRXh4X2ZNc211XzF2d2FVV0pPY2VYR21USFVGVkJnT3YxclNUSTFub3NHNXEwZzh6NldWU3ZHYVVHODZRN01hT29YQkN4VkdKQnozNXFIc29ON2lzREVlaw?oc=5",
+   "place": "national",
+   "state": null,
+   "figure": null,
+   "found_via": "California",
+   "kind": "premium",
+   "tier": "metro"
   },
   {
    "id": "9801eae8c35a",
