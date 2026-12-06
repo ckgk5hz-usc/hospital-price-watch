@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T19:13:39+00:00",
+ "generated": "2026-12-06T19:15:03+00:00",
  "mode": "rules-only (no ANTHROPIC_API_KEY)",
  "model": null,
  "feeds": [
@@ -124,7 +124,7 @@
    "error": null
   }
  ],
- "count": 359,
+ "count": 358,
  "items": [
   {
    "id": "edafb4b53654",
@@ -7470,27 +7470,6 @@
    "subtopics": [
     "access/medicaid-cuts"
    ]
-  },
-  {
-   "id": "99035ed2606a",
-   "title": "The New Uninsured: Why California Needs a Coordinated Statewide Response",
-   "url": "https://www.chcf.org/blog/2026/08/07/new-uninsured-why-california-needs-coordinated-statewide-response/",
-   "source": "California Health Care Foundation",
-   "date": "2026-08-07",
-   "summary": "CHCF health policy director testifies to lawmakers about millions of people losing Medi-Cal coverage, and what the state can do about it.",
-   "place": "california",
-   "state": null,
-   "topics": [
-    "insurance",
-    "access"
-   ],
-   "subtopics": [
-    "insurance/coverage-insurers",
-    "access/medicaid-cuts"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-20T22:47:41+00:00"
   },
   {
    "summary": "Commentary written by Glenn Melnick.",

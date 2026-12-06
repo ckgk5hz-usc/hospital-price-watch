@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-05T19:13:51+00:00",
+ "generated": "2026-12-06T19:15:12+00:00",
  "queries": 109,
  "failed_queries": [],
- "count": 187,
+ "count": 185,
  "items": [
   {
    "id": "0bbc7277bfd2",
@@ -2402,32 +2402,6 @@
    "source": "LAist",
    "date": "2026-08-18",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQczAzV0xneGlSRHpaV2VMa1ZualkzR0FiVzk1aUZFY0drZHdfY3M1NS1iR25XZWhZTXJtbjFXX1V0NHNhWWVTdlN6c2xhTjBPMGxNNkRQaldaVTdKT3NlbGpmVW5PY0dTSEVnMGJ1VUZtdXJHb3hIS285elExUnNKdVZfYUpsZzdGejJQaXBNM19TdjhJZTJCejRKczd2ZlpneFlsUlRnQ1psUEd1SjZpbHBobTJDZWhvRU1xSg?oc=5",
-   "place": "california",
-   "state": null,
-   "figure": null,
-   "found_via": "California",
-   "kind": "cost",
-   "tier": "public_media"
-  },
-  {
-   "id": "bf70b25aa714",
-   "title": "Medicaid cuts could hit your ER wait time and premium, not just Medi-Cal",
-   "source": "CalMatters",
-   "date": "2026-08-07",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QdmNvcUtkNjFTNlZuUjJkLTcxZTdEMzE1dHFTdWtnRmoyeEtnN3BHVHp5TF9Ga1psU09fSk15emtidy1Vbzk1QU9TZm9SMnlqVTU2ZFdlMWI2eGViNVBicHYtdENDY25ab0M5cTBYd2VlZ1J1YzRXNmx3?oc=5",
-   "place": "california",
-   "state": null,
-   "figure": null,
-   "found_via": "California",
-   "kind": "cost",
-   "tier": "nonprofit"
-  },
-  {
-   "id": "c7e5222e9dd5",
-   "title": "Medi-Cal cuts; San Diego caregivers owed stolen wages; Public backlash to data centers",
-   "source": "KPBS",
-   "date": "2026-08-07",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOb2ZEVkpmNnlnYVptRTNhakttb3JfN3NXNy1ZaEppTDBwWUJJX0Y3Z3ZfYlQzLWhOMVhuRVV4ZkEzaDFoWTl0VnE0LUdmMVYtMEZPYndySjRFa2FYT0dWXzlON2lqUHFNd0JSMEdyNFRXTUFOWWRlaC1aN3VwbGI2LUZiWng5clExdVYxX1FiMjVzaExfcTlmMVV4bWFKNkh5R011RkxBeGo1U0pqTlhzSlQ2eU93RWtqdVVhRF90b19BNDhySVZjN193?oc=5",
    "place": "california",
    "state": null,
    "figure": null,
