@@ -92,7 +92,7 @@ def ext(u): return ' target="_blank" rel="noopener"' if u.startswith('http') els
 
 # Site map: one list drives the top nav, the footer and the home-page directory. (label, page) or (group, [(page, label, what it shows)]).
 import themes_page
-SITE = [('Topics', [('theme-%s.html' % t['slug'], t['name'], t['q']) for t in themes_page.THEMES] + [('exhibits.html', 'All charts', 'Every chart on the site in one library, filtered by topic, with downloads')]),
+SITE = [('Topics', [('theme-%s.html' % t['slug'], t['name'], t['q']) for t in themes_page.THEMES] + [('dashboard.html', 'At a glance', 'Key numbers on costs, prices, finances and access, each with its trend'), ('exhibits.html', 'All charts', 'Every chart on the site in one library, filtered by topic, with downloads')]),
         ('Look up', [('hospital.html', 'Hospitals', "Search by name or ZIP code: finances, prices and quality, or two side by side"),
                      ('hospital-prices.html', 'Hospital prices', 'What insurers and Medicare paid every hospital, in one sortable table'),
                      ('county.html', 'Counties and districts', 'Each of 58 counties, or each congressional district: hospitals, prices, premiums, closures'),
@@ -373,7 +373,7 @@ home += """<main id="main">
 </div></section>
 %s
 <section class="band themes-band" id="topics"><div class="wrap">
-  <div class="band-head"><h2>Topics</h2><a href="exhibits.html">All charts</a></div>
+  <div class="band-head"><h2>Topics</h2><span class="band-links"><a href="dashboard.html">Key numbers at a glance</a><a href="exhibits.html">All charts</a></span></div>
   <p class="band-lede">Five questions, from what a family pays for coverage to whether the local hospital stays open. Each topic has key numbers, a short story, charts by sub-topic, news and research.</p>
   %s
 </div></section>
@@ -436,6 +436,8 @@ mini = ''.join('<a href="%s">%s</a>' % (f, t) for lab, x in SITE for f, t in ([(
 ex = _re.sub(r'<!--MININAV-->.*?<!--/MININAV-->', lambda m: '<!--MININAV--><nav class="mini" aria-label="Site">' + mini + '</nav><!--/MININAV-->', ex, flags=_re.S)
 ex = _re.sub(r'<!--FOOTER-->.*?<!--/FOOTER-->', lambda m: '<!--FOOTER-->\n' + FOOTER + '<!--/FOOTER-->', ex, flags=_re.S)
 write('explorer.html', ex)
+import dashboard_page
+print('dashboard indicators', dashboard_page.build(H, head, header, tail, write, _EXN))
 import glossary_page
 glossary_page.build(os.getcwd(), H, head, header, tail, write)
 

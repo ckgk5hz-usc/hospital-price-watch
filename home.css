@@ -13,6 +13,7 @@
 .band.tinted{background:var(--wash)}
 .band-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:8px}
 .band-head a{font-weight:600;font-size:.9375rem}
+.band-links{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:flex-end}
 .tool-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
 .facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0}
 .facts div{background:var(--paper);border:1px solid var(--rule);border-radius:var(--r-md);padding:18px 20px}
