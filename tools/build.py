@@ -250,7 +250,11 @@ def r_ex(e):
         ''.join('<th scope="col">%s</th>' % H(h) for h in hd[:-1]), ''.join('<tr><th scope="row">%s</th>%s</tr>' % (H(str(r[0])), ''.join('<td>%s</td>' % H('{:,}'.format(v) if isinstance(v, (int, float)) else str(v)) for v in r[1:-1])) for r in rows))
     plain = re.sub(r'\*\*', '', e['claim'])
     cite = 'Hospital Price Watch, "%s" Exhibit, %s. Source: %s %sexhibits.html#%s' % (plain, e['date'][:7], e['source'], BASE, e['id'])
-    acts = '<div class="exacts"><a href="data/downloads/exhibits/%s.csv" download>Data (CSV)</a><button type="button" class="link-btn" data-copy="%sexhibits.html#%s">Copy link</button><button type="button" class="link-btn" data-copy="%s">Copy citation</button><button type="button" class="link-btn" data-copy="%s">Embed</button></div>' % (e['id'], BASE, e['id'], H(cite), H('<iframe src="%sembed/%s.html" title="%s" width="100%%" height="%d" style="border:0;max-width:640px" loading="lazy"></iframe>' % (BASE, e['id'], plain, embed_height(e))))
+    from urllib.parse import quote as _q
+    _u, _t = '%sexhibits.html#%s' % (BASE, e['id']), plain + ' (Hospital Price Watch)'
+    share = '<span class="exshare">Share: <a href="mailto:?subject=%s&amp;body=%s" rel="noopener">Email</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=%s" target="_blank" rel="noopener">LinkedIn</a><a href="https://bsky.app/intent/compose?text=%s" target="_blank" rel="noopener">Bluesky</a></span>' % (
+        _q(_t), _q(_u), _q(_u, safe=''), _q((plain if len(plain) < 200 else plain[:197].rsplit(' ', 1)[0] + '…') + ' ' + _u))
+    acts = '<div class="exacts"><a href="data/downloads/exhibits/%s.csv" download>Data (CSV)</a><button type="button" class="link-btn" data-copy="%sexhibits.html#%s">Copy link</button><button type="button" class="link-btn" data-copy="%s">Copy citation</button><button type="button" class="link-btn" data-copy="%s">Embed</button>%s</div>' % (e['id'], BASE, e['id'], H(cite), H('<iframe src="%sembed/%s.html" title="%s" width="100%%" height="%d" style="border:0;max-width:640px" loading="lazy"></iframe>' % (BASE, e['id'], plain, embed_height(e))), share)
     return cards.card(e, attrs(e), chart, ex_rows, table.replace('<details class="extable"><summary>Show the numbers</summary>', '').replace('</div></details>', '</div>'), acts, KIND[e['kind']], tags(e))
 
 def embed_height(e):
