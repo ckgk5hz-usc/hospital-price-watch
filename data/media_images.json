@@ -11,10 +11,6 @@
 "checked": "2026-12-04",
 "img": "https://i0.wp.com/calmatters.org/wp-content/uploads/2024/12/121724-Doctor-Hospital-GETTY-CM-01.jpg?fit=2000%2C1333&ssl=1"
 },
-"https://calmatters.org/commentary/2026/11/rural-maternity-wards-close-california/": {
-"checked": "2026-12-04",
-"img": "https://calmatters.org/wp-content/uploads/2026/11/032224-MLK-Maternity-JAH-CM-54.jpg"
-},
 "https://calmatters.org/health/2023/04/hospital-closures-california": {
 "checked": "2026-12-04",
 "img": "https://i0.wp.com/calmatters.org/wp-content/uploads/2022/06/033023-Hollister-Hospital-LV_10-CM.jpg?fit=2000%2C1333&ssl=1"
@@ -35,10 +31,6 @@
 "checked": "2026-12-04",
 "img": "https://healthcostinstitute.org/wp-content/uploads/images/easyblog_articles/759/Screenshot-2025-07-14-141748.png"
 },
-"https://kffhealthnews.org/elections/california-healthcare-costs-affordability-debt-governor-race-becerra-hilton/": {
-"checked": "2026-12-04",
-"img": "https://kffhealthnews.org/wp-content/uploads/sites/8/2026/10/GettyImages-2300194990.jpg"
-},
 "https://kffhealthnews.org/health-care-costs/health-industry-consolidation-mergers-hospitals-doctors-rising-costs-obamacare-not-key-culprit": {
 "checked": "2026-12-04",
 "img": "https://kffhealthnews.org/wp-content/uploads/sites/8/2025/12/GettyImages-2160194387.jpg"
@@ -47,13 +39,13 @@
 "checked": "2026-12-04",
 "img": "https://kffhealthnews.org/wp-content/uploads/sites/8/2026/12/kim-cuban.jpg"
 },
+"https://kffhealthnews.org/medicaid/medicaid-employers-pay-fair-share-low-wage-workers-becerra-california-new-jersey/": {
+"checked": "2026-12-08",
+"img": "https://kffhealthnews.org/wp-content/uploads/sites/8/2026/12/Becerra.jpg"
+},
 "https://kffhealthnews.org/medicaid/seiu-uhw-union-healthcare-industry-california-ballot-initiatives-clinic-executive-pay/": {
 "checked": "2026-12-04",
 "img": "https://kffhealthnews.org/wp-content/uploads/sites/8/2026/06/GettyImages-1411010011-resized.jpg"
-},
-"https://kffhealthnews.org/medicaid/shaquille-oneal-medicaid-eligibility-work-requirements-contract-piggybacking-missouri/": {
-"checked": "2026-12-04",
-"img": "https://kffhealthnews.org/wp-content/uploads/sites/8/2026/12/GettyImages-1691323964.jpg"
 },
 "https://kffhealthnews.org/on-air/december-5-2026-caregiving-m4a-iowa-lead-upf-measles-aca-open-enrollment/": {
 "checked": "2026-12-05",
@@ -111,14 +103,6 @@
 "checked": "2026-12-04",
 "img": "https://qtxasset.com/quartz/qcloud5/media/image/fiercehealthcare/1635360990/UnitedHealthcare_sign.jpg/UnitedHealthcare_sign.jpg?VersionId=mRAMc4oGgCt6.6zJw_PKJwe2kXPjRXqW"
 },
-"https://www.fiercehealthcare.com/providers/sutter-health-community-memorial-healthcare-exploring-affiliation": {
-"checked": "2026-12-04",
-"img": "https://qtxasset.com/quartz/qcloud5/media/image/commmemm.png?VersionId=jTVq_xqJk0Hw6zBIPvz.fQe3zrbdTITC"
-},
-"https://www.fiercehealthcare.com/regulatory/cbo-analyzes-potential-impact-savings-hospital-price-caps": {
-"checked": "2026-12-05",
-"img": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-1153554524.jpg?VersionId=9x0BFwPDmyDmlW8G8fym7PUwHqXlCalF"
-},
 "https://www.fiercehealthcare.com/regulatory/ny-behavioral-health-provider-pay-71m-covid-19-era-medicare-fraud-scheme": {
 "checked": "2026-12-04",
 "img": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-1186821566.jpg?VersionId=ONUFecW3t9VnSkfDwATYoCvC2_5CTJLv"
@@ -135,21 +119,17 @@
 "checked": "2026-12-04",
 "img": "https://www.kff.org/wp-content/uploads/sites/7/2026/05/Hospital-Prices-Have-Risen-Much-Faster-for-Private-Insurance-Than-Medicare-Since-2019_FI.png"
 },
-"https://www.kff.org/medicaid/a-look-at-medicaid-enrollment-trends-using-different-data-sources/": {
-"checked": "2026-12-04",
-"img": "https://www.kff.org/wp-content/uploads/sites/7/2026/12/Medicaid-Data-Sources.png"
+"https://www.kff.org/health-costs/the-long-shadow-of-medical-debt/": {
+"checked": "2026-12-08",
+"img": "https://www.kff.org/wp-content/uploads/sites/7/2025/08/Feature-Image.png"
 },
-"https://www.kff.org/medicaid/pauses-in-federal-medicaid-funding-for-california-a-timeline-of-events/": {
-"checked": "2026-12-04",
-"img": "https://www.kff.org/wp-content/uploads/sites/7/2026/12/Pauses-in-Federal-Medicaid-Funding-9.png"
+"https://www.kff.org/medicaid/a-look-at-variation-in-medicaid-spending-per-enrollee-by-group-and-across-states/": {
+"checked": "2026-12-08",
+"img": "https://www.kff.org/wp-content/uploads/sites/7/2026/12/A-Look-at-Variation-in-Medicaid-Spending-Per-Enrollee-by-Group-and-Across-States-1.png"
 },
 "https://www.kff.org/medicaid/pauses-in-federal-medicaid-funding-for-minnesota-a-timeline-of-events/": {
 "checked": "2026-12-04",
 "img": "https://www.kff.org/wp-content/uploads/sites/7/2026/12/Pauses-in-Federal-Medicaid-Funding-7.png"
-},
-"https://www.kff.org/medicare/medicare-program-integrity-efforts-to-reduce-improper-payments-fraud-waste-and-abuse/": {
-"checked": "2026-12-04",
-"img": "https://www.kff.org/wp-content/uploads/sites/7/2026/12/in-2026-the-majority-of-payments-in-medicare-were-made-properly_FI.png"
 },
 "https://www.ktvu.com/video/1729524": {
 "checked": "2026-12-04",
@@ -171,8 +151,8 @@
 "checked": "2026-12-04",
 "img": "https://www.rand.org/content/rand/pubs/research_reports/RRA1144-2-v2/jcr:content/par/teaser.crop.1200x900.ct.jpeg/1733322823378.jpeg"
 },
-"https://www.statnews.com/2026/12/04/indian-health-service-tribal-patients-doctors/?utm_campaign=rss": {
-"checked": "2026-12-04",
-"img": "https://www.statnews.com/wp-content/uploads/2026/12/AP20130692327458-1024x576.jpg"
+"https://www.statnews.com/2026/12/07/medicaid-baby-diapers-coverage-preventive-care/?utm_campaign=rss": {
+"checked": "2026-12-08",
+"img": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2212452237-1024x576.jpg"
 }
 }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:15:03+00:00",
+ "generated": "2026-12-08T00:29:00+00:00",
  "mode": "rules-only (no ANTHROPIC_API_KEY)",
  "model": null,
  "feeds": [
@@ -31,9 +31,9 @@
    "id": "fierce",
    "name": "Fierce Healthcare",
    "url": "https://www.fiercehealthcare.com/rss/xml",
-   "ok": true,
-   "items": 25,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "id": "stat",
@@ -64,7 +64,7 @@
    "name": "Health Affairs",
    "url": "https://www.healthaffairs.org/action/showFeed?type=etoc&feed=rss&jc=hlthaff",
    "ok": true,
-   "items": 22,
+   "items": 19,
    "error": null
   },
   {
@@ -124,8 +124,350 @@
    "error": null
   }
  ],
- "count": 358,
+ "count": 375,
  "items": [
+  {
+   "id": "859b4c57c436",
+   "title": "States Seek New Momentum for Businesses To Pay ‘Fair Share’ of Medicaid",
+   "url": "https://kffhealthnews.org/medicaid/medicaid-employers-pay-fair-share-low-wage-workers-becerra-california-new-jersey/",
+   "source": "KFF Health News",
+   "date": "2026-12-07",
+   "summary": "Nearly every state that has tried to get employers to take more responsibility for low-income workers’ healthcare has failed. With budget deficits and federal Medicaid cuts looming, some Democrats in California think it’s still worth a shot.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "access",
+    "finances"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts",
+    "finances/distress-layoffs"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-08T00:29:00+00:00"
+  },
+  {
+   "id": "ad300f7cd278",
+   "title": "A Look at Variation in Medicaid Spending Per Enrollee by Group and Across States",
+   "url": "https://www.kff.org/medicaid/a-look-at-variation-in-medicaid-spending-per-enrollee-by-group-and-across-states/",
+   "source": "KFF",
+   "date": "2026-12-07",
+   "summary": "Because states have flexibility in designing their programs, state Medicaid spending and enrollment varies across states. This data note provides an overview of total Medicaid spending per enrollee, by eligibility group and by state.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "access"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-08T00:29:00+00:00"
+  },
+  {
+   "id": "5913bf184ebb",
+   "title": "The Long Shadow of Medical Debt",
+   "url": "https://www.kff.org/health-costs/the-long-shadow-of-medical-debt/",
+   "source": "KFF",
+   "date": "2026-12-07",
+   "summary": "Medical debt can strain household budgets and impact families for years, sometimes persisting over years and limiting a family’s ability to build wealth. This KFF analysis of national household survey data tracks how medical debt can evolve over time, finding that a significant portion of…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "access"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts",
+    "access/charity-medical-debt"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-08T00:29:00+00:00"
+  },
+  {
+   "id": "c4c726763e6d",
+   "title": "Hospitals lose bid to stop HHS’ 340B rebate model launch",
+   "url": "https://www.healthcaredive.com/news/hospitals-lose-bid-to-stop-340b-rebate-model/876557/",
+   "source": "Healthcare Dive",
+   "date": "2026-12-07",
+   "summary": "A federal judge said the 340B rebate model can launch on Jan. 1, as hospitals are unlikely to win their case to stop it. The AHA plans to appeal and push for emergency relief.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "prices",
+    "policy"
+   ],
+   "subtopics": [
+    "prices/drug-prices",
+    "policy/federal-rules"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-08T00:29:00+00:00"
+  },
+  {
+   "id": "fbc9d84f9b2c",
+   "title": "Healthcare’s emerging tech-enabled model can elevate human connection",
+   "url": "https://www.healthcaredive.com/spons/healthcares-emerging-tech-enabled-model-can-elevate-human-connection/876236/",
+   "source": "Healthcare Dive",
+   "date": "2026-12-07",
+   "summary": "Mounting pressures are creating an opportunity to fundamentally rethink how care is delivered.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "markets"
+   ],
+   "subtopics": [
+    "markets/mergers"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-08T00:29:00+00:00"
+  },
+  {
+   "id": "a2a3dfb6acfb",
+   "title": "Opinion: Baby diapers are preventive care. Medicaid should cover them",
+   "url": "https://www.statnews.com/2026/12/07/medicaid-baby-diapers-coverage-preventive-care/?utm_campaign=rss",
+   "source": "STAT",
+   "date": "2026-12-07",
+   "summary": "“At wholesale prices, a full year of diapers for a single child runs at about $800,” writes Arsella Burton.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "access"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-08T00:29:00+00:00"
+  },
+  {
+   "id": "66aea09e9648",
+   "title": "Hospital leaders aren’t getting a reprieve from layoffs",
+   "url": "https://www.beckershospitalreview.com/finance/more-health-systems-put-leadership-jobs-on-chopping-block/",
+   "source": "Becker's Hospital Review",
+   "date": "2026-12-07",
+   "summary": "As hospitals and health systems face mounting financial pressures amid workforce shortages, at least 21 have cut leadership roles, up from at least 20 systems in 2025. About 43% of U.S. hospitals operate at a loss, according to an August Kaufman Hall report. That figure is up from roughly 33%…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "finances"
+   ],
+   "subtopics": [
+    "finances/distress-layoffs"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-08T00:29:00+00:00"
+  },
+  {
+   "id": "a2b1f6a2ae85",
+   "title": "28% of households with medical debt still hold it a decade later: Report",
+   "url": "https://www.beckershospitalreview.com/finance/28-of-households-with-medical-debt-still-hold-it-a-decade-later-report/",
+   "source": "Becker's Hospital Review",
+   "date": "2026-12-07",
+   "summary": "Households that owed $1,000 or more in medical bills in 2013 were four times as likely as households without medical debt to still owe medical bills a decade later, according to a Peterson-KFF Health System Tracker analysis published Dec. 7. The analysis used data from the Panel Study of Income…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "access",
+    "prices"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts",
+    "access/charity-medical-debt",
+    "prices/surprise-billing"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-08T00:29:00+00:00"
+  },
+  {
+   "id": "c63084b640c0",
+   "title": "The Effects Of H.R. 1 And The State Budget On Insurance Coverage And The Remaining Uninsured In California, 2030",
+   "url": "https://www.healthaffairs.org/doi/abs/10.1377/hlthaff.2026.00948?af=R",
+   "source": "Health Affairs",
+   "date": "2026-12-07",
+   "summary": "Health Affairs, Volume 45, Issue 12, Page 1326-1333, December 2026.",
+   "place": "california",
+   "state": null,
+   "topics": [
+    "insurance",
+    "access",
+    "policy"
+   ],
+   "subtopics": [
+    "insurance/coverage-insurers",
+    "access/medicaid-cuts",
+    "policy/state-policy"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-08T00:29:00+00:00"
+  },
+  {
+   "id": "6a591b9c385d",
+   "title": "Using Medicaid To Address Health-Related Social Needs: Early Lessons Learned From California’s Community Supports",
+   "url": "https://www.healthaffairs.org/doi/abs/10.1377/hlthaff.2026.00941?af=R",
+   "source": "Health Affairs",
+   "date": "2026-12-07",
+   "summary": "Health Affairs, Volume 45, Issue 12, Page 1343-1351, December 2026.",
+   "place": "california",
+   "state": null,
+   "topics": [
+    "access"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-08T00:29:00+00:00"
+  },
+  {
+   "id": "d4515a4b9f45",
+   "title": "Modeling California’s Policy To Double Primary Care Spending And Cap Annual Health Care Spending Growth",
+   "url": "https://www.healthaffairs.org/doi/abs/10.1377/hlthaff.2026.00882?af=R",
+   "source": "Health Affairs",
+   "date": "2026-12-07",
+   "summary": "Health Affairs, Volume 45, Issue 12, Page 1362-1370, December 2026.",
+   "place": "california",
+   "state": null,
+   "topics": [
+    "prices"
+   ],
+   "subtopics": [
+    "prices/affordability-spending"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-08T00:29:00+00:00"
+  },
+  {
+   "id": "4ae3f6c7dfc6",
+   "title": "Toward Affordable Health Care In California: Offset Credits To Accelerate Value-Based Care In Integrated Delivery Systems",
+   "url": "https://www.healthaffairs.org/doi/abs/10.1377/hlthaff.2026.00864?af=R",
+   "source": "Health Affairs",
+   "date": "2026-12-07",
+   "summary": "Health Affairs, Volume 45, Issue 12, Page 1371-1377, December 2026.",
+   "place": "california",
+   "state": null,
+   "topics": [
+    "prices"
+   ],
+   "subtopics": [
+    "prices/affordability-spending"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-08T00:29:00+00:00"
+  },
+  {
+   "id": "470e7066a09e",
+   "title": "Medi-Cal Expansion: Modest Increase In Coverage For Noncitizens, 2017–24",
+   "url": "https://www.healthaffairs.org/doi/abs/10.1377/hlthaff.2026.00950?af=R",
+   "source": "Health Affairs",
+   "date": "2026-12-07",
+   "summary": "Health Affairs, Volume 45, Issue 12, Page 1399-1405, December 2026.",
+   "place": "california",
+   "state": null,
+   "topics": [
+    "access"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-08T00:29:00+00:00"
+  },
+  {
+   "id": "fae193b9beb1",
+   "title": "California’s Medi-Cal Expansion To Undocumented Adults Was Associated With Greater Primary Care Physician Participation",
+   "url": "https://www.healthaffairs.org/doi/abs/10.1377/hlthaff.2026.00945?af=R",
+   "source": "Health Affairs",
+   "date": "2026-12-07",
+   "summary": "Health Affairs, Volume 45, Issue 12, Page 1406-1414, December 2026.",
+   "place": "california",
+   "state": null,
+   "topics": [
+    "access"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts",
+    "access/charity-medical-debt"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-08T00:29:00+00:00"
+  },
+  {
+   "id": "e4166a5f0d68",
+   "title": "California Marketplace Take-Up Increased After Deductibles Were Removed And Out-Of-Pocket Expenses Were Reduced",
+   "url": "https://www.healthaffairs.org/doi/abs/10.1377/hlthaff.2026.00940?af=R",
+   "source": "Health Affairs",
+   "date": "2026-12-07",
+   "summary": "Health Affairs, Volume 45, Issue 12, Page 1428-1436, December 2026.",
+   "place": "california",
+   "state": null,
+   "topics": [
+    "insurance"
+   ],
+   "subtopics": [
+    "insurance/marketplace-premiums",
+    "insurance/employer-coverage"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-08T00:29:00+00:00"
+  },
+  {
+   "id": "8fa82de5c412",
+   "title": "Navigating Youth Health Insurance Enrollment And Renewal Among Latino Families In California",
+   "url": "https://www.healthaffairs.org/doi/abs/10.1377/hlthaff.2026.00918?af=R",
+   "source": "Health Affairs",
+   "date": "2026-12-07",
+   "summary": "Health Affairs, Volume 45, Issue 12, Page 1437-1444, December 2026.",
+   "place": "california",
+   "state": null,
+   "topics": [
+    "insurance"
+   ],
+   "subtopics": [
+    "insurance/coverage-insurers"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-08T00:29:00+00:00"
+  },
+  {
+   "id": "e90e5ca5e41a",
+   "title": "The Long Shadow of Medical Debt",
+   "url": "https://www.healthsystemtracker.org/access-affordability/the-long-shadow-of-medical-debt/",
+   "source": "Peterson-KFF Health System Tracker",
+   "date": "2026-12-07",
+   "summary": "High cost-sharing, out-of-network bills, and other medical expenses not covered by insurance can lead to medical debt. While many households have medical debt, such as credit card balances, those with lower incomes and individuals in worse health are particularly affected. Medical debt can take…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "access",
+    "prices",
+    "insurance"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts",
+    "access/charity-medical-debt",
+    "prices/affordability-spending",
+    "insurance/employer-coverage"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-08T00:29:00+00:00"
+  },
   {
    "id": "edafb4b53654",
    "title": "Journalists Discuss Iowa Lead Detonation, ‘Medicare for All,’ and ACA Open Enrollment",
