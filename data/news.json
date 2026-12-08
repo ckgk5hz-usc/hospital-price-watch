@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T00:29:00+00:00",
+ "generated": "2026-12-08T22:21:12+00:00",
  "mode": "rules-only (no ANTHROPIC_API_KEY)",
  "model": null,
  "feeds": [
@@ -31,9 +31,9 @@
    "id": "fierce",
    "name": "Fierce Healthcare",
    "url": "https://www.fiercehealthcare.com/rss/xml",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "items": 25,
+   "error": null
   },
   {
    "id": "stat",
@@ -124,8 +124,51 @@
    "error": null
   }
  ],
- "count": 375,
+ "count": 379,
  "items": [
+  {
+   "id": "356b5d1db4c8",
+   "title": "Nonprofit hospitals’ stable margins to fade by 2028: Fitch",
+   "url": "https://www.healthcaredive.com/news/nonprofit-hospitals-stable-margins-to-fade-by-2028-fitch/876691/",
+   "source": "Healthcare Dive",
+   "date": "2026-12-08",
+   "summary": "Strong balance sheets are helping nonprofit hospitals absorb financial volatility through next year, but upcoming Medicaid and reimbursement cuts threaten to erode those gains, the credit rating agency says.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "finances",
+    "access"
+   ],
+   "subtopics": [
+    "finances/margins-profits",
+    "finances/nonprofit-status",
+    "access/medicaid-cuts"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-08T22:21:12+00:00"
+  },
+  {
+   "id": "0e5ac40cced8",
+   "title": "STAT+: How a MAHA nonprofit got $1 million from the rural hospital fund",
+   "url": "https://www.statnews.com/2026/12/08/congress-deal-to-avoid-shutdown-maha-nonprofit-dc-diagnosis/?utm_campaign=rss",
+   "source": "STAT",
+   "date": "2026-12-08",
+   "summary": "Congress is racing to avoid a shutdown, and how a little-known MAHA nonprofit got a piece of the rural health fund.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "access",
+    "policy"
+   ],
+   "subtopics": [
+    "access/rural-safety-net",
+    "policy/congress"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-08T22:21:12+00:00"
+  },
   {
    "id": "859b4c57c436",
    "title": "States Seek New Momentum for Businesses To Pay ‘Fair Share’ of Medicaid",
@@ -469,6 +512,25 @@
    "fetched_at": "2026-12-08T00:29:00+00:00"
   },
   {
+   "id": "916c35aab0b2",
+   "title": "3.2M beneficiaries will be forced to switch Medicare Advantage plans for 2027: survey",
+   "url": "https://www.fiercehealthcare.com/payers/32m-beneficiaries-will-be-forced-switch-medicare-advantage-plans-2027-survey",
+   "source": "Fierce Healthcare",
+   "date": "2026-12-07",
+   "summary": "BMA pointed to \"years of underfunding and policy changes\" in Medicare Advantage as driving the trends in an announcement.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance"
+   ],
+   "subtopics": [
+    "insurance/medicare-advantage"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-08T22:21:12+00:00"
+  },
+  {
    "id": "edafb4b53654",
    "title": "Journalists Discuss Iowa Lead Detonation, ‘Medicare for All,’ and ACA Open Enrollment",
    "url": "https://kffhealthnews.org/on-air/december-5-2026-caregiving-m4a-iowa-lead-upf-measles-aca-open-enrollment/",
@@ -729,6 +791,29 @@
    "verified_by": "rules-only",
    "link_ok": null,
    "fetched_at": "2026-12-05T19:13:39+00:00"
+  },
+  {
+   "id": "671a4b80afd9",
+   "title": "Repealing OBBBA's healthcare provisions would increase federal spending by $1.8T, conservative think tank projects",
+   "url": "https://www.fiercehealthcare.com/regulatory/repealing-obbbas-healthcare-provisions-would-increase-federal-spending-18b-conservative",
+   "source": "Fierce Healthcare",
+   "date": "2026-12-04",
+   "summary": "Amid Democrats' push to repeal the 2025 law's healthcare spending and enrollment reductions, an influential policy group says the budgetary cost of doing so is beyond prior estimates.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "access",
+    "policy",
+    "prices"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts",
+    "policy/federal-rules",
+    "prices/affordability-spending"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-08T22:21:12+00:00"
   },
   {
    "id": "5e576c609b07",
