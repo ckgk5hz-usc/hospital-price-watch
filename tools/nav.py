@@ -13,6 +13,7 @@ ICONS = {'hospital.html': '<path d="M5 20V6l7-3 7 3v14M9 20v-5h6v5M12 8v4M10 10h
          'research.html': '<path d="M4 5h7v15H4zM13 5h7v15h-7z"/>',
          'about.html': '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/>',
          'sources.html': '<path d="M4 6c0-2 16-2 16 0v12c0 2-16 2-16 0zM4 6c0 2 16 2 16 0M4 12c0 2 16 2 16 0"/>',
+         'whats-new.html': '<path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/>',
          'glossary.html': '<path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h11"/>'}
 
 SEARCH = ('<button type="button" class="search-btn" aria-label="Search the site (press /)" aria-haspopup="dialog">'

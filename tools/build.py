@@ -101,6 +101,7 @@ SITE = [('Topics', [('theme-%s.html' % t['slug'], t['name'], t['q']) for t in th
         ('Research', [('briefs.html', 'Issue briefs', 'Short policy reads on hospital finances and prices'),
                       ('research.html', 'Reports and research', 'Peer-reviewed papers and major reports')]),
         ('About', [('about.html', 'About the site', 'Who is behind it and the rules for every number'),
+                   ('whats-new.html', "What's new", 'Site updates, new briefs and research, and interviews, newest first'),
                    ('sources.html', 'Sources and how we check', 'Every data source, its limits, and how fresh it is'),
                    ('glossary.html', 'Glossary', 'Plain definitions of the terms on this site')])]
 # pages that live inside a topic rather than in the menu: they still need a name for breadcrumbs and search
@@ -299,6 +300,9 @@ def write_exhibit_csvs():
                 for j, name in enumerate(hd[1:-1], 1):
                     wa.writerow([e['id'], re.sub(r'\*\*', '', e['claim']), r[0], name, r[j], r[-1], e['source'], e['link'][1]])
 write_exhibit_csvs()
+import chartpack
+print('chart pack sheets', chartpack.build('data/downloads/hospital-price-watch-charts.xlsx', sorted(EXHIBITS, key=_ex_order), ex_rows, BASE,
+      lambda t: re.sub(r'\*\*', '', t), lambda e: '%s > %s' % (e['tags'][0][1], e['tags'][0][3]) if e.get('tags') else ''))
 write_embeds()
 themes_page.build(os.getcwd(), H, head, header, tail, write, _EXN, r_ex, RESEARCH, BRIEFS)
 import reports_page
@@ -315,7 +319,7 @@ def r_res(r):
 
 listpage('exhibits.html', 'Exhibits: hospital finance and price charts | Hospital Price Watch', 'Exhibits', 'One chart, one sentence, one source. Search, filter, download the numbers, or copy a citation.',
   'Charts on California and U.S. hospital finances, prices, and premiums, each with a one-line takeaway and its source.', EXHIBITS, r_ex, 'exhibits', 'grid',
-  '<p class="src" style="margin-top:28px;max-width:70ch">"Computed from data" charts are calculated when the site is built from the public data files it uses (HCAI, AHRQ, Census, BLS, CMS, SHADAC), so they update when the data do. "Published findings" restate a named study or survey and link to it. Hospitals whose reporting period was shorter than a year are left out of the yearly figures. <a href="data/downloads/exhibits_all.csv" download>Download every exhibit\'s numbers (CSV)</a>.</p>', order=_ex_order)
+  '<p class="src" style="margin-top:28px;max-width:70ch">"Computed from data" charts are calculated when the site is built from the public data files it uses (HCAI, AHRQ, Census, BLS, CMS, SHADAC), so they update when the data do. "Published findings" restate a named study or survey and link to it. Hospitals whose reporting period was shorter than a year are left out of the yearly figures. Download every chart\'s numbers: <a href="data/downloads/hospital-price-watch-charts.xlsx" download>Excel workbook, one sheet per chart</a> or <a href="data/downloads/exhibits_all.csv" download>one CSV</a>.</p>', order=_ex_order)
 also = '<div style="margin-top:32px;padding:22px 24px;border:1px solid var(--rule);border-radius:var(--r-lg);background:var(--wash)"><h2 style="font-size:1.15rem;margin-bottom:10px">More questions the Center\'s California brief series takes up</h2><ul style="margin:0;padding-left:20px;color:var(--ink-2)">%s</ul><p class="src" style="margin:12px 0 0">See the Center\'s <a href="https://sites.usc.edu/improvinghealth/issue-briefs/" target="_blank" rel="noopener">issue briefs page</a> for what is published so far.</p></div>' % ''.join('<li>%s</li>' % H(q) for q in BRIEFS_ALSO)
 listpage('briefs.html', 'Issue briefs on hospital finance and prices | Hospital Price Watch', 'Issue briefs', 'Short, policy-focused reads on hospital finances and prices.',
   'Issue briefs on California and U.S. hospital finances and prices from the USC Center, KFF, and the Health Care Cost Institute.', BRIEFS, r_brief, 'issue briefs', 'rows', also)
@@ -440,6 +444,8 @@ mini = ''.join('<a href="%s">%s</a>' % (f, t) for lab, x in SITE for f, t in ([(
 ex = _re.sub(r'<!--MININAV-->.*?<!--/MININAV-->', lambda m: '<!--MININAV--><nav class="mini" aria-label="Site">' + mini + '</nav><!--/MININAV-->', ex, flags=_re.S)
 ex = _re.sub(r'<!--FOOTER-->.*?<!--/FOOTER-->', lambda m: '<!--FOOTER-->\n' + FOOTER + '<!--/FOOTER-->', ex, flags=_re.S)
 write('explorer.html', ex)
+import whatsnew_page
+print('whats new entries', whatsnew_page.build(os.getcwd(), H, head, header, tail, write, BRIEFS, RESEARCH))
 import dashboard_page
 print('dashboard indicators', dashboard_page.build(H, head, header, tail, write, _EXN))
 import glossary_page
@@ -479,7 +485,7 @@ def search_index():
 print('search entries', search_index())
 
 def feed():
-    """feed.xml: an RSS feed of the Center's issue briefs and research, and Melnick's public appearances."""
+    """feed.xml: an RSS feed of the Center's issue briefs and research, Melnick's public appearances, and site updates."""
     import json as _json, datetime as _dt
     from email.utils import format_datetime
     X = lambda t: html.escape(str(t), quote=True)
@@ -490,13 +496,15 @@ def feed():
     for e in _json.load(open('data/events.json'))['items']:
         if e.get('date'):
             items.append((e['date'], '%s: %s (%s)' % (e['format'], e['title'], e['host']), e['url'], e.get('about', '')))
+    for c in _json.load(open('data/changelog.json'))['items']:   # site updates
+        items.append((c['date'], 'Site update: ' + c['title'], BASE + c['link'], c['what']))
     for r in RESEARCH:   # the Center's papers (a chart's data date moves on every rebuild, so charts are not listed)
         if 'Melnick' in r.get('by', ''):
             items.append((r['date'], 'Research: ' + r['title'], r['url'], r.get('by', '')))
     items = sorted(items, key=lambda x: x[0], reverse=True)[:40]
     day = lambda d: format_datetime(_dt.datetime.strptime(d[:10], '%Y-%m-%d').replace(tzinfo=_dt.timezone.utc))
     body = ''.join('<item><title>%s</title><link>%s</link><guid isPermaLink="false">%s|%s</guid><pubDate>%s</pubDate><description>%s</description></item>' % (X(t), X(u), X(u), X(d), day(d), X(sm)) for d, t, u, sm in items)
-    open('feed.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Hospital Price Watch</title><link>%s</link><description>New issue briefs and research from the USC Center for Health Financing, Policy, and Management, and public appearances by Glenn Melnick.</description><language>en-us</language>%s</channel></rss>\n' % (BASE, body))
+    open('feed.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Hospital Price Watch</title><link>%s</link><description>New issue briefs and research from the USC Center for Health Financing, Policy, and Management, public appearances by Glenn Melnick, and updates to this site.</description><language>en-us</language>%s</channel></rss>\n' % (BASE, body))
     return len(items)
 print('feed items', feed())
 # 404: served at whatever address was missing, so links resolve from the site root

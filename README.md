@@ -103,3 +103,8 @@ CMS or CDPH can refuse downloads from GitHub's servers. The builder then reuses 
 
 ## At a glance (dashboard.html)
 `tools/dashboard_page.py` lists 17 indicators by topic. Every value is read from an existing chart (no new numbers): a trend card takes the series' last value and its change from the first year; a pair card takes a two-way comparison; a stat card takes the bold figure in the chart's claim. The build stops if an indicator names a missing chart, the wrong chart shape, or a short source that does not appear in the chart's own source.
+
+## Chart pack, year-over-year, What's new
+- `tools/chartpack.py` writes `data/downloads/hospital-price-watch-charts.xlsx` (Index sheet + one sheet per chart) with the standard library and fixed zip timestamps, so an unchanged chart set gives the same bytes.
+- Hospital pages: each key figure shows its change from the prior fiscal year (points for shares and margins, percent for revenue and discharges). Arrows only; color stays reserved for the comparison with the state median.
+- `whats-new.html` (`tools/whatsnew_page.py`): last 12 months of site updates (`data/changelog.json`, add one entry per user-facing change), the Center's briefs and research, and interviews. Site updates also go to `feed.xml`.

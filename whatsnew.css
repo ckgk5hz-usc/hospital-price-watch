@@ -1,0 +1,19 @@
+/* ---- What's new ---- */
+.wn-f{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.wn-f button{min-height:34px;padding:0 14px;border:1px solid var(--rule);border-radius:999px;background:#fff;color:var(--ink);font:500 .875rem/1 var(--sans);cursor:pointer}
+.wn-f button span{color:var(--ink-3);margin-left:2px}
+.wn-f button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.wn-f button[aria-pressed="true"] span{color:#c9ced8}
+.wn-body>*{max-width:860px}
+.wn-m h2{font:600 1rem/1.2 var(--sans);color:var(--ink-3);margin:28px 0 6px}
+.wn-m:first-child h2{margin-top:4px}
+.wn{list-style:none;margin:0;padding:0}
+.wn li{display:grid;grid-template-columns:4.2em 7.5em 1fr;gap:4px 14px;align-items:baseline;padding:12px 0;border-top:1px solid var(--rule)}
+.wn time{font-size:.8125rem;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.wn-k{justify-self:start;font:600 .75rem/1 var(--sans);padding:4px 8px;border-radius:999px;background:var(--wash-2);color:var(--ink-2);white-space:nowrap}
+.wn-site .wn-k{background:#e6eef8;color:#1b4f8f}
+.wn-interview .wn-k{background:#f6ece4;color:#9a3412}
+.wn li a{font:500 1.05rem/1.35 var(--serif);color:var(--ink);text-decoration:none}
+.wn li a:hover{text-decoration:underline}
+.wn li p{margin:4px 0 0;font-size:.9rem;color:var(--ink-2);line-height:1.5}
+@media (max-width:620px){.wn li{grid-template-columns:auto 1fr}.wn li>div{grid-column:1/-1}}

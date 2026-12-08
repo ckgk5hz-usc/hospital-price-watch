@@ -161,7 +161,7 @@ def build(H, head, header, tail, write, EXN):
     out += ('<main id="main"><div class="page-head"><div class="wrap"><h1>At a glance</h1>'
             '<p class="lede">%d numbers that track what Californians pay for care and how hospitals are doing. Each comes from a chart on this site; open it for the full numbers and source.</p>'
             '<nav class="dtoc" aria-label="Topics">%s</nav></div></div><div class="wrap">%s'
-            '<p class="sub dnote">Years are those of the latest data each source has published, so they differ from card to card. FY means a hospital\'s fiscal year; * marks preliminary figures. Changes are measured from the first year shown in the small chart.</p></div></main>\n') % (
+            '<p class="sub dnote">Years are those of the latest data each source has published, so they differ from card to card. FY means a hospital\'s fiscal year; * marks preliminary figures. Changes are measured from the first year shown in the small chart. <a href="data/downloads/hospital-price-watch-charts.xlsx" download>Download every chart\'s numbers (Excel)</a>.</p></div></main>\n') % (
         n, ''.join(toc), ''.join(secs))
     write('dashboard.html', out + tail())
     return n
