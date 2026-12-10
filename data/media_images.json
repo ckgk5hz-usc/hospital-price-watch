@@ -39,9 +39,9 @@
 "checked": "2026-12-04",
 "img": "https://kffhealthnews.org/wp-content/uploads/sites/8/2026/12/kim-cuban.jpg"
 },
-"https://kffhealthnews.org/medicaid/medicaid-employers-pay-fair-share-low-wage-workers-becerra-california-new-jersey/": {
-"checked": "2026-12-08",
-"img": "https://kffhealthnews.org/wp-content/uploads/sites/8/2026/12/Becerra.jpg"
+"https://kffhealthnews.org/insurance/obamacare-aca-marketplace-open-enrollment-new-rules-proof-identity/": {
+"checked": "2026-12-10",
+"img": "https://kffhealthnews.org/wp-content/uploads/sites/8/2026/12/2027-ACA-Open-Enrollment.jpg"
 },
 "https://kffhealthnews.org/medicaid/seiu-uhw-union-healthcare-industry-california-ballot-initiatives-clinic-executive-pay/": {
 "checked": "2026-12-04",
@@ -119,17 +119,21 @@
 "checked": "2026-12-04",
 "img": "https://www.kff.org/wp-content/uploads/sites/7/2026/05/Hospital-Prices-Have-Risen-Much-Faster-for-Private-Insurance-Than-Medicare-Since-2019_FI.png"
 },
-"https://www.kff.org/health-costs/the-long-shadow-of-medical-debt/": {
-"checked": "2026-12-08",
-"img": "https://www.kff.org/wp-content/uploads/sites/7/2025/08/Feature-Image.png"
-},
-"https://www.kff.org/medicaid/a-look-at-variation-in-medicaid-spending-per-enrollee-by-group-and-across-states/": {
-"checked": "2026-12-08",
-"img": "https://www.kff.org/wp-content/uploads/sites/7/2026/12/A-Look-at-Variation-in-Medicaid-Spending-Per-Enrollee-by-Group-and-Across-States-1.png"
-},
 "https://www.kff.org/medicaid/pauses-in-federal-medicaid-funding-for-minnesota-a-timeline-of-events/": {
 "checked": "2026-12-04",
 "img": "https://www.kff.org/wp-content/uploads/sites/7/2026/12/Pauses-in-Federal-Medicaid-Funding-7.png"
+},
+"https://www.kff.org/public-opinion/spotlight-on-cancer-health-care-cost-and-access-challenges/": {
+"checked": "2026-12-10",
+"img": "https://www.kff.org/wp-content/uploads/sites/7/2026/12/Spotlight-on-Cancer_-Health-Care-Cost-and-Access-Challenges-.png"
+},
+"https://www.kff.org/public-opinion/spotlight-on-cardiovascular-disease-health-care-cost-and-access-challenges/": {
+"checked": "2026-12-10",
+"img": "https://www.kff.org/wp-content/uploads/sites/7/2026/12/Spotlight-on-Cardiovascular-Disease_-Health-Care-Cost-and-Access-Challenges.png"
+},
+"https://www.kff.org/public-opinion/spotlight-on-diabetes-health-care-cost-and-access-challenges/": {
+"checked": "2026-12-10",
+"img": "https://www.kff.org/wp-content/uploads/sites/7/2026/12/Spotlight-on-Diabetes_-Health-Care-Cost-and-Access-Challenges.png"
 },
 "https://www.ktvu.com/video/1729524": {
 "checked": "2026-12-04",
@@ -151,12 +155,12 @@
 "checked": "2026-12-04",
 "img": "https://www.rand.org/content/rand/pubs/research_reports/RRA1144-2-v2/jcr:content/par/teaser.crop.1200x900.ct.jpeg/1733322823378.jpeg"
 },
-"https://www.statnews.com/2026/12/07/medicaid-baby-diapers-coverage-preventive-care/?utm_campaign=rss": {
-"checked": "2026-12-08",
-"img": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2212452237-1024x576.jpg"
-},
 "https://www.statnews.com/2026/12/08/congress-deal-to-avoid-shutdown-maha-nonprofit-dc-diagnosis/?utm_campaign=rss": {
 "checked": "2026-12-08",
 "img": "https://www.statnews.com/wp-content/uploads/2026/01/GettyImages-2201158573-1024x576.jpg"
+},
+"https://www.statnews.com/2026/12/09/sanders-wyden-medicare-for-all-hearings-insurance-ceo/?utm_campaign=rss": {
+"checked": "2026-12-10",
+"img": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2308444734-1024x576.jpg"
 }
 }

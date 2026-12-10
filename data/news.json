@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T22:21:12+00:00",
+ "generated": "2026-12-10T01:28:02+00:00",
  "mode": "rules-only (no ANTHROPIC_API_KEY)",
  "model": null,
  "feeds": [
@@ -31,9 +31,9 @@
    "id": "fierce",
    "name": "Fierce Healthcare",
    "url": "https://www.fiercehealthcare.com/rss/xml",
-   "ok": true,
-   "items": 25,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "id": "stat",
@@ -124,8 +124,145 @@
    "error": null
   }
  ],
- "count": 379,
+ "count": 386,
  "items": [
+  {
+   "id": "a1ad91b68dcb",
+   "title": "ACA Sign-Ups Expected To Decline Again With Enrollees Encountering New Hurdles",
+   "url": "https://kffhealthnews.org/insurance/obamacare-aca-marketplace-open-enrollment-new-rules-proof-identity/",
+   "source": "KFF Health News",
+   "date": "2026-12-09",
+   "summary": "Those challenges, combined with another year of premium hikes, have led to projections that the number of people who opt for Affordable Care Act coverage is likely to be smaller this open enrollment season.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance",
+    "prices"
+   ],
+   "subtopics": [
+    "insurance/marketplace-premiums",
+    "prices/affordability-spending"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-10T01:28:02+00:00"
+  },
+  {
+   "id": "966a27045502",
+   "title": "Spotlight on Diabetes: Health Care Cost and Access Challenges",
+   "url": "https://www.kff.org/public-opinion/spotlight-on-diabetes-health-care-cost-and-access-challenges/",
+   "source": "KFF",
+   "date": "2026-12-09",
+   "summary": "Drawing on the KFF Survey of Health Access and Caregiving, this brief focuses on the experiences of adults living with diabetes.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "prices"
+   ],
+   "subtopics": [
+    "prices/affordability-spending"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-10T01:28:02+00:00"
+  },
+  {
+   "id": "cfe68e3b5fc2",
+   "title": "Spotlight on Cancer: Health Care Cost and Access Challenges",
+   "url": "https://www.kff.org/public-opinion/spotlight-on-cancer-health-care-cost-and-access-challenges/",
+   "source": "KFF",
+   "date": "2026-12-09",
+   "summary": "Drawing on the KFF Survey of Health Access and Caregiving, this brief focuses on the experiences of adults living with cancer.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "prices"
+   ],
+   "subtopics": [
+    "prices/affordability-spending"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-10T01:28:02+00:00"
+  },
+  {
+   "id": "0bc35d6c7078",
+   "title": "Spotlight on Cardiovascular Disease: Health Care Cost and Access Challenges",
+   "url": "https://www.kff.org/public-opinion/spotlight-on-cardiovascular-disease-health-care-cost-and-access-challenges/",
+   "source": "KFF",
+   "date": "2026-12-09",
+   "summary": "Drawing on the KFF Survey of Health Access and Caregiving, this brief focuses on the experiences of adults living with cardiovascular disease.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "prices"
+   ],
+   "subtopics": [
+    "prices/affordability-spending"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-10T01:28:02+00:00"
+  },
+  {
+   "id": "7a8f683b5127",
+   "title": "STAT+: Democrats plan to highlight health insurers’ flaws as they press for ‘Medicare for All’",
+   "url": "https://www.statnews.com/2026/12/09/sanders-wyden-medicare-for-all-hearings-insurance-ceo/?utm_campaign=rss",
+   "source": "STAT",
+   "date": "2026-12-09",
+   "summary": "Two top Democrats are building the case for Medicare for All as they prepare to take power.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance"
+   ],
+   "subtopics": [
+    "insurance/coverage-insurers"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-10T01:28:02+00:00"
+  },
+  {
+   "id": "d58732331544",
+   "title": "Payer CEOs face another round of congressional hearings as Democrats push Medicare for All",
+   "url": "https://www.beckershospitalreview.com/finance/payer-ceos-face-another-round-of-congressional-hearings-as-democrats-push-medicare-for-all/",
+   "source": "Becker's Hospital Review",
+   "date": "2026-12-09",
+   "summary": "This year started with health insurance executives being dragged before Congress to testify on their business practices, and it appears 2027 will start the same way. Sen. Bernie Sanders, I-Vt., and Sen. Ron Wyden, D-Ore., the incoming chairs of the Senate HELP and Finance committees, say they…",
+   "place": "state",
+   "state": "Vermont",
+   "topics": [
+    "policy",
+    "insurance"
+   ],
+   "subtopics": [
+    "policy/congress",
+    "insurance/coverage-insurers"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-10T01:28:02+00:00"
+  },
+  {
+   "id": "4c62f417e902",
+   "title": "Systems exiting Medicare Advantage are ‘getting out at the wrong time’: MultiCare CEO",
+   "url": "https://www.beckershospitalreview.com/finance/systems-exiting-medicare-advantage-are-getting-out-at-the-wrong-time-multicare-ceo/",
+   "source": "Becker's Hospital Review",
+   "date": "2026-12-09",
+   "summary": "Systems exiting Medicare Advantage are ‘getting out at the wrong time’: MultiCare CEO For Bill Robertson, CEO of Tacoma, Wash.-based MultiCare Health System, entering the Medicare Advantage market is an extension of the system’s efforts over the past 12 years to assume greater financial risk for…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance"
+   ],
+   "subtopics": [
+    "insurance/medicare-advantage"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-10T01:28:02+00:00"
+  },
   {
    "id": "356b5d1db4c8",
    "title": "Nonprofit hospitals’ stable margins to fade by 2028: Fitch",
