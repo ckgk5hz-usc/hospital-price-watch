@@ -1,11 +1,10 @@
 name: Refresh affordability data
 
-# Once a year, ish. MEPS-IC (AHRQ) usually publishes its newest tables in the fall; Census, SHADAC and Urban follow.
-# The job runs on the 15th of November through March, rebuilds the story page, and commits only if a new year of data
-# is found. It exits non-zero (and opens an issue) if a source changes layout or a file goes missing, and never fills a gap.
+# Monthly. MEPS-IC (AHRQ) publishes in the fall; Census, SHADAC, Urban, HCAI prices, CMS ratings and CDPH locations at
+# other times of year, so the job runs on the 15th of every month, rebuilds the pages, and commits only if something changed. It exits non-zero (and opens an issue) if a source changes layout or a file goes missing, and never fills a gap.
 on:
   schedule:
-    - cron: '23 14 15 11,12,1,2,3 *'
+    - cron: '23 14 15 * *'
   workflow_dispatch:
 
 permissions:
@@ -74,7 +73,7 @@ jobs:
         run: |
           reason=""
           if [ "${{ job.status }}" != "success" ]; then
-            reason="The yearly affordability refresh failed. Open the run log: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}. A source probably changed layout or a file moved."
+            reason="The monthly data refresh failed. Open the run log: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}. A source probably changed layout or a file moved."
           elif grep -q URBAN_STALE build_outcomes.log 2>/dev/null; then
             reason="$(grep URBAN_STALE build_outcomes.log)"
           fi

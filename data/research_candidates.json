@@ -1,0 +1,16 @@
+{
+ "generated": "2026-12-10T22:00:55+00:00",
+ "indexes": [
+  {
+   "index": "PubMed",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "index": "Crossref",
+   "ok": true,
+   "items": 3
+  }
+ ],
+ "candidates": []
+}

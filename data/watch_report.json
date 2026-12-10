@@ -1,0 +1,19 @@
+{
+ "generated": "2026-12-10T22:01:49+00:00",
+ "hcai": {
+  "site_latest_fy": 2024,
+  "site_built": "2026-10-11",
+  "new": [
+   {
+    "dataset": "Annual financial disclosure",
+    "name": "2024 - 2025 Fiscal Year Hospital Annual Financial Data (September 2026 Extract)",
+    "posted": "2026-09-30",
+    "fiscal_year": 2025,
+    "newer_than_site": true,
+    "url": "https://data.chhs.ca.gov/dataset/9c594ceb-fe46-4e6d-9553-c138a868bdc5/resource/c8fe3980-0eae-44d3-a6e8-0d8d709ea6f3/download/50hospitaldata.xlsx"
+   }
+  ]
+ },
+ "published": [],
+ "errors": []
+}

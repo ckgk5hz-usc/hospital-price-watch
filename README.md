@@ -108,3 +108,13 @@ CMS or CDPH can refuse downloads from GitHub's servers. The builder then reuses 
 - `tools/chartpack.py` writes `data/downloads/hospital-price-watch-charts.xlsx` (Index sheet + one sheet per chart) with the standard library and fixed zip timestamps, so an unchanged chart set gives the same bytes.
 - Hospital pages: each key figure shows its change from the prior fiscal year (points for shares and margins, percent for revenue and discharges). Arrows only; color stays reserved for the comparison with the state median.
 - `whats-new.html` (`tools/whatsnew_page.py`): last 12 months of site updates (`data/changelog.json`, add one entry per user-facing change), the Center's briefs and research, and interviews. Site updates also go to `feed.xml`.
+
+## Keeping it fresh (GitHub Actions)
+| Workflow | When | What it refreshes |
+|---|---|---|
+| `news.yml` | Daily | News feed, Premium Watch, Covered California documents, preview images; rebuilds and commits pages |
+| `affordability.yml` | 15th of each month | MEPS-IC, Census, BLS, SHADAC, Urban, HCAI hospital prices, CMS ratings, CDPH locations, districts; commits only on change |
+| `freshness.yml` | Mondays | Scans Google News and USC feeds for Melnick appearances, PubMed and Crossref for his papers, the HCAI portal for annual data newer than the site's, and recurring published findings past their cadence; keeps one **Review queue** issue current and closes it when empty |
+| `site-check.yml` | Every push | Data and link checks |
+
+The review queue is never published automatically: appearances need a checked quote, papers a confirmed listing, and the HCAI panel is rebuilt locally (`tools/data/build_panel.py` needs the OneDrive files). Dismiss a candidate by adding its link to `data/review_dismissed.json`.

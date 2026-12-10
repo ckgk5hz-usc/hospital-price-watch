@@ -2,3 +2,4 @@ __pycache__/
 *.pyc
 tools/data/.cache/
 .claude/
+review_queue.md

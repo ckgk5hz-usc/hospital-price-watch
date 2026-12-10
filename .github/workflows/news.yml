@@ -34,10 +34,6 @@ jobs:
         id: hbex
         continue-on-error: true
         run: python3 tools/news/fetch_hbex.py
-      - name: Scan for possible new public appearances (review list only, never published automatically)
-        id: events
-        continue-on-error: true
-        run: python3 tools/news/scan_events.py
       - name: Preview images for the home page's Latest rail (publisher og:image addresses only)
         continue-on-error: true
         run: python3 tools/news/fetch_media.py
@@ -49,7 +45,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.html data/media_images.json data/news.json data/news_cache.json data/premiums.json data/premiums_excluded.json data/coveredca_data.json data/events_candidates.json news.html whats-new.html sources.html theme-*.html feed.xml sitemap.xml 404.html h c report-*.html
+          git add index.html data/media_images.json data/news.json data/news_cache.json data/premiums.json data/premiums_excluded.json data/coveredca_data.json news.html whats-new.html sources.html theme-*.html feed.xml sitemap.xml 404.html h c report-*.html
           if git diff --cached --quiet; then
             echo "No changes."
           else
@@ -62,9 +58,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if [ "${{ job.status }}" != "success" ] || [ "${{ steps.hbex.outcome }}" = "failure" ] || [ "${{ steps.events.outcome }}" = "failure" ]; then
+          if [ "${{ job.status }}" != "success" ] || [ "${{ steps.hbex.outcome }}" = "failure" ]; then
             title="News refresh needs attention"
             if [ -z "$(gh issue list --state open --search "$title in:title" --json number --jq '.[0].number')" ]; then
-              gh issue create --title "$title" --body "Job: ${{ job.status }}. Covered California watcher: ${{ steps.hbex.outcome }}. Events scan: ${{ steps.events.outcome }}. Run log: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
+              gh issue create --title "$title" --body "Job: ${{ job.status }}. Covered California watcher: ${{ steps.hbex.outcome }}. Run log: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
             fi
           fi

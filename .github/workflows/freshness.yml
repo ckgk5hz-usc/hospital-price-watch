@@ -1,0 +1,67 @@
+name: Freshness
+
+# Weekly: look for what the daily and yearly jobs cannot refresh on their own, and keep one "Review queue" issue current.
+#  - Melnick appearances: Google News and USC feeds (tools/news/scan_events.py)
+#  - Melnick papers: PubMed and Crossref (tools/news/scan_research.py)
+#  - HCAI annual financial data newer than the site's, and published findings due for a new edition (tools/watch_sources.py)
+# Nothing found here is published automatically: each item needs to be opened and checked first.
+on:
+  schedule:
+    - cron: '41 13 * * 1'   # Mondays 13:41 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: freshness
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Possible Melnick appearances
+        id: events
+        continue-on-error: true
+        run: python3 tools/news/scan_events.py
+      - name: Possible Melnick papers
+        id: research
+        continue-on-error: true
+        run: python3 tools/news/scan_research.py
+      - name: New HCAI data and published findings due for a new edition
+        id: watch
+        continue-on-error: true
+        run: python3 tools/watch_sources.py
+      - name: Write the review queue
+        id: queue
+        run: echo "open=$(python3 tools/review_queue.py)" >> "$GITHUB_OUTPUT"
+      - name: Keep the scan results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/events_candidates.json data/research_candidates.json data/watch_report.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Freshness scan [skip ci]"
+            git pull --rebase --autostash
+            git push
+          fi
+      - name: Update the Review queue issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="Review queue"
+          num="$(gh issue list --state open --search "$title in:title" --json number,title --jq '.[] | select(.title=="Review queue") | .number' | head -1)"
+          if [ "${{ steps.queue.outputs.open }}" = "0" ]; then
+            if [ -n "$num" ]; then gh issue close "$num" --comment "Nothing left to review this week."; fi
+          elif [ -n "$num" ]; then
+            gh issue edit "$num" --body-file review_queue.md
+          else
+            gh issue create --title "$title" --body-file review_queue.md
+          fi
