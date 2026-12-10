@@ -164,6 +164,7 @@ def build(root, H, head, header, tail, write, EXN, r_ex, RESEARCH, BRIEFS):
     try:
         news = json.load(open(root + '/data/news.json'))
         news = news['items'] if isinstance(news, dict) else news
+        news = [n for n in news if n.get('section', 'news') == 'news']   # topic pages list news; studies are on research.html
     except Exception:
         news = []
     missing = [(t['slug'], x) for t in THEMES for x in t['exhibits'] + t['lead'] if x not in EXN]

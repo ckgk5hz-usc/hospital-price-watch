@@ -66,7 +66,7 @@ def load(root):
     p = os.path.join(root, 'data', 'exhibit_notes.json')
     NOTES = {k: v for k, v in json.load(open(p)).items() if not k.startswith('_')} if os.path.exists(p) else {}
     p = os.path.join(root, 'data', 'news.json')
-    NEWS = json.load(open(p))['items'] if os.path.exists(p) else []
+    NEWS = [i for i in json.load(open(p))['items'] if i.get('section', 'news') == 'news'] if os.path.exists(p) else []   # news only; studies go to research.html
     p = os.path.join(root, 'data', 'events.json')
     EVENTS = [dict(title=e['title'], url=e['url'], source=e['host'], date=e.get('date') or '', summary=e['about'], subs=e.get('subs') or [])
               for e in (json.load(open(p))['items'] if os.path.exists(p) else [])]

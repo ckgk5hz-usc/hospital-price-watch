@@ -145,7 +145,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-10T01:28:02+00:00"
+   "fetched_at": "2026-12-10T01:28:02+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "966a27045502",
@@ -164,7 +166,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-10T01:28:02+00:00"
+   "fetched_at": "2026-12-10T01:28:02+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "cfe68e3b5fc2",
@@ -183,7 +187,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-10T01:28:02+00:00"
+   "fetched_at": "2026-12-10T01:28:02+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "0bc35d6c7078",
@@ -202,7 +208,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-10T01:28:02+00:00"
+   "fetched_at": "2026-12-10T01:28:02+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "7a8f683b5127",
@@ -221,7 +229,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-10T01:28:02+00:00"
+   "fetched_at": "2026-12-10T01:28:02+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "d58732331544",
@@ -242,7 +252,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-12-10T01:28:02+00:00"
+   "fetched_at": "2026-12-10T01:28:02+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "4c62f417e902",
@@ -261,7 +273,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-12-10T01:28:02+00:00"
+   "fetched_at": "2026-12-10T01:28:02+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "356b5d1db4c8",
@@ -283,7 +297,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-12-08T22:21:12+00:00"
+   "fetched_at": "2026-12-08T22:21:12+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "0e5ac40cced8",
@@ -304,7 +320,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-08T22:21:12+00:00"
+   "fetched_at": "2026-12-08T22:21:12+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "859b4c57c436",
@@ -325,7 +343,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-08T00:29:00+00:00"
+   "fetched_at": "2026-12-08T00:29:00+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "ad300f7cd278",
@@ -344,7 +364,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-08T00:29:00+00:00"
+   "fetched_at": "2026-12-08T00:29:00+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "5913bf184ebb",
@@ -364,7 +386,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-08T00:29:00+00:00"
+   "fetched_at": "2026-12-08T00:29:00+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "c4c726763e6d",
@@ -385,26 +409,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-12-08T00:29:00+00:00"
-  },
-  {
-   "id": "fbc9d84f9b2c",
-   "title": "Healthcare’s emerging tech-enabled model can elevate human connection",
-   "url": "https://www.healthcaredive.com/spons/healthcares-emerging-tech-enabled-model-can-elevate-human-connection/876236/",
-   "source": "Healthcare Dive",
-   "date": "2026-12-07",
-   "summary": "Mounting pressures are creating an opportunity to fundamentally rethink how care is delivered.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "markets"
-   ],
-   "subtopics": [
-    "markets/mergers"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-12-08T00:29:00+00:00"
+   "fetched_at": "2026-12-08T00:29:00+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "a2a3dfb6acfb",
@@ -423,7 +430,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-08T00:29:00+00:00"
+   "fetched_at": "2026-12-08T00:29:00+00:00",
+   "section": "news",
+   "type": "Commentary"
   },
   {
    "id": "66aea09e9648",
@@ -442,7 +451,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-12-08T00:29:00+00:00"
+   "fetched_at": "2026-12-08T00:29:00+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "a2b1f6a2ae85",
@@ -464,7 +475,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-12-08T00:29:00+00:00"
+   "fetched_at": "2026-12-08T00:29:00+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "c63084b640c0",
@@ -487,7 +500,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-12-08T00:29:00+00:00"
+   "fetched_at": "2026-12-08T00:29:00+00:00",
+   "section": "research",
+   "type": "Peer-reviewed"
   },
   {
    "id": "6a591b9c385d",
@@ -506,7 +521,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-12-08T00:29:00+00:00"
+   "fetched_at": "2026-12-08T00:29:00+00:00",
+   "section": "research",
+   "type": "Peer-reviewed"
   },
   {
    "id": "d4515a4b9f45",
@@ -525,7 +542,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-12-08T00:29:00+00:00"
+   "fetched_at": "2026-12-08T00:29:00+00:00",
+   "section": "research",
+   "type": "Peer-reviewed"
   },
   {
    "id": "4ae3f6c7dfc6",
@@ -544,7 +563,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-12-08T00:29:00+00:00"
+   "fetched_at": "2026-12-08T00:29:00+00:00",
+   "section": "research",
+   "type": "Peer-reviewed"
   },
   {
    "id": "470e7066a09e",
@@ -563,7 +584,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-12-08T00:29:00+00:00"
+   "fetched_at": "2026-12-08T00:29:00+00:00",
+   "section": "research",
+   "type": "Peer-reviewed"
   },
   {
    "id": "fae193b9beb1",
@@ -583,7 +606,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-12-08T00:29:00+00:00"
+   "fetched_at": "2026-12-08T00:29:00+00:00",
+   "section": "research",
+   "type": "Peer-reviewed"
   },
   {
    "id": "e4166a5f0d68",
@@ -603,7 +628,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-12-08T00:29:00+00:00"
+   "fetched_at": "2026-12-08T00:29:00+00:00",
+   "section": "research",
+   "type": "Peer-reviewed"
   },
   {
    "id": "8fa82de5c412",
@@ -622,31 +649,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-12-08T00:29:00+00:00"
-  },
-  {
-   "id": "e90e5ca5e41a",
-   "title": "The Long Shadow of Medical Debt",
-   "url": "https://www.healthsystemtracker.org/access-affordability/the-long-shadow-of-medical-debt/",
-   "source": "Peterson-KFF Health System Tracker",
-   "date": "2026-12-07",
-   "summary": "High cost-sharing, out-of-network bills, and other medical expenses not covered by insurance can lead to medical debt. While many households have medical debt, such as credit card balances, those with lower incomes and individuals in worse health are particularly affected. Medical debt can take…",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "access",
-    "prices",
-    "insurance"
-   ],
-   "subtopics": [
-    "access/medicaid-cuts",
-    "access/charity-medical-debt",
-    "prices/affordability-spending",
-    "insurance/employer-coverage"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": true,
-   "fetched_at": "2026-12-08T00:29:00+00:00"
+   "fetched_at": "2026-12-08T00:29:00+00:00",
+   "section": "research",
+   "type": "Peer-reviewed"
   },
   {
    "id": "916c35aab0b2",
@@ -665,7 +670,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-08T22:21:12+00:00"
+   "fetched_at": "2026-12-08T22:21:12+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "edafb4b53654",
@@ -684,7 +691,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-05T19:13:39+00:00"
+   "fetched_at": "2026-12-05T19:13:39+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "f7363374a2f4",
@@ -703,7 +712,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-04T19:41:50+00:00"
+   "fetched_at": "2026-12-04T19:41:50+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "10a8eaebe9ed",
@@ -722,7 +733,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-04T19:41:50+00:00"
+   "fetched_at": "2026-12-04T19:41:50+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "b99097711c27",
@@ -741,7 +754,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-04T19:41:50+00:00"
+   "fetched_at": "2026-12-04T19:41:50+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "3ea18d826c85",
@@ -760,7 +775,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-04T19:41:50+00:00"
+   "fetched_at": "2026-12-04T19:41:50+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "734550fc5a84",
@@ -783,7 +800,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-12-04T19:41:50+00:00"
+   "fetched_at": "2026-12-04T19:41:50+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "8cce7f1ce1ec",
@@ -804,7 +823,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-04T19:41:50+00:00"
+   "fetched_at": "2026-12-04T19:41:50+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "a636ca8f3034",
@@ -823,7 +844,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-04T19:41:50+00:00"
+   "fetched_at": "2026-12-04T19:41:50+00:00",
+   "section": "news",
+   "type": "Commentary"
   },
   {
    "id": "ea3cfc167cc6",
@@ -844,7 +867,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-12-04T19:41:50+00:00"
+   "fetched_at": "2026-12-04T19:41:50+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "9086d85e5344",
@@ -864,7 +889,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-12-05T19:13:39+00:00"
+   "fetched_at": "2026-12-05T19:13:39+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "0c44932faf0a",
@@ -886,7 +913,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-05T19:13:39+00:00"
+   "fetched_at": "2026-12-05T19:13:39+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "882c70713cd6",
@@ -907,7 +936,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-12-05T19:13:39+00:00"
+   "fetched_at": "2026-12-05T19:13:39+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "bb4f231203a1",
@@ -927,7 +958,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-12-05T19:13:39+00:00"
+   "fetched_at": "2026-12-05T19:13:39+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "671a4b80afd9",
@@ -950,7 +983,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-08T22:21:12+00:00"
+   "fetched_at": "2026-12-08T22:21:12+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "5e576c609b07",
@@ -971,7 +1006,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-03T13:19:08+00:00"
+   "fetched_at": "2026-12-03T13:19:08+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "f695a51d4706",
@@ -990,7 +1027,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-03T13:19:08+00:00"
+   "fetched_at": "2026-12-03T13:19:08+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "d2e0497831e8",
@@ -1012,7 +1051,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-12-03T13:19:08+00:00"
+   "fetched_at": "2026-12-03T13:19:08+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "52269b307590",
@@ -1034,7 +1075,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-04T19:41:50+00:00"
+   "fetched_at": "2026-12-04T19:41:50+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "f0418df38a60",
@@ -1053,7 +1096,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-04T19:41:50+00:00"
+   "fetched_at": "2026-12-04T19:41:50+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "08f9a512d0af",
@@ -1072,7 +1117,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-04T19:41:50+00:00"
+   "fetched_at": "2026-12-04T19:41:50+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "0eb13948f8af",
@@ -1091,7 +1138,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-12-04T19:41:50+00:00"
+   "fetched_at": "2026-12-04T19:41:50+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "40f0674edb7a",
@@ -1111,7 +1160,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-04T19:41:50+00:00"
+   "fetched_at": "2026-12-04T19:41:50+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "c96fa7db19e0",
@@ -1132,7 +1183,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-04T19:41:50+00:00"
+   "fetched_at": "2026-12-04T19:41:50+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "acb1f61586ca",
@@ -1153,7 +1206,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-04T19:41:50+00:00"
+   "fetched_at": "2026-12-04T19:41:50+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "2376bee53c08",
@@ -1176,7 +1231,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-04T19:41:50+00:00"
+   "fetched_at": "2026-12-04T19:41:50+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "3453855e9d7e",
@@ -1197,7 +1254,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-12-03T13:19:08+00:00"
+   "fetched_at": "2026-12-03T13:19:08+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "d949c1e289fa",
@@ -1218,7 +1277,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-03T13:19:08+00:00"
+   "fetched_at": "2026-12-03T13:19:08+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "b86cc37a1520",
@@ -1239,7 +1300,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-03T13:19:08+00:00"
+   "fetched_at": "2026-12-03T13:19:08+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "62eb937c64c6",
@@ -1262,7 +1325,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-03T13:19:08+00:00"
+   "fetched_at": "2026-12-03T13:19:08+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "aefbc69ff4ef",
@@ -1283,7 +1348,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-03T13:19:08+00:00"
+   "fetched_at": "2026-12-03T13:19:08+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "5a97a3141e9a",
@@ -1302,7 +1369,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-03T13:19:08+00:00"
+   "fetched_at": "2026-12-03T13:19:08+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "d350bd7deef2",
@@ -1323,7 +1392,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-12-03T13:19:08+00:00"
+   "fetched_at": "2026-12-03T13:19:08+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "ceee916fb953",
@@ -1344,7 +1415,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-12-04T19:41:50+00:00"
+   "fetched_at": "2026-12-04T19:41:50+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "1218268852ae",
@@ -1365,7 +1438,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-02T08:55:56+00:00"
+   "fetched_at": "2026-12-02T08:55:56+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "41096f6c86a5",
@@ -1386,7 +1461,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-02T08:55:56+00:00"
+   "fetched_at": "2026-12-02T08:55:56+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "95d7cde12723",
@@ -1407,7 +1484,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-02T08:55:56+00:00"
+   "fetched_at": "2026-12-02T08:55:56+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "373c4d86ff2b",
@@ -1427,7 +1506,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-02T08:55:56+00:00"
+   "fetched_at": "2026-12-02T08:55:56+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "8f41edd9ca85",
@@ -1450,7 +1531,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-12-02T08:55:56+00:00"
+   "fetched_at": "2026-12-02T08:55:56+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "5df60b6aac19",
@@ -1469,7 +1552,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-02T08:55:56+00:00"
+   "fetched_at": "2026-12-02T08:55:56+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "97b75abeb9c3",
@@ -1490,7 +1575,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-12-02T08:55:56+00:00"
+   "fetched_at": "2026-12-02T08:55:56+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "cb5362aece92",
@@ -1511,7 +1598,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-12-02T08:55:56+00:00"
+   "fetched_at": "2026-12-02T08:55:56+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "927133cc4565",
@@ -1530,7 +1619,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-01T00:02:35+00:00"
+   "fetched_at": "2026-12-01T00:02:35+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "aeed936cce18",
@@ -1549,7 +1640,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-01T00:02:35+00:00"
+   "fetched_at": "2026-12-01T00:02:35+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "279ec2f5c87a",
@@ -1568,7 +1661,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-01T00:02:35+00:00"
+   "fetched_at": "2026-12-01T00:02:35+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "925cb87517ee",
@@ -1591,7 +1686,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-01T00:02:35+00:00"
+   "fetched_at": "2026-12-01T00:02:35+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "0ae8b6a7a023",
@@ -1614,7 +1711,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-01T00:02:35+00:00"
+   "fetched_at": "2026-12-01T00:02:35+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "dca91ab72ff5",
@@ -1635,7 +1734,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-12-01T00:02:35+00:00"
+   "fetched_at": "2026-12-01T00:02:35+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "0517cdcadbfe",
@@ -1655,7 +1756,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-01T00:02:35+00:00"
+   "fetched_at": "2026-12-01T00:02:35+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "5db1cb2ab1f0",
@@ -1674,7 +1777,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-12-01T00:02:35+00:00"
+   "fetched_at": "2026-12-01T00:02:35+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "a788795cc1c8",
@@ -1695,7 +1800,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-12-01T00:02:35+00:00"
+   "fetched_at": "2026-12-01T00:02:35+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "01c782b9cfc3",
@@ -1714,7 +1821,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-12-01T00:02:35+00:00"
+   "fetched_at": "2026-12-01T00:02:35+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "caccca95b105",
@@ -1733,7 +1842,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-26T20:08:40+00:00"
+   "fetched_at": "2026-11-26T20:08:40+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "acbf9d325e86",
@@ -1752,7 +1863,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-25T20:27:21+00:00"
+   "fetched_at": "2026-11-25T20:27:21+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "5f46b7abbfc2",
@@ -1771,7 +1884,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-25T20:27:21+00:00"
+   "fetched_at": "2026-11-25T20:27:21+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "7ebb0f836ca7",
@@ -1790,7 +1905,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-25T20:27:21+00:00"
+   "fetched_at": "2026-11-25T20:27:21+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "fc59bb3987f0",
@@ -1809,7 +1926,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-25T20:27:21+00:00"
+   "fetched_at": "2026-11-25T20:27:21+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "92305ea4e933",
@@ -1830,7 +1949,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-25T20:27:21+00:00"
+   "fetched_at": "2026-11-25T20:27:21+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "be771ca25b3c",
@@ -1851,7 +1972,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-25T20:27:21+00:00"
+   "fetched_at": "2026-11-25T20:27:21+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "5d7bc08a398c",
@@ -1870,7 +1993,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-25T20:27:21+00:00"
+   "fetched_at": "2026-11-25T20:27:21+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "e0e914f70865",
@@ -1889,7 +2014,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-26T20:08:40+00:00"
+   "fetched_at": "2026-11-26T20:08:40+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "452b265575ba",
@@ -1908,7 +2035,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-26T20:08:40+00:00"
+   "fetched_at": "2026-11-26T20:08:40+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "642706adf30c",
@@ -1927,7 +2056,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-26T20:08:40+00:00"
+   "fetched_at": "2026-11-26T20:08:40+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "393bd79ab88e",
@@ -1946,7 +2077,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-26T20:08:40+00:00"
+   "fetched_at": "2026-11-26T20:08:40+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "bf73973ce017",
@@ -1966,7 +2099,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-24T21:08:55+00:00"
+   "fetched_at": "2026-11-24T21:08:55+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "868c8ab603e3",
@@ -1985,7 +2120,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-24T21:08:55+00:00"
+   "fetched_at": "2026-11-24T21:08:55+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "68bc788e1329",
@@ -2004,7 +2141,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-24T21:08:55+00:00"
+   "fetched_at": "2026-11-24T21:08:55+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "1b7820af89f5",
@@ -2023,7 +2162,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-24T21:08:55+00:00"
+   "fetched_at": "2026-11-24T21:08:55+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "2ffef3abdd50",
@@ -2044,7 +2185,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-24T21:08:55+00:00"
+   "fetched_at": "2026-11-24T21:08:55+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "050f50930628",
@@ -2064,7 +2207,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-25T20:27:21+00:00"
+   "fetched_at": "2026-11-25T20:27:21+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "6c2e4c3d3199",
@@ -2085,7 +2230,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-25T20:27:21+00:00"
+   "fetched_at": "2026-11-25T20:27:21+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "ab255c5cd99e",
@@ -2108,7 +2255,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-25T20:27:21+00:00"
+   "fetched_at": "2026-11-25T20:27:21+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "2de022b5563d",
@@ -2130,7 +2279,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-25T20:27:21+00:00"
+   "fetched_at": "2026-11-25T20:27:21+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "a6a92139d221",
@@ -2151,7 +2302,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-23T22:36:55+00:00"
+   "fetched_at": "2026-11-23T22:36:55+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "dc4b170ba8f2",
@@ -2172,7 +2325,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-23T22:36:55+00:00"
+   "fetched_at": "2026-11-23T22:36:55+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "2fe89f30a55d",
@@ -2193,7 +2348,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-23T22:36:55+00:00"
+   "fetched_at": "2026-11-23T22:36:55+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "4339d3cfc3de",
@@ -2214,7 +2371,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-23T22:36:55+00:00"
+   "fetched_at": "2026-11-23T22:36:55+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "afa3ad2f7501",
@@ -2235,7 +2394,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-23T22:36:55+00:00"
+   "fetched_at": "2026-11-23T22:36:55+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "796130900336",
@@ -2256,7 +2417,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-23T22:36:55+00:00"
+   "fetched_at": "2026-11-23T22:36:55+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "2a64601be5f2",
@@ -2277,7 +2440,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-23T22:36:55+00:00"
+   "fetched_at": "2026-11-23T22:36:55+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "ee7deb9d778e",
@@ -2298,7 +2463,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-24T21:08:55+00:00"
+   "fetched_at": "2026-11-24T21:08:55+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "fdf465ebcc4e",
@@ -2317,7 +2484,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-20T19:04:54+00:00"
+   "fetched_at": "2026-11-20T19:04:54+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "05f30761e067",
@@ -2336,7 +2505,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-20T19:04:54+00:00"
+   "fetched_at": "2026-11-20T19:04:54+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "7961d5b1d40b",
@@ -2355,7 +2526,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-20T19:04:54+00:00"
+   "fetched_at": "2026-11-20T19:04:54+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "0ef674657bc8",
@@ -2374,7 +2547,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-20T19:04:54+00:00"
+   "fetched_at": "2026-11-20T19:04:54+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "eb7290756396",
@@ -2395,7 +2570,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-20T19:04:54+00:00"
+   "fetched_at": "2026-11-20T19:04:54+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "230fedb57ec6",
@@ -2418,7 +2595,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-20T19:04:54+00:00"
+   "fetched_at": "2026-11-20T19:04:54+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "c3d838012a30",
@@ -2442,7 +2621,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-20T19:04:54+00:00"
+   "fetched_at": "2026-11-20T19:04:54+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "9f136b80d7db",
@@ -2461,7 +2642,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-20T19:04:54+00:00"
+   "fetched_at": "2026-11-20T19:04:54+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "8ab9901e455d",
@@ -2484,7 +2667,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-20T19:04:54+00:00"
+   "fetched_at": "2026-11-20T19:04:54+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "9bbc14d97c7a",
@@ -2505,7 +2690,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-21T17:56:54+00:00"
+   "fetched_at": "2026-11-21T17:56:54+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "22b6340b218a",
@@ -2526,7 +2713,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-21T17:56:54+00:00"
+   "fetched_at": "2026-11-21T17:56:54+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "6353ac113057",
@@ -2545,7 +2734,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-21T17:56:54+00:00"
+   "fetched_at": "2026-11-21T17:56:54+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "6eb26ca1395b",
@@ -2566,7 +2757,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-19T19:28:20+00:00"
+   "fetched_at": "2026-11-19T19:28:20+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "9d9ee8b9be67",
@@ -2585,7 +2778,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-19T19:28:20+00:00"
+   "fetched_at": "2026-11-19T19:28:20+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "00a381bb9e6a",
@@ -2606,7 +2801,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-19T19:28:20+00:00"
+   "fetched_at": "2026-11-19T19:28:20+00:00",
+   "section": "research",
+   "type": "Commentary"
   },
   {
    "id": "433aafd86c63",
@@ -2627,7 +2824,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-18T19:23:06+00:00"
+   "fetched_at": "2026-11-18T19:23:06+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "e04233438235",
@@ -2647,7 +2846,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-18T19:23:06+00:00"
+   "fetched_at": "2026-11-18T19:23:06+00:00",
+   "section": "news",
+   "type": "Commentary"
   },
   {
    "id": "57dd41e30496",
@@ -2667,7 +2868,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-19T19:28:20+00:00"
+   "fetched_at": "2026-11-19T19:28:20+00:00",
+   "section": "research",
+   "type": "Peer-reviewed"
   },
   {
    "id": "cc321221e396",
@@ -2686,7 +2889,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-23T22:36:55+00:00"
+   "fetched_at": "2026-11-23T22:36:55+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "640f963a51fc",
@@ -2705,7 +2910,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-18T19:23:06+00:00"
+   "fetched_at": "2026-11-18T19:23:06+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "87c9191d05fa",
@@ -2726,7 +2933,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-18T19:23:06+00:00"
+   "fetched_at": "2026-11-18T19:23:06+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "72b66c10f4ae",
@@ -2747,7 +2956,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-16T20:59:09+00:00"
+   "fetched_at": "2026-11-16T20:59:09+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "b6f621c68c56",
@@ -2768,7 +2979,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-16T20:59:09+00:00"
+   "fetched_at": "2026-11-16T20:59:09+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "eedd9d202c15",
@@ -2789,7 +3002,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-16T20:59:09+00:00"
+   "fetched_at": "2026-11-16T20:59:09+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "ccaa77e51c7a",
@@ -2808,7 +3023,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-16T20:59:09+00:00"
+   "fetched_at": "2026-11-16T20:59:09+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "386c28872809",
@@ -2829,7 +3046,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-17T19:49:10+00:00"
+   "fetched_at": "2026-11-17T19:49:10+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "d3b16d290f04",
@@ -2849,7 +3068,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-17T19:49:10+00:00"
+   "fetched_at": "2026-11-17T19:49:10+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "d576e8be8520",
@@ -2870,7 +3091,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-17T19:49:10+00:00"
+   "fetched_at": "2026-11-17T19:49:10+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "5dd78b1a6188",
@@ -2889,7 +3112,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-17T19:49:10+00:00"
+   "fetched_at": "2026-11-17T19:49:10+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "05bd6e74bb8f",
@@ -2910,7 +3135,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-14T17:01:55+00:00"
+   "fetched_at": "2026-11-14T17:01:55+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "62c039592dda",
@@ -2931,7 +3158,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-13T18:30:04+00:00"
+   "fetched_at": "2026-11-13T18:30:04+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "200ce6064864",
@@ -2953,7 +3182,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-13T18:30:04+00:00"
+   "fetched_at": "2026-11-13T18:30:04+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "7f15a5b1d03a",
@@ -2972,7 +3203,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-13T18:30:04+00:00"
+   "fetched_at": "2026-11-13T18:30:04+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "880c86e667aa",
@@ -2993,7 +3226,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-14T17:01:55+00:00"
+   "fetched_at": "2026-11-14T17:01:55+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "acbac1dec4ba",
@@ -3012,7 +3247,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-14T17:01:55+00:00"
+   "fetched_at": "2026-11-14T17:01:55+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "a6fb8d4df5cd",
@@ -3031,7 +3268,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-14T17:01:55+00:00"
+   "fetched_at": "2026-11-14T17:01:55+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "c5e4d77b7b38",
@@ -3050,7 +3289,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-14T17:01:55+00:00"
+   "fetched_at": "2026-11-14T17:01:55+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "26fb447e524f",
@@ -3071,7 +3312,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-14T17:01:55+00:00"
+   "fetched_at": "2026-11-14T17:01:55+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "df619c07fa6b",
@@ -3094,7 +3337,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-12T18:52:30+00:00"
+   "fetched_at": "2026-11-12T18:52:30+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "8f987f3b453b",
@@ -3115,7 +3360,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-12T18:52:30+00:00"
+   "fetched_at": "2026-11-12T18:52:30+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "1ea05635adb0",
@@ -3136,7 +3383,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-11T18:39:34+00:00"
+   "fetched_at": "2026-11-11T18:39:34+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "bdf88e846b1c",
@@ -3159,7 +3408,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-11T18:39:34+00:00"
+   "fetched_at": "2026-11-11T18:39:34+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "b17002b9d7ec",
@@ -3179,7 +3430,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-11T18:39:34+00:00"
+   "fetched_at": "2026-11-11T18:39:34+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "413b6c0c9334",
@@ -3198,7 +3451,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-11T18:39:34+00:00"
+   "fetched_at": "2026-11-11T18:39:34+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "3e60bdad6e4a",
@@ -3219,7 +3474,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-11T18:39:34+00:00"
+   "fetched_at": "2026-11-11T18:39:34+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "e0bf47210da6",
@@ -3238,7 +3495,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-10T18:39:33+00:00"
+   "fetched_at": "2026-11-10T18:39:33+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "29df369b4105",
@@ -3259,7 +3518,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-10T18:39:33+00:00"
+   "fetched_at": "2026-11-10T18:39:33+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "c1a4bd2add33",
@@ -3280,7 +3541,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-10T18:39:33+00:00"
+   "fetched_at": "2026-11-10T18:39:33+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "9950f868934f",
@@ -3303,7 +3566,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-10T18:39:33+00:00"
+   "fetched_at": "2026-11-10T18:39:33+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "4ce875c8a46d",
@@ -3326,7 +3591,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-11T18:39:34+00:00"
+   "fetched_at": "2026-11-11T18:39:34+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "3e06b2768232",
@@ -3345,7 +3612,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-09T21:24:57+00:00"
+   "fetched_at": "2026-11-09T21:24:57+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "c0025101734b",
@@ -3366,26 +3635,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-09T21:24:57+00:00"
-  },
-  {
-   "id": "f83c31af166c",
-   "title": "How rural healthcare organizations are turning AI investments into measurable performance improvements",
-   "url": "https://www.healthcaredive.com/spons/how-rural-healthcare-organizations-are-turning-ai-investments-into-measurab/873543/",
-   "source": "Healthcare Dive",
-   "date": "2026-11-09",
-   "summary": "Better data, stronger governance and targeted use cases are driving results in rural healthcare.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "access"
-   ],
-   "subtopics": [
-    "access/rural-safety-net"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-11-09T21:24:57+00:00"
+   "fetched_at": "2026-11-09T21:24:57+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "f57e833cdf57",
@@ -3406,7 +3658,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-09T21:24:57+00:00"
+   "fetched_at": "2026-11-09T21:24:57+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "93a78abe85a0",
@@ -3429,7 +3683,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-09T21:24:57+00:00"
+   "fetched_at": "2026-11-09T21:24:57+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "d82d82f73b05",
@@ -3451,7 +3707,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-10T18:39:33+00:00"
+   "fetched_at": "2026-11-10T18:39:33+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "17904833f2ae",
@@ -3470,7 +3728,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-10T18:39:33+00:00"
+   "fetched_at": "2026-11-10T18:39:33+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "9e38d5932c69",
@@ -3492,7 +3752,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-11T18:39:34+00:00"
+   "fetched_at": "2026-11-11T18:39:34+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "8bf2425ad4e6",
@@ -3516,7 +3778,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-07T02:11:12+00:00"
+   "fetched_at": "2026-11-07T02:11:12+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "02a654cb3a3d",
@@ -3535,7 +3799,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-07T02:11:12+00:00"
+   "fetched_at": "2026-11-07T02:11:12+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "0be2251bb5e2",
@@ -3554,7 +3820,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-07T16:49:33+00:00"
+   "fetched_at": "2026-11-07T16:49:33+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "37e18eb5d450",
@@ -3573,7 +3841,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-08T17:01:28+00:00"
+   "fetched_at": "2026-11-08T17:01:28+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "bf82445958ad",
@@ -3594,7 +3864,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-06T17:56:12+00:00"
+   "fetched_at": "2026-11-06T17:56:12+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "51908d2445b4",
@@ -3613,7 +3885,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-06T17:56:12+00:00"
+   "fetched_at": "2026-11-06T17:56:12+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "f20a23f67faf",
@@ -3634,7 +3908,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-06T17:56:12+00:00"
+   "fetched_at": "2026-11-06T17:56:12+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "879d83525331",
@@ -3653,7 +3929,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-06T17:56:12+00:00"
+   "fetched_at": "2026-11-06T17:56:12+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "41f9d31a4097",
@@ -3674,7 +3952,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-06T17:56:12+00:00"
+   "fetched_at": "2026-11-06T17:56:12+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "305fee591785",
@@ -3695,7 +3975,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-06T17:56:12+00:00"
+   "fetched_at": "2026-11-06T17:56:12+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "7f368bb8fbfe",
@@ -3716,7 +3998,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-06T17:56:12+00:00"
+   "fetched_at": "2026-11-06T17:56:12+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "b0efdf357bbf",
@@ -3740,7 +4024,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-07T02:11:12+00:00"
+   "fetched_at": "2026-11-07T02:11:12+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "969309736d0e",
@@ -3761,7 +4047,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-07T02:11:12+00:00"
+   "fetched_at": "2026-11-07T02:11:12+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "a9370651a0a7",
@@ -3782,7 +4070,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-07T02:11:12+00:00"
+   "fetched_at": "2026-11-07T02:11:12+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "8c7439a0f10a",
@@ -3803,7 +4093,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-07T02:11:12+00:00"
+   "fetched_at": "2026-11-07T02:11:12+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "64acf015883b",
@@ -3822,7 +4114,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-07T02:11:12+00:00"
+   "fetched_at": "2026-11-07T02:11:12+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "27c461935587",
@@ -3841,7 +4135,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-07T02:11:12+00:00"
+   "fetched_at": "2026-11-07T02:11:12+00:00",
+   "section": "research",
+   "type": "Commentary"
   },
   {
    "id": "eb383bf98504",
@@ -3860,7 +4156,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-09T21:24:57+00:00"
+   "fetched_at": "2026-11-09T21:24:57+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "aa18f727d20d",
@@ -3883,7 +4181,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-05T18:42:16+00:00"
+   "fetched_at": "2026-11-05T18:42:16+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "02a7d8695d37",
@@ -3903,7 +4203,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-05T18:42:16+00:00"
+   "fetched_at": "2026-11-05T18:42:16+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "777f4ac2d66b",
@@ -3925,7 +4227,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-05T18:42:16+00:00"
+   "fetched_at": "2026-11-05T18:42:16+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "817487016c16",
@@ -3944,7 +4248,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-05T18:42:16+00:00"
+   "fetched_at": "2026-11-05T18:42:16+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "4f09cc0d08a0",
@@ -3965,7 +4271,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-05T18:42:16+00:00"
+   "fetched_at": "2026-11-05T18:42:16+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "755f937eaa39",
@@ -3984,7 +4292,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-05T18:42:16+00:00"
+   "fetched_at": "2026-11-05T18:42:16+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "d00699cad8a3",
@@ -4003,26 +4313,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-06T17:56:12+00:00"
-  },
-  {
-   "id": "e39091fbb6b7",
-   "title": "America’s hospital brand deserts: Why clinicians keep pointing to the same few regions",
-   "url": "https://www.healthcaredive.com/spons/americas-hospital-brand-deserts-why-clinicians-keep-pointing-to-the-same/873696/",
-   "source": "Healthcare Dive",
-   "date": "2026-11-04",
-   "summary": "Doctors keep recommending hospitals in the same few US regions. The rest of the map pays a price.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "access"
-   ],
-   "subtopics": [
-    "access/closures-service-cuts"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-11-04T18:37:17+00:00"
+   "fetched_at": "2026-11-06T17:56:12+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "eaa59311bf5e",
@@ -4043,7 +4336,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-04T18:37:17+00:00"
+   "fetched_at": "2026-11-04T18:37:17+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "8708cb928225",
@@ -4062,7 +4357,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-04T18:37:17+00:00"
+   "fetched_at": "2026-11-04T18:37:17+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "931d4fb64ecb",
@@ -4083,7 +4380,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-05T18:42:16+00:00"
+   "fetched_at": "2026-11-05T18:42:16+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "662e4bfff26e",
@@ -4106,7 +4405,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-05T18:42:16+00:00"
+   "fetched_at": "2026-11-05T18:42:16+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "dc8044e1d5a3",
@@ -4125,7 +4426,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-05T18:42:16+00:00"
+   "fetched_at": "2026-11-05T18:42:16+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "613a2bdefea0",
@@ -4144,7 +4447,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-05T18:42:16+00:00"
+   "fetched_at": "2026-11-05T18:42:16+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "5c6054a66a3d",
@@ -4165,7 +4470,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-07T02:11:12+00:00"
+   "fetched_at": "2026-11-07T02:11:12+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "b7fd44e536a3",
@@ -4186,7 +4493,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-03T18:24:27+00:00"
+   "fetched_at": "2026-11-03T18:24:27+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "c9ba84c6d390",
@@ -4207,7 +4516,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-03T18:24:27+00:00"
+   "fetched_at": "2026-11-03T18:24:27+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "4efbaf5c1a17",
@@ -4228,7 +4539,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-03T18:24:27+00:00"
+   "fetched_at": "2026-11-03T18:24:27+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "ee79fd7fff2c",
@@ -4249,7 +4562,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-03T18:24:27+00:00"
+   "fetched_at": "2026-11-03T18:24:27+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "a9db4656233d",
@@ -4270,7 +4585,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-03T18:24:27+00:00"
+   "fetched_at": "2026-11-03T18:24:27+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "722c42606c1b",
@@ -4291,7 +4608,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-03T18:24:27+00:00"
+   "fetched_at": "2026-11-03T18:24:27+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "507f29dd41f5",
@@ -4312,7 +4631,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-04T18:37:17+00:00"
+   "fetched_at": "2026-11-04T18:37:17+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "70f2a2581b95",
@@ -4331,7 +4652,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-02T20:44:40+00:00"
+   "fetched_at": "2026-11-02T20:44:40+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "9e0e626e03a4",
@@ -4352,7 +4675,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-02T20:44:40+00:00"
+   "fetched_at": "2026-11-02T20:44:40+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "17c9339fe8d7",
@@ -4371,7 +4696,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-02T20:44:40+00:00"
+   "fetched_at": "2026-11-02T20:44:40+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "ee4ee41a3ecb",
@@ -4394,7 +4721,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-02T20:44:40+00:00"
+   "fetched_at": "2026-11-02T20:44:40+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "e87ab2d89c4e",
@@ -4417,7 +4746,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-02T20:44:40+00:00"
+   "fetched_at": "2026-11-02T20:44:40+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "5912fc667528",
@@ -4440,7 +4771,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-02T20:44:40+00:00"
+   "fetched_at": "2026-11-02T20:44:40+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "17194cb19c1f",
@@ -4463,7 +4796,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-02T20:44:40+00:00"
+   "fetched_at": "2026-11-02T20:44:40+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "d4962684bd94",
@@ -4484,7 +4819,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-03T18:24:27+00:00"
+   "fetched_at": "2026-11-03T18:24:27+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "7a655ca2cbbe",
@@ -4503,7 +4840,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-03T18:24:27+00:00"
+   "fetched_at": "2026-11-03T18:24:27+00:00",
+   "section": "research",
+   "type": "Peer-reviewed"
   },
   {
    "id": "61cf97b2e6c9",
@@ -4522,7 +4861,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-03T18:24:27+00:00"
+   "fetched_at": "2026-11-03T18:24:27+00:00",
+   "section": "research",
+   "type": "Peer-reviewed"
   },
   {
    "id": "da535f25afc1",
@@ -4544,7 +4885,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-03T18:24:27+00:00"
+   "fetched_at": "2026-11-03T18:24:27+00:00",
+   "section": "research",
+   "type": "Peer-reviewed"
   },
   {
    "id": "1f9ed660e568",
@@ -4568,7 +4911,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-03T18:24:27+00:00"
+   "fetched_at": "2026-11-03T18:24:27+00:00",
+   "section": "research",
+   "type": "Peer-reviewed"
   },
   {
    "id": "a5414f12c1f2",
@@ -4589,7 +4934,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-03T18:24:27+00:00"
+   "fetched_at": "2026-11-03T18:24:27+00:00",
+   "section": "research",
+   "type": "Peer-reviewed"
   },
   {
    "id": "39356a54188f",
@@ -4608,7 +4955,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-03T18:24:27+00:00"
+   "fetched_at": "2026-11-03T18:24:27+00:00",
+   "section": "research",
+   "type": "Peer-reviewed"
   },
   {
    "id": "1050deec9452",
@@ -4627,30 +4976,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-03T18:24:27+00:00"
-  },
-  {
-   "id": "7035d4af7e7f",
-   "title": "Explaining Health Savings Accounts in the Affordable Care Act Marketplaces",
-   "url": "https://www.kff.org/affordable-care-act/explaining-health-savings-accounts-in-the-affordable-care-act-marketplaces/",
-   "source": "KFF",
-   "date": "2026-11-02",
-   "summary": "This brief examines how the budget reconciliation law expanded access to HSA-eligible plans and accounts on the ACA Marketplaces and what these changes means for enrollees",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "prices",
-    "insurance",
-    "access"
-   ],
-   "subtopics": [
-    "prices/affordability-spending",
-    "insurance/marketplace-premiums",
-    "access/medicaid-cuts"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": true,
-   "fetched_at": "2026-11-04T18:37:17+00:00"
+   "fetched_at": "2026-11-03T18:24:27+00:00",
+   "section": "research",
+   "type": "Peer-reviewed"
   },
   {
    "id": "347e4a22469a",
@@ -4671,30 +4999,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-04T18:37:17+00:00"
-  },
-  {
-   "id": "b334e5b54e5d",
-   "title": "Explaining Health Savings Accounts in the Affordable Care Act Marketplaces",
-   "url": "https://www.healthsystemtracker.org/access-affordability/explaining-health-savings-accounts-in-the-affordable-care-act-marketplaces/",
-   "source": "Peterson-KFF Health System Tracker",
-   "date": "2026-11-02",
-   "summary": "The 2025 federal budget reconciliation law (“The One Big Beautiful Bill Act” or “OBBBA”) aimed to promote the use of health savings accounts (HSAs) for Marketplace enrollees through a variety of provisions, including allowing all ACA-compliant individual market bronze and catastrophic plans sold on…",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "prices",
-    "insurance",
-    "access"
-   ],
-   "subtopics": [
-    "prices/affordability-spending",
-    "insurance/marketplace-premiums",
-    "access/medicaid-cuts"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": true,
-   "fetched_at": "2026-12-05T19:13:39+00:00"
+   "fetched_at": "2026-11-04T18:37:17+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "3176f8d1c703",
@@ -4715,7 +5022,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-02T00:53:07+00:00"
+   "fetched_at": "2026-11-02T00:53:07+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "8de4fcd8b031",
@@ -4735,28 +5044,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-30T17:00:03+00:00"
-  },
-  {
-   "id": "fbeca4e70679",
-   "title": "For Californians Drowning in Healthcare Costs, Governor’s Race Offers Few Answers",
-   "url": "https://kffhealthnews.org/elections/california-healthcare-costs-affordability-debt-governor-race-becerra-hilton/",
-   "source": "KFF Health News",
-   "date": "2026-10-30",
-   "summary": "In California, healthcare costs are rising faster than income and inflation, and 4 in 10 adults in the state say they’re paying down medical debt. With the governor’s race in full swing, it’s still not clear what the candidates would do to fix it.",
-   "place": "california",
-   "state": null,
-   "topics": [
-    "prices",
-    "access"
-   ],
-   "subtopics": [
-    "prices/affordability-spending",
-    "access/medicaid-cuts"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": true,
-   "fetched_at": "2026-10-30T17:00:03+00:00"
+   "fetched_at": "2026-10-30T17:00:03+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "8a10d4412fc4",
@@ -4776,7 +5066,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-30T17:00:03+00:00"
+   "fetched_at": "2026-10-30T17:00:03+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "75d79a0831ac",
@@ -4797,7 +5089,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-30T17:00:03+00:00"
+   "fetched_at": "2026-10-30T17:00:03+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "0d2bfd8dd027",
@@ -4816,7 +5110,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-30T17:00:03+00:00"
+   "fetched_at": "2026-10-30T17:00:03+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "c371a68d8bc8",
@@ -4839,7 +5135,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-30T17:00:03+00:00"
+   "fetched_at": "2026-10-30T17:00:03+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "3344cb229643",
@@ -4858,7 +5156,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-30T17:00:03+00:00"
+   "fetched_at": "2026-10-30T17:00:03+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "091770077970",
@@ -4879,7 +5179,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-30T17:00:03+00:00"
+   "fetched_at": "2026-10-30T17:00:03+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "cdade5952d4a",
@@ -4900,7 +5202,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-30T17:00:03+00:00"
+   "fetched_at": "2026-10-30T17:00:03+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "575d0be3c1ab",
@@ -4919,7 +5223,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-02T00:53:07+00:00"
+   "fetched_at": "2026-11-02T00:53:07+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "8eff33e24c88",
@@ -4942,7 +5248,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-02T00:53:07+00:00"
+   "fetched_at": "2026-11-02T00:53:07+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "6f08508f349f",
@@ -4961,7 +5269,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-02T00:53:07+00:00"
+   "fetched_at": "2026-11-02T00:53:07+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "c494ae9ff323",
@@ -4982,7 +5292,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-02T00:53:07+00:00"
+   "fetched_at": "2026-11-02T00:53:07+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "a587cf20b7ff",
@@ -5001,7 +5313,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-11-02T00:53:07+00:00"
+   "fetched_at": "2026-11-02T00:53:07+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "29b84d3f5e72",
@@ -5021,7 +5335,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-02T00:53:07+00:00"
+   "fetched_at": "2026-11-02T00:53:07+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "25fbe97a9e2b",
@@ -5044,7 +5360,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-11-02T20:44:40+00:00"
+   "fetched_at": "2026-11-02T20:44:40+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "969b2fee7789",
@@ -5063,7 +5381,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-29T17:24:41+00:00"
+   "fetched_at": "2026-10-29T17:24:41+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "dd5d5589a8a6",
@@ -5082,7 +5402,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-29T17:24:41+00:00"
+   "fetched_at": "2026-10-29T17:24:41+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "f4c5483305f3",
@@ -5101,7 +5423,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-29T17:24:41+00:00"
+   "fetched_at": "2026-10-29T17:24:41+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "1f411b50ce1f",
@@ -5120,7 +5444,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-29T17:24:41+00:00"
+   "fetched_at": "2026-10-29T17:24:41+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "080b8f68134f",
@@ -5142,7 +5468,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-29T17:24:41+00:00"
+   "fetched_at": "2026-10-29T17:24:41+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "abd7b8e0e318",
@@ -5161,7 +5489,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-30T17:00:03+00:00"
+   "fetched_at": "2026-10-30T17:00:03+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "36ab4c428999",
@@ -5182,26 +5512,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-30T17:00:03+00:00"
-  },
-  {
-   "id": "db5e7244002b",
-   "title": "Engaging Medicaid’s Hardest-to-Reach Members Helps Plans Control Medical Spend",
-   "url": "https://www.fiercehealthcare.com/sponsored/engaging-medicaids-hardest-reach-members-helps-plans-control-medical-spend",
-   "source": "Fierce Healthcare",
-   "date": "2026-10-29",
-   "summary": "Medicaid’s hardest-to-reach members are often among the costliest. Here’s how plans can engage them, improve care and reduce avoidable spending.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "access"
-   ],
-   "subtopics": [
-    "access/medicaid-cuts"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": true,
-   "fetched_at": "2026-11-16T20:59:09+00:00"
+   "fetched_at": "2026-10-30T17:00:03+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "0b95cb1fe7f1",
@@ -5221,7 +5534,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-28T17:09:22+00:00"
+   "fetched_at": "2026-10-28T17:09:22+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "fa7f00de9e39",
@@ -5243,7 +5558,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-28T17:09:22+00:00"
+   "fetched_at": "2026-10-28T17:09:22+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "dd9fef64df9b",
@@ -5266,7 +5583,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-28T17:09:22+00:00"
+   "fetched_at": "2026-10-28T17:09:22+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "4aa14855f0ef",
@@ -5289,7 +5608,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-29T17:24:41+00:00"
+   "fetched_at": "2026-10-29T17:24:41+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "99c443b14d8d",
@@ -5310,7 +5631,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-29T17:24:41+00:00"
+   "fetched_at": "2026-10-29T17:24:41+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "763f7e90aa22",
@@ -5329,7 +5652,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-29T17:24:41+00:00"
+   "fetched_at": "2026-10-29T17:24:41+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "e9f5eae29da8",
@@ -5350,7 +5675,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-27T16:35:16+00:00"
+   "fetched_at": "2026-10-27T16:35:16+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "bf0dbaaafdc5",
@@ -5372,7 +5699,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-28T17:09:22+00:00"
+   "fetched_at": "2026-10-28T17:09:22+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "33c6ce85df4a",
@@ -5393,7 +5722,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-28T17:09:22+00:00"
+   "fetched_at": "2026-10-28T17:09:22+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "59e75cb4f387",
@@ -5417,7 +5748,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-28T17:09:22+00:00"
+   "fetched_at": "2026-10-28T17:09:22+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "7a2237548db5",
@@ -5438,7 +5771,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-28T17:09:22+00:00"
+   "fetched_at": "2026-10-28T17:09:22+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "c0304e09d419",
@@ -5457,7 +5792,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-28T17:09:22+00:00"
+   "fetched_at": "2026-10-28T17:09:22+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "adc3fc16d7f5",
@@ -5481,7 +5818,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-26T17:20:33+00:00"
+   "fetched_at": "2026-10-26T17:20:33+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "ce8a0a16f046",
@@ -5504,7 +5843,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-26T17:20:33+00:00"
+   "fetched_at": "2026-10-26T17:20:33+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "5463f008118c",
@@ -5528,7 +5869,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-26T17:20:33+00:00"
+   "fetched_at": "2026-10-26T17:20:33+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "87d689ebac72",
@@ -5551,7 +5894,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-26T17:20:33+00:00"
+   "fetched_at": "2026-10-26T17:20:33+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "e24ca95101c6",
@@ -5575,7 +5920,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-26T17:20:33+00:00"
+   "fetched_at": "2026-10-26T17:20:33+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "f9da3f6b3d04",
@@ -5594,7 +5941,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-27T16:35:16+00:00"
+   "fetched_at": "2026-10-27T16:35:16+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "8932813e3cb2",
@@ -5613,7 +5962,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-27T16:35:16+00:00"
+   "fetched_at": "2026-10-27T16:35:16+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "28e30e267bd5",
@@ -5636,7 +5987,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-23T15:43:50+00:00"
+   "fetched_at": "2026-10-23T15:43:50+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "62ec04493a26",
@@ -5657,7 +6010,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-23T15:43:50+00:00"
+   "fetched_at": "2026-10-23T15:43:50+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "462ec8766112",
@@ -5678,7 +6033,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-23T15:43:50+00:00"
+   "fetched_at": "2026-10-23T15:43:50+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "fd17dad3887b",
@@ -5701,7 +6058,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-23T15:43:50+00:00"
+   "fetched_at": "2026-10-23T15:43:50+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "732fd8793977",
@@ -5720,7 +6079,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-23T15:43:50+00:00"
+   "fetched_at": "2026-10-23T15:43:50+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "dc7eb60f01d2",
@@ -5739,7 +6100,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-23T15:43:50+00:00"
+   "fetched_at": "2026-10-23T15:43:50+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "1a2bea02c298",
@@ -5760,7 +6123,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-23T15:43:50+00:00"
+   "fetched_at": "2026-10-23T15:43:50+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "c22b429becd1",
@@ -5779,7 +6144,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-23T15:43:50+00:00"
+   "fetched_at": "2026-10-23T15:43:50+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "e593b3fbeefc",
@@ -5800,7 +6167,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-24T14:29:17+00:00"
+   "fetched_at": "2026-10-24T14:29:17+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "a528e39e62b4",
@@ -5821,7 +6190,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-24T14:29:17+00:00"
+   "fetched_at": "2026-10-24T14:29:17+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "e0fb4a6efe90",
@@ -5843,7 +6214,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-24T14:29:17+00:00"
+   "fetched_at": "2026-10-24T14:29:17+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "eef960bd5ed8",
@@ -5867,7 +6240,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-24T14:29:17+00:00"
+   "fetched_at": "2026-10-24T14:29:17+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "aaefd24239bb",
@@ -5886,7 +6261,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-24T14:29:17+00:00"
+   "fetched_at": "2026-10-24T14:29:17+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "aa186e40591c",
@@ -5905,7 +6282,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-22T15:52:21+00:00"
+   "fetched_at": "2026-10-22T15:52:21+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "2e3ebfdaec62",
@@ -5926,7 +6305,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-22T15:52:21+00:00"
+   "fetched_at": "2026-10-22T15:52:21+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "3e0cd4b530b6",
@@ -5945,7 +6326,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-22T15:52:21+00:00"
+   "fetched_at": "2026-10-22T15:52:21+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "b938dc941e49",
@@ -5966,7 +6349,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-22T15:52:21+00:00"
+   "fetched_at": "2026-10-22T15:52:21+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "a1578607f344",
@@ -5989,7 +6374,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-22T15:52:21+00:00"
+   "fetched_at": "2026-10-22T15:52:21+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "85c888f7f58a",
@@ -6010,7 +6397,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-22T15:52:21+00:00"
+   "fetched_at": "2026-10-22T15:52:21+00:00",
+   "section": "news",
+   "type": "Commentary"
   },
   {
    "id": "603e5132616a",
@@ -6031,26 +6420,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-22T15:52:21+00:00"
-  },
-  {
-   "id": "6e332a65dc96",
-   "title": "How much is health spending expected to grow?",
-   "url": "https://www.healthsystemtracker.org/chart-collection/how-much-is-health-spending-expected-to-grow/",
-   "source": "Peterson-KFF Health System Tracker",
-   "date": "2026-10-22",
-   "summary": "This chart collection explores how health spending is expected to grow in coming years, based on National Health Expenditure (NHE) projections data and analysis from federal actuaries and economists. A related chart collection explores how U.S. health spending has changed …",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "prices"
-   ],
-   "subtopics": [
-    "prices/affordability-spending"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": true,
-   "fetched_at": "2026-10-22T15:52:21+00:00"
+   "fetched_at": "2026-10-22T15:52:21+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "0c698af2e02d",
@@ -6069,7 +6441,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-22T15:52:21+00:00"
+   "fetched_at": "2026-10-22T15:52:21+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "cf9070633aed",
@@ -6090,7 +6464,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-22T15:52:21+00:00"
+   "fetched_at": "2026-10-22T15:52:21+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "9331400c722e",
@@ -6111,7 +6487,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-23T08:09:41+00:00"
+   "fetched_at": "2026-10-23T08:09:41+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "dee827ff34f9",
@@ -6130,7 +6508,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-23T08:09:41+00:00"
+   "fetched_at": "2026-10-23T08:09:41+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "79b2c0465aa3",
@@ -6149,7 +6529,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-23T08:09:41+00:00"
+   "fetched_at": "2026-10-23T08:09:41+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "f2c7d081eb0a",
@@ -6170,7 +6552,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-23T08:09:41+00:00"
+   "fetched_at": "2026-10-23T08:09:41+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "d7925fdb5c22",
@@ -6191,7 +6575,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-23T08:09:41+00:00"
+   "fetched_at": "2026-10-23T08:09:41+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "cf96b49270ce",
@@ -6214,7 +6600,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-23T08:09:41+00:00"
+   "fetched_at": "2026-10-23T08:09:41+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "cf8188406533",
@@ -6233,26 +6621,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-26T17:20:33+00:00"
-  },
-  {
-   "id": "efa22b34fb05",
-   "title": "How much is health spending expected to grow?",
-   "url": "https://www.healthsystemtracker.org/spending/how-much-is-health-spending-expected-to-grow/",
-   "source": "Peterson-KFF Health System Tracker",
-   "date": "2026-10-22",
-   "summary": "This chart collection explores how health spending is expected to grow in coming years, based on National Health Expenditure (NHE) projections data and analysis from federal actuaries and economists. A related chart collection explores how U.S. health spending has changed over time using historical…",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "prices"
-   ],
-   "subtopics": [
-    "prices/affordability-spending"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": true,
-   "fetched_at": "2026-12-05T19:13:39+00:00"
+   "fetched_at": "2026-10-26T17:20:33+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "summary": "",
@@ -6274,7 +6645,9 @@
    "subtopics": [
     "insurance/premium-increases",
     "insurance/employer-coverage"
-   ]
+   ],
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "8097cb0fb678",
@@ -6297,7 +6670,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-21T15:56:17+00:00"
+   "fetched_at": "2026-10-21T15:56:17+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "5416f4378b53",
@@ -6318,7 +6693,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-21T15:56:17+00:00"
+   "fetched_at": "2026-10-21T15:56:17+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "cf7a9397925e",
@@ -6340,7 +6717,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-21T15:56:17+00:00"
+   "fetched_at": "2026-10-21T15:56:17+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "08705c8317a0",
@@ -6359,7 +6738,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-21T15:56:17+00:00"
+   "fetched_at": "2026-10-21T15:56:17+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "6f60051be712",
@@ -6378,7 +6759,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-21T15:56:17+00:00"
+   "fetched_at": "2026-10-21T15:56:17+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "e343de1b839c",
@@ -6399,7 +6782,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-22T15:52:21+00:00"
+   "fetched_at": "2026-10-22T15:52:21+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "fb750f18065c",
@@ -6420,7 +6805,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-22T15:52:21+00:00"
+   "fetched_at": "2026-10-22T15:52:21+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "8d1efe6d3adc",
@@ -6441,7 +6828,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-22T15:52:21+00:00"
+   "fetched_at": "2026-10-22T15:52:21+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "3f4bf78362a9",
@@ -6462,7 +6851,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-22T15:52:21+00:00"
+   "fetched_at": "2026-10-22T15:52:21+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "6c9cc8410d07",
@@ -6485,7 +6876,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-22T15:52:21+00:00"
+   "fetched_at": "2026-10-22T15:52:21+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "d8fb2cec32ca",
@@ -6505,7 +6898,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-22T15:52:21+00:00"
+   "fetched_at": "2026-10-22T15:52:21+00:00",
+   "section": "research",
+   "type": "Peer-reviewed"
   },
   {
    "id": "33053baaccf0",
@@ -6526,7 +6921,9 @@
    "subtopics": [
     "access/medicaid-cuts",
     "policy/congress"
-   ]
+   ],
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "16f2f46e5124",
@@ -6548,28 +6945,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00"
-  },
-  {
-   "id": "25b3decf7f0a",
-   "title": "Democrats demand tougher standards for companies running Medicaid systems",
-   "url": "https://www.fiercehealthcare.com/regulatory/democrats-demand-tougher-standards-companies-running-medicaid-systems",
-   "source": "Fierce Healthcare",
-   "date": "2026-10-20",
-   "summary": "A group of Democratic senators is demanding that the federal agency overseeing Medicaid institute tougher standards for government contractors running complex computer systems that millions of people rely on to get benefits.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "access",
-    "policy"
-   ],
-   "subtopics": [
-    "access/medicaid-cuts",
-    "policy/congress"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00"
+   "fetched_at": "2026-10-20T22:44:25+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "36368a616646",
@@ -6588,7 +6966,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00"
+   "fetched_at": "2026-10-20T22:44:25+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "9b4a1dbf70d9",
@@ -6607,7 +6987,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00"
+   "fetched_at": "2026-10-20T22:44:25+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "33908c993643",
@@ -6628,7 +7010,9 @@
    "subtopics": [
     "prices/surprise-billing",
     "access/medicaid-cuts"
-   ]
+   ],
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "bceab97fb4d5",
@@ -6649,7 +7033,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00"
+   "fetched_at": "2026-10-20T22:44:25+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "99a8dd47cee8",
@@ -6668,7 +7054,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00"
+   "fetched_at": "2026-10-20T22:44:25+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "db7b39f42a10",
@@ -6689,7 +7077,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00"
+   "fetched_at": "2026-10-20T22:44:25+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "c6f66aa08968",
@@ -6708,7 +7098,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00"
+   "fetched_at": "2026-10-20T22:44:25+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "89f07195fcf8",
@@ -6729,7 +7121,9 @@
    "subtopics": [
     "insurance/marketplace-premiums",
     "prices/affordability-spending"
-   ]
+   ],
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "45bc5509e208",
@@ -6748,7 +7142,9 @@
    "fetched_at": "2026-10-16T15:21:58+00:00",
    "subtopics": [
     "access/medicaid-cuts"
-   ]
+   ],
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "d82e3c25eba4",
@@ -6771,7 +7167,9 @@
     "access/medicaid-cuts",
     "policy/state-policy",
     "prices/affordability-spending"
-   ]
+   ],
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "c0e42c702802",
@@ -6794,7 +7192,9 @@
     "prices/drug-prices",
     "policy/federal-rules",
     "insurance/medicare-advantage"
-   ]
+   ],
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "500079ce598f",
@@ -6817,7 +7217,9 @@
     "prices/drug-prices",
     "insurance/medicare-advantage",
     "policy/federal-rules"
-   ]
+   ],
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "2f67dae283b7",
@@ -6836,7 +7238,9 @@
    "fetched_at": "2026-10-17T14:11:10+00:00",
    "subtopics": [
     "finances/margins-profits"
-   ]
+   ],
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "e21aa4ecc14e",
@@ -6855,7 +7259,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00"
+   "fetched_at": "2026-10-20T22:44:25+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "5f43a6c8cfc6",
@@ -6876,7 +7282,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00"
+   "fetched_at": "2026-10-20T22:44:25+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "e52889027bc4",
@@ -6895,7 +7303,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00"
+   "fetched_at": "2026-10-20T22:44:25+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "e4b345538d79",
@@ -6915,7 +7325,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00"
+   "fetched_at": "2026-10-20T22:44:25+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "4abeaaefb710",
@@ -6936,7 +7348,9 @@
    "subtopics": [
     "policy/courts-enforcement",
     "access/medicaid-cuts"
-   ]
+   ],
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "4f4155aeb5cd",
@@ -6958,28 +7372,9 @@
     "finances/margins-profits",
     "finances/nonprofit-status",
     "access/charity-medical-debt"
-   ]
-  },
-  {
-   "id": "eb2ee29678c3",
-   "title": "Healthcare billing fraud: 10 recent cases",
-   "url": "https://www.beckershospitalreview.com/legal-regulatory-issues/healthcare-billing-fraud-10-recent-cases-45/",
-   "source": "Becker's Hospital Review",
-   "date": "2026-10-15",
-   "summary": "From a Maryland CEO indicted in connection with more than $100 million in at-home COVID-19 test billing, to an Arizona addiction treatment clinic owner sentenced to 14 years in prison for a $69 million Medicaid fraud scheme, here are 10 healthcare billing fraud cases that Becker’s has reported on…",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "policy",
-    "access"
    ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-15T15:35:16+00:00",
-   "subtopics": [
-    "policy/courts-enforcement",
-    "access/medicaid-cuts"
-   ]
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "00e9c775ab80",
@@ -7003,7 +7398,9 @@
     "policy/federal-rules",
     "policy/courts-enforcement",
     "prices/affordability-spending"
-   ]
+   ],
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "ff7fd9d2530f",
@@ -7022,7 +7419,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00"
+   "fetched_at": "2026-10-20T22:44:25+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "96217f20e959",
@@ -7045,7 +7444,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00"
+   "fetched_at": "2026-10-20T22:44:25+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "6f5c802c5992",
@@ -7064,7 +7465,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:44+00:00"
+   "fetched_at": "2026-10-20T22:44:44+00:00",
+   "section": "research",
+   "type": "Commentary"
   },
   {
    "id": "b9af17a72f87",
@@ -7086,7 +7489,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-20T22:46:54+00:00"
+   "fetched_at": "2026-10-20T22:46:54+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "0e4e7eacdfce",
@@ -7105,7 +7510,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-20T22:46:54+00:00"
+   "fetched_at": "2026-10-20T22:46:54+00:00",
+   "section": "research",
+   "type": "Government"
   },
   {
    "id": "1df6803ec270",
@@ -7126,7 +7533,9 @@
    "subtopics": [
     "markets/mergers",
     "finances/margins-profits"
-   ]
+   ],
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "60755f37f44b",
@@ -7147,7 +7556,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00"
+   "fetched_at": "2026-10-20T22:44:25+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "7b754ccdd446",
@@ -7166,7 +7577,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00"
+   "fetched_at": "2026-10-20T22:44:25+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "4769eee79e23",
@@ -7186,7 +7599,9 @@
    "subtopics": [
     "insurance/medicare-advantage",
     "insurance/coverage-insurers"
-   ]
+   ],
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "1264cc43530b",
@@ -7208,7 +7623,9 @@
     "finances/margins-profits",
     "insurance/medicare-advantage",
     "insurance/insurer-performance"
-   ]
+   ],
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "01b504ce6aee",
@@ -7232,7 +7649,9 @@
     "policy/courts-enforcement",
     "prices/affordability-spending",
     "finances/distress-layoffs"
-   ]
+   ],
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "add4b25211ff",
@@ -7251,7 +7670,9 @@
    "fetched_at": "2026-10-13T23:30:15+00:00",
    "subtopics": [
     "finances/distress-layoffs"
-   ]
+   ],
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "d58f7d0d4be2",
@@ -7272,7 +7693,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00"
+   "fetched_at": "2026-10-20T22:44:25+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "8bfa4dfd25fe",
@@ -7295,7 +7718,9 @@
     "prices/affordability-spending",
     "insurance/marketplace-premiums",
     "insurance/coverage-insurers"
-   ]
+   ],
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "98d09e9a0de4",
@@ -7318,7 +7743,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": true,
-   "fetched_at": "2026-10-24T14:29:17+00:00"
+   "fetched_at": "2026-10-24T14:29:17+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "beae33860e43",
@@ -7337,7 +7764,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00"
+   "fetched_at": "2026-10-20T22:44:25+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "135defc7c0ac",
@@ -7358,7 +7787,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00"
+   "fetched_at": "2026-10-20T22:44:25+00:00",
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "0353d990190f",
@@ -7377,7 +7808,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-20T22:46:54+00:00"
+   "fetched_at": "2026-10-20T22:46:54+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "summary": "",
@@ -7395,7 +7828,9 @@
    "topics": [
     "insurance",
     "policy"
-   ]
+   ],
+   "section": "news",
+   "type": "News"
   },
   {
    "summary": "",
@@ -7412,7 +7847,9 @@
    "place": "national",
    "topics": [
     "policy"
-   ]
+   ],
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "302a1a2a716d",
@@ -7432,7 +7869,9 @@
    "subtopics": [
     "access/medicaid-cuts",
     "access/charity-medical-debt"
-   ]
+   ],
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "7dc3a3479f26",
@@ -7453,7 +7892,9 @@
    "subtopics": [
     "access/medicaid-cuts",
     "policy/congress"
-   ]
+   ],
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "737fa4cb9f6d",
@@ -7474,7 +7915,9 @@
    "subtopics": [
     "insurance/marketplace-premiums",
     "policy/congress"
-   ]
+   ],
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "cd4b15efafaf",
@@ -7493,7 +7936,9 @@
    "fetched_at": "2026-10-13T01:05:12+00:00",
    "subtopics": [
     "finances/margins-profits"
-   ]
+   ],
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "e772435cfb19",
@@ -7514,7 +7959,9 @@
    "subtopics": [
     "policy/california-policy",
     "access/rural-safety-net"
-   ]
+   ],
+   "section": "research",
+   "type": "Commentary"
   },
   {
    "summary": "",
@@ -7531,7 +7978,9 @@
    "place": "california",
    "topics": [
     "policy"
-   ]
+   ],
+   "section": "research",
+   "type": "Commentary"
   },
   {
    "id": "eec5fb3ee06e",
@@ -7554,7 +8003,9 @@
     "prices/surprise-billing",
     "access/medicaid-cuts",
     "insurance/marketplace-premiums"
-   ]
+   ],
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "d6ab961ba7e7",
@@ -7574,7 +8025,9 @@
    "subtopics": [
     "prices/price-transparency",
     "prices/commercial-rates"
-   ]
+   ],
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "d8bc21484731",
@@ -7596,51 +8049,9 @@
     "access/medicaid-cuts",
     "policy/congress",
     "policy/state-policy"
-   ]
-  },
-  {
-   "id": "2b9160b9207e",
-   "title": "First Look at New Hospital Price Transparency Provisions: Some Factors Complicate Price Comparisons",
-   "url": "https://www.healthsystemtracker.org/brief/first-look-at-new-hospital-price-transparency-provisions-some-factors-complicate-price-comparisons/",
-   "source": "Peterson-KFF Health System Tracker",
-   "date": "2026-10-07",
-   "summary": "Introduction The hospital price transparency (HPT) rule, promulgated by the Centers for Medicare & Medicaid Services (CMS) in 2021, requires most non-federal hospitals to publish their standard charges for each item and service they provide. Hospitals must release a machine-readable …",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "prices",
-    "access"
    ],
-   "subtopics": [
-    "prices/price-transparency",
-    "prices/commercial-rates",
-    "access/medicaid-cuts"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-20T22:46:54+00:00"
-  },
-  {
-   "id": "e5d76bb1109c",
-   "title": "First Look at New Hospital Price Transparency Provisions: Some Factors Complicate Price Comparisons",
-   "url": "https://www.healthsystemtracker.org/spending/first-look-at-new-hospital-price-transparency-provisions-some-factors-complicate-price-comparisons/",
-   "source": "Peterson-KFF Health System Tracker",
-   "date": "2026-10-07",
-   "summary": "Introduction The hospital price transparency (HPT) rule, promulgated by the Centers for Medicare & Medicaid Services (CMS) in 2021, requires most non-federal hospitals to publish their standard charges for each item and service they provide. Hospitals must release a machine-readable file (MRF) with…",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "prices",
-    "access"
-   ],
-   "subtopics": [
-    "prices/price-transparency",
-    "prices/commercial-rates",
-    "access/medicaid-cuts"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": true,
-   "fetched_at": "2026-12-05T19:13:39+00:00"
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "b39bee2e0f60",
@@ -7661,7 +8072,9 @@
    "subtopics": [
     "prices/affordability-spending",
     "insurance/marketplace-premiums"
-   ]
+   ],
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "9afb73bceed9",
@@ -7682,7 +8095,9 @@
     "prices/commercial-rates",
     "prices/drug-prices",
     "prices/affordability-spending"
-   ]
+   ],
+   "section": "research",
+   "type": "Peer-reviewed"
   },
   {
    "id": "4c9e47dec65e",
@@ -7702,7 +8117,9 @@
    "subtopics": [
     "prices/commercial-rates",
     "prices/affordability-spending"
-   ]
+   ],
+   "section": "research",
+   "type": "Peer-reviewed"
   },
   {
    "id": "3a6c30fb63e8",
@@ -7723,7 +8140,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00"
+   "fetched_at": "2026-10-20T22:44:25+00:00",
+   "section": "research",
+   "type": "Peer-reviewed"
   },
   {
    "id": "95670f974eed",
@@ -7744,7 +8163,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00"
+   "fetched_at": "2026-10-20T22:44:25+00:00",
+   "section": "research",
+   "type": "Peer-reviewed"
   },
   {
    "id": "db133a4fc03f",
@@ -7765,7 +8186,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00"
+   "fetched_at": "2026-10-20T22:44:25+00:00",
+   "section": "research",
+   "type": "Peer-reviewed"
   },
   {
    "id": "f6f9d3615d19",
@@ -7784,7 +8207,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00"
+   "fetched_at": "2026-10-20T22:44:25+00:00",
+   "section": "research",
+   "type": "Peer-reviewed"
   },
   {
    "id": "6c83a7e94351",
@@ -7803,7 +8228,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00"
+   "fetched_at": "2026-10-20T22:44:25+00:00",
+   "section": "research",
+   "type": "Peer-reviewed"
   },
   {
    "id": "9b3d80603ee7",
@@ -7822,7 +8249,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00"
+   "fetched_at": "2026-10-20T22:44:25+00:00",
+   "section": "research",
+   "type": "Peer-reviewed"
   },
   {
    "id": "fbed1df2d25d",
@@ -7841,26 +8270,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00"
-  },
-  {
-   "id": "6cd6551b822f",
-   "title": "Redesigning prior authorization around the patient",
-   "url": "https://www.fiercehealthcare.com/sponsored/redesigning-prior-authorization-around-patient",
-   "source": "Fierce Healthcare",
-   "date": "2026-09-29",
-   "summary": "Abarca Health explores how shared standards, transparency and outcome-focused measures can reduce prior authorization friction.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "insurance"
-   ],
-   "subtopics": [
-    "insurance/denials-prior-auth"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00"
+   "fetched_at": "2026-10-20T22:44:25+00:00",
+   "section": "research",
+   "type": "Peer-reviewed"
   },
   {
    "id": "e2e8e2dc0de3",
@@ -7879,7 +8291,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:44+00:00"
+   "fetched_at": "2026-10-20T22:44:44+00:00",
+   "section": "research",
+   "type": "Commentary"
   },
   {
    "id": "4274b6391eba",
@@ -7900,7 +8314,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-20T22:47:41+00:00"
+   "fetched_at": "2026-10-20T22:47:41+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "e5c9f1dc3620",
@@ -7919,7 +8335,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-20T22:47:41+00:00"
+   "fetched_at": "2026-10-20T22:47:41+00:00",
+   "section": "research",
+   "type": "Peer-reviewed"
   },
   {
    "id": "57c6d4b3f3b9",
@@ -7939,7 +8357,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-20T22:46:54+00:00"
+   "fetched_at": "2026-10-20T22:46:54+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "b1fc867692e2",
@@ -7958,7 +8378,9 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-20T22:46:54+00:00"
+   "fetched_at": "2026-10-20T22:46:54+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "summary": "",
@@ -7975,7 +8397,9 @@
    "place": "national",
    "topics": [
     "insurance"
-   ]
+   ],
+   "section": "news",
+   "type": "News"
   },
   {
    "summary": "",
@@ -7993,7 +8417,9 @@
    "topics": [
     "insurance",
     "prices"
-   ]
+   ],
+   "section": "news",
+   "type": "News"
   },
   {
    "id": "d7802acf01d5",
@@ -8014,7 +8440,9 @@
    "subtopics": [
     "access/medicaid-cuts",
     "insurance/insurer-performance"
-   ]
+   ],
+   "section": "research",
+   "type": "Commentary"
   },
   {
    "id": "9b45eda75d28",
@@ -8033,25 +8461,13 @@
    "fetched_at": "2026-10-13T01:05:12+00:00",
    "subtopics": [
     "access/medicaid-cuts"
-   ]
-  },
-  {
-   "summary": "Commentary written by Glenn Melnick.",
-   "state": null,
-   "verified_by": "hand-checked",
-   "link_ok": true,
-   "fetched_at": "2026-10-12",
-   "curated": true,
-   "id": "2302a40bf7f2",
-   "title": "Bitter medicine: how California's hospital bills end up depressing your take-home pay",
-   "url": "https://calmatters.org/commentary/2026/04/hospital-bills-california-cost-limits/",
-   "source": "CalMatters",
-   "date": "2026-04-10",
-   "place": "california",
-   "topics": [
-    "prices",
-    "policy"
-   ]
+   ],
+   "section": "research",
+   "type": "Commentary"
   }
- ]
+ ],
+ "sections": {
+  "news": 255,
+  "research": 115
+ }
 }

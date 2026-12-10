@@ -1,9 +1,10 @@
-name: Refresh news
+name: Refresh news and research
 
-# Daily: pull public RSS feeds, label items (model check if ANTHROPIC_API_KEY is set), rebuild the pages, commit if anything changed.
+# Twice a day: pull public RSS feeds, label items (model check if ANTHROPIC_API_KEY is set), sort them into news and research
+# (tools/news/sort_items.py, rule in tools/news/badges.py), rebuild the pages, check that nothing is misfiled, commit if anything changed.
 on:
   schedule:
-    - cron: '17 11 * * *'   # 11:17 UTC daily
+    - cron: '17 11,23 * * *'   # 11:17 and 23:17 UTC
   workflow_dispatch:
 
 permissions:
@@ -27,6 +28,8 @@ jobs:
           # Optional. Without it every item is labeled by keyword rules ("rules-only").
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python3 tools/news/fetch_news.py
+      - name: Sort into news and research, drop sponsored posts and duplicates
+        run: python3 tools/news/sort_items.py
       - name: Premium watch (health insurance premium-increase stories, all states)
         run: python3 tools/news/fetch_premiums.py
       # Side watchers: a source changing its layout must not stop the news refresh. A failure opens an issue below.
@@ -39,17 +42,17 @@ jobs:
         run: python3 tools/news/fetch_media.py
       - name: Rebuild pages
         run: python3 tools/build.py
-      - name: Sanity checks
+      - name: Checks (data valid, links resolve, news and research kept apart)
         run: python3 tools/check_site.py
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.html data/media_images.json data/news.json data/news_cache.json data/premiums.json data/premiums_excluded.json data/coveredca_data.json news.html whats-new.html sources.html theme-*.html feed.xml sitemap.xml 404.html h c report-*.html
+          git add index.html data/media_images.json data/news.json data/news_cache.json data/premiums.json data/premiums_excluded.json data/coveredca_data.json news.html research.html briefs.html whats-new.html sources.html theme-*.html feed.xml sitemap.xml 404.html h c report-*.html
           if git diff --cached --quiet; then
             echo "No changes."
           else
-            git commit -m "Refresh news feed [skip ci]"
+            git commit -m "Refresh news and research [skip ci]"
             git pull --rebase --autostash
             git push
           fi

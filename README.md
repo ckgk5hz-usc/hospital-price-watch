@@ -109,10 +109,18 @@ CMS or CDPH can refuse downloads from GitHub's servers. The builder then reuses 
 - Hospital pages: each key figure shows its change from the prior fiscal year (points for shares and margins, percent for revenue and discharges). Arrows only; color stays reserved for the comparison with the state median.
 - `whats-new.html` (`tools/whatsnew_page.py`): last 12 months of site updates (`data/changelog.json`, add one entry per user-facing change), the Center's briefs and research, and interviews. Site updates also go to `feed.xml`.
 
+## News vs. research
+One rule in `tools/news/badges.py` (`section()`) decides where a feed item goes, by publisher and link, never by reading it:
+- **Research** (`research.html`, "New from research groups"): KFF, Peterson-KFF, Health Affairs, Commonwealth Fund, CHCF, NASHP, Georgetown CHIR, HCAI, RAND, HCCI, Urban, journals, any `.gov`. Types: Peer-reviewed, Analysis, Commentary, Government.
+- **News** (`news.html`, Coverage): newsrooms and trade press, including KFF Health News. Types: News, Commentary.
+- **Dropped**: sponsored posts (`/spons/`, `/sponsored/`).
+
+`research.html` also lists the Center's papers and "Reports we've read" (`RESEARCH` in `tools/content.py` + `data/external_briefs.json`). `briefs.html` is the Center's briefs only. `check_site.py` fails the build if an item is unsorted or mis-sorted, a link is on both pages, or a non-Center brief is in `BRIEFS`.
+
 ## Keeping it fresh (GitHub Actions)
 | Workflow | When | What it refreshes |
 |---|---|---|
-| `news.yml` | Daily | News feed, Premium Watch, Covered California documents, preview images; rebuilds and commits pages |
+| `news.yml` | Twice daily | Fetches feeds, then **sorts** every item into news or research (`tools/news/sort_items.py`), drops sponsored posts and duplicates, writes a count table to the run page; Premium Watch, Covered California documents, preview images; rebuilds and checks pages |
 | `affordability.yml` | 15th of each month | MEPS-IC, Census, BLS, SHADAC, Urban, HCAI hospital prices, CMS ratings, CDPH locations, districts; commits only on change |
 | `freshness.yml` | Mondays | Scans Google News and USC feeds for Melnick appearances, PubMed and Crossref for his papers, the HCAI portal for annual data newer than the site's, and recurring published findings past their cadence; keeps one **Review queue** issue current and closes it when empty |
 | `site-check.yml` | Every push | Data and link checks |

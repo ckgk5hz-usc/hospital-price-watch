@@ -61,8 +61,8 @@ EXHIBITS = [
   claim='Higher health care spending drove **91%** of premium growth from 2011 to 2024.',
   chart=('bars', [('Higher spending',91,'bar','Higher health care spending: about 91% of premium growth'),('Everything else',9,'base','All other factors: about 9% (100% minus 91%)')], 0, 110, pct,
    'Bar chart: higher health care spending accounted for about 91 percent of premium growth from 2011 to 2024'),
-  source='Cooper (Yale) & Craig (Wisconsin), JAMA Health Forum, September 2026, as reported by Fierce Healthcare and Healthcare Dive. Average premiums rose 78.4% and spending 84.2% over the period; the study is an accounting decomposition and does not show cause.',
-  link=('Read the coverage','https://www.fiercehealthcare.com/payers/increases-healthcare-spending-largest-driver-behind-premium-growth-yale-study')),
+  source='Cooper (Yale) & Craig (Wisconsin), "Health Care Spending and Insurance Premiums Among the Privately Insured," JAMA Health Forum, September 4, 2026. Average premiums rose 78.4% and spending 84.2% over the period; the study is an accounting decomposition and does not show cause.',
+  link=('Read the study','https://jamanetwork.com/journals/jama-health-forum/fullarticle/2853324')),
  dict(id='rand', place='us', topics=['prices'], date='2024-12-10', stat='253%',
   claim='Private plans paid hospitals **253%** of Medicare prices in 2022 (state-level median).',
   chart=('bars', [('Medicare',100,'base','Medicare benchmark: 100%'),('Private plans',253,'bar','Private plans: 253% of Medicare (state-level median, 2022)')], 0, 300, pct,
@@ -76,12 +76,7 @@ BRIEFS = [
   url='https://sites.usc.edu/improvinghealth/issue-briefs/california-hospital-outpatient-revenue-shift/',
   summary="Across a fixed set of 248 general-acute hospitals, outpatient care's share of gross patient revenue rose from 35.8% in 2014 to 43.7% in 2024, and to about 45% in early 2025 filings. Rural hospitals now earn 68.5% of revenue from outpatient care, and the smallest hospitals 76.4%.",
   by='Glenn Melnick & Aditya Subramanian, USC Center for Health Financing, Policy, and Management'),
- dict(place='us', topics=['prices'], date='2026-05-18', datelabel='May 2026', title='Hospital Prices Have Risen Much Faster for Private Insurance Than Medicare Since 2019',
-  url='https://www.kff.org/health-costs/hospital-prices-have-risen-much-faster-for-private-insurance-than-medicare-since-2019/',
-  summary='Private insurance hospital prices rose 30% between April 2019 and April 2026, against 21% for Medicare rates, about 47% faster.', by='Godwin & Levinson, KFF'),
- dict(place='us', topics=['markets','prices'], date='2025-07-08', datelabel='July 2025', title='System-Affiliated Hospitals Associated with Higher Prices',
-  url='https://healthcostinstitute.org/all-hcci-reports/placeholder-hospital/',
-  summary='Hospital inpatient and outpatient prices, 2012 to 2022. System-affiliated hospitals had higher prices: inpatient prices were highest at system-affiliated nonprofits and outpatient prices at system-affiliated for-profits.', by='Kelsey Burke & Jessica Chang, Health Care Cost Institute'),
+
 ]
 BRIEFS_ALSO = ["Why hospital occupancy hit record highs while admissions stayed below pre-pandemic levels", "How heavily hospitals depend on Medi-Cal", "How far commercial payers pay above cost", "How profitability and its sources differ by ownership", "How far uncompensated care has receded since the Affordable Care Act"]
 
@@ -105,15 +100,18 @@ NEWS = [
 ]
 
 RESEARCH = [
- dict(place='ca', topics=['emergency','prices'], date='2026-01-15', datelabel='Jan 2026', title='Decomposition of trauma care prices between 2019 and 2022 in the US commercially insured population', url='https://sites.usc.edu/improvinghealth/publications/#trauma', by='Andreyeva, Koep, Advani, Melnick. Health Affairs Scholar'),
- dict(place='ca', topics=['emergency','prices'], date='2026-04-15', datelabel='Apr 2026', title='Analysis of Hospital Trauma Center Charges for Commercially Insured Patients in the United States', url='https://sites.usc.edu/improvinghealth/publications/#trauma', by='Andreyeva, Yamamoto, Akintola & Melnick. Medical Care Research Review'),
+ dict(place='us', topics=['markets','prices'], date='2025-07-08', datelabel='July 2025', title='System-Affiliated Hospitals Associated with Higher Prices',
+  url='https://healthcostinstitute.org/all-hcci-reports/placeholder-hospital/',
+  summary='Hospital inpatient and outpatient prices, 2012 to 2022. System-affiliated hospitals had higher prices: inpatient prices were highest at system-affiliated nonprofits and outpatient prices at system-affiliated for-profits.', by='Burke & Chang. Health Care Cost Institute issue brief'),
+ dict(place='ca', topics=['emergency','prices'], date='2026-01-15', datelabel='Jan 2026', title='Decomposition of trauma care prices between 2019 and 2022 in the US commercially insured population', url='https://doi.org/10.1093/haschl/qxaf251', by='Andreyeva, Koep, Advani, Melnick. Health Affairs Scholar'),
+ dict(place='ca', topics=['emergency','prices'], date='2026-04-15', datelabel='Apr 2026', title='Analysis of Hospital Trauma Center Charges for Commercially Insured Patients in the United States', url='https://doi.org/10.1177/10775587261439676', by='Andreyeva, Yamamoto, Akintola & Melnick. Medical Care Research Review'),
  dict(place='ca', topics=['prices','finances'], date='2026-01-08', datelabel='Jan 2026', title='Hospital Prices Post-COVID-19: Troubling Trends From California', url='https://www.healthaffairs.org/content/forefront/hospital-prices-post-covid-19-troubling-trends-california', by='Glenn Melnick. Health Affairs Forefront'),
- dict(place='ca', topics=['emergency'], date='2025-06-15', datelabel='Jun 2025', title='Hospital-Based Emergency and Trauma Care: The Expanding Epicenter of the US Healthcare Delivery System', url='https://sites.usc.edu/improvinghealth/publications/#trauma', by='Melnick et al. Healthcare (Basel)'),
- dict(place='ca', topics=['finances'], date='2023-06-01', datelabel='2023', title='Post-Covid Trends in Hospital Financial Performance: Updated Data from California', url='https://sites.usc.edu/improvinghealth/publications/#covid', by='Melnick & Maerki. Health Affairs Blog'),
+ dict(place='ca', topics=['emergency'], date='2025-06-15', datelabel='Jun 2025', title='Hospital-Based Emergency and Trauma Care: The Expanding Epicenter of the US Healthcare Delivery System', url='https://doi.org/10.3390/healthcare13121424', by='Melnick et al. Healthcare (Basel)'),
+ dict(place='ca', topics=['finances'], date='2023-08-24', datelabel='Aug 2023', title='Post-Covid Trends in Hospital Financial Performance: Updated Data from California', url='https://doi.org/10.1093/haschl/qxad039', by='Melnick & Maerki. Health Affairs Scholar'),
  dict(place='ca', topics=['markets','prices'], date='2024-07-01', datelabel='Jul 2024', title='Are all-or-nothing contracts by hospital systems anti-competitive?', url='https://schaeffer.usc.edu/research/are-all-or-nothing-contracts-by-hospital-systems-anti-competitive/', by='Melnick & Fonkych. Journal of Hospital Management and Health Policy (USC Schaeffer Center summary)'),
  dict(place='us', topics=['insurance'], date='2025-10-22', datelabel='Oct 2025', title='2025 Employer Health Benefits Survey', url='https://www.kff.org/health-costs/2025-employer-health-benefits-survey/', by='KFF'),
  dict(place='us', topics=['prices'], date='2024-12-10', datelabel='Dec 2024', title='Prices Paid to Hospitals by Private Health Plans: Findings from Round 5.1 of an Employer-Led Transparency Initiative', url='https://www.rand.org/pubs/research_reports/RRA1144-2-v2.html', by='Whaley, Kerber, Wang, Kofner, Briscombe. RAND'),
  dict(place='us', topics=['prices'], date='2026-05-18', datelabel='May 2026', title='Hospital Prices Have Risen Much Faster for Private Insurance Than Medicare Since 2019', url='https://www.kff.org/health-costs/hospital-prices-have-risen-much-faster-for-private-insurance-than-medicare-since-2019/', by='Godwin & Levinson. KFF'),
- dict(place='us', topics=['insurance'], date='2026-09-05', datelabel='Sep 2026', title='Yale study of health insurance premium growth, 2011 to 2024', url='https://www.fiercehealthcare.com/payers/increases-healthcare-spending-largest-driver-behind-premium-growth-yale-study', by='Cooper & Craig. JAMA Health Forum. The link goes to news coverage of the study.'),
+ dict(place='us', topics=['insurance'], date='2026-09-04', datelabel='Sep 2026', title='Health Care Spending and Insurance Premiums Among the Privately Insured', url='https://jamanetwork.com/journals/jama-health-forum/fullarticle/2853324', by='Cooper & Craig. JAMA Health Forum'),
  dict(place='us', topics=['emergency'], date='2022-11-01', datelabel='Nov 2022', title='COVID-19 driven decline in emergency visits: Has it continued, is it permanent, and what does it mean for emergency physicians?', url='https://digitalcommons.providence.org/publications/6512', by="Melnick, O'Leary, Zaniello & Abrishamian. American Journal of Emergency Medicine"),
 ]

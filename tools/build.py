@@ -98,8 +98,8 @@ SITE = [('Topics', [('theme-%s.html' % t['slug'], t['name'], t['q']) for t in th
                      ('county.html', 'Counties and districts', 'Each of 58 counties, or each congressional district: hospitals, prices, premiums, closures'),
                      ('explorer.html', 'Data explorer', 'Chart, map and filter all 441 hospitals')]),
         ('News', 'news.html'),
-        ('Research', [('briefs.html', 'Issue briefs', 'Short policy reads on hospital finances and prices'),
-                      ('research.html', 'Reports and research', 'Peer-reviewed papers and major reports')]),
+        ('Research', [('briefs.html', 'Issue briefs', "The Center's short data briefs on California hospitals"),
+                      ('research.html', 'Research', "The Center's papers, reports we've read, and new studies from research groups, updated daily")]),
         ('About', [('about.html', 'About the site', 'Who is behind it and the rules for every number'),
                    ('whats-new.html', "What's new", 'Site updates, new briefs and research, and interviews, newest first'),
                    ('sources.html', 'Sources and how we check', 'Every data source, its limits, and how fresh it is'),
@@ -113,7 +113,7 @@ themes_page.apply_tags(EXHIBITS)
 for _r in BRIEFS + RESEARCH: _r['tags'] = themes_page.read_tags(_r)
 _pos = {x: n for n, x in enumerate(x for th in themes_page.THEMES for _, _, _, xs in themes_page.SUBS[th['slug']] for x in xs)}
 _ex_order = lambda e: _pos.get(e['id'], 999)   # exhibits page: theme, then sub-topic, in reading order
-ONE = {'exhibits.html': 'Charts with a one-line takeaway and a named source; download any of them', 'news.html': 'Current coverage, Premium Watch, California briefs, and events'}
+ONE = {'exhibits.html': 'Charts with a one-line takeaway and a named source; download any of them', 'news.html': 'Daily coverage, Premium Watch, and Melnick in the press'}
 import seo
 def head(title, desc, file, extra=''):
     desc = seo.desc(desc)
@@ -321,15 +321,14 @@ listpage('exhibits.html', 'Exhibits: hospital finance and price charts | Hospita
   'Charts on California and U.S. hospital finances, prices, and premiums, each with a one-line takeaway and its source.', EXHIBITS, r_ex, 'exhibits', 'grid',
   '<p class="src" style="margin-top:28px;max-width:70ch">"Computed from data" charts are calculated when the site is built from the public data files it uses (HCAI, AHRQ, Census, BLS, CMS, SHADAC), so they update when the data do. "Published findings" restate a named study or survey and link to it. Hospitals whose reporting period was shorter than a year are left out of the yearly figures. Download every chart\'s numbers: <a href="data/downloads/hospital-price-watch-charts.xlsx" download>Excel workbook, one sheet per chart</a> or <a href="data/downloads/exhibits_all.csv" download>one CSV</a>.</p>', order=_ex_order)
 also = '<div style="margin-top:32px;padding:22px 24px;border:1px solid var(--rule);border-radius:var(--r-lg);background:var(--wash)"><h2 style="font-size:1.15rem;margin-bottom:10px">More questions the Center\'s California brief series takes up</h2><ul style="margin:0;padding-left:20px;color:var(--ink-2)">%s</ul><p class="src" style="margin:12px 0 0">See the Center\'s <a href="https://sites.usc.edu/improvinghealth/issue-briefs/" target="_blank" rel="noopener">issue briefs page</a> for what is published so far.</p></div>' % ''.join('<li>%s</li>' % H(q) for q in BRIEFS_ALSO)
-listpage('briefs.html', 'Issue briefs on hospital finance and prices | Hospital Price Watch', 'Issue briefs', 'Short, policy-focused reads on hospital finances and prices.',
-  'Issue briefs on California and U.S. hospital finances and prices from the USC Center, KFF, and the Health Care Cost Institute.', BRIEFS, r_brief, 'issue briefs', 'rows', also)
+listpage('briefs.html', 'Issue briefs on California hospital finances and prices | Hospital Price Watch', 'Issue briefs', 'Short data briefs from the USC Center for Health Financing, Policy, and Management, built on California hospital disclosure data. Longer studies and other researchers\' reports are on the Research page.',
+  'Issue briefs from the USC Center for Health Financing, Policy, and Management on California hospital finances and prices.', BRIEFS, r_brief, 'issue briefs', 'rows', also)
 # news.html is rendered by tools/news/build_news.py from data/news.json (RSS pipeline), external_briefs.json and events.json
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'news'))
 import build_news
 _news_stats = build_news.build(os.getcwd(), H, head, header, tail, write, TOPICS, BRIEFS, BRIEFS_ALSO)
-listpage('research.html', 'Reports and research on hospital prices and premiums | Hospital Price Watch', 'Reports and research', 'Peer-reviewed papers and major reports from the Center and from national researchers.',
-  'Reports and peer-reviewed research on California and U.S. hospital prices, finances, and premiums.', RESEARCH, r_res, 'reports', 'rows',
-  '<p style="margin-top:24px"><a class="btn ghost sm" href="https://sites.usc.edu/improvinghealth/publications/" target="_blank" rel="noopener">All Center publications</a></p>')
+import research_page
+print('research', research_page.build(os.getcwd(), H, head, header, tail, write, RESEARCH, BRIEFS))
 
 import afford_page, afford_story, hospital_prices_page, sources_page, districts_page, profiles_page, counties_page
 afford_page.build(os.getcwd(), H, head, header, tail, write)

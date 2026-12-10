@@ -1,25 +1,143 @@
-{"_note": "Site updates for whats-new.html and the RSS feed. One entry per user-facing change, dated by the commit that shipped it. Newest first.",
+{
+ "_note": "Site updates for whats-new.html and the RSS feed. One entry per user-facing change, dated by the commit that shipped it. Newest first.",
  "items": [
-  {"date": "2026-12-08", "title": "Download every chart in one Excel workbook", "what": "An index sheet with each chart's finding and source, then one sheet of numbers per chart.", "link": "exhibits.html"},
-  {"date": "2026-12-08", "title": "Hospital pages show the change from the year before", "what": "Each key figure on a hospital page now says how much it moved since the prior fiscal year.", "link": "hospital.html"},
-  {"date": "2026-12-08", "title": "At a glance: 17 key numbers with their trends", "what": "One page of the main figures on coverage costs, spending, prices, hospital finances and access, each linked to its chart.", "link": "dashboard.html"},
-  {"date": "2026-12-08", "title": "Share any chart by email, LinkedIn or Bluesky", "what": "Share links sit next to Copy link, Copy citation and Embed in every chart's detail view.", "link": "exhibits.html"},
-  {"date": "2026-12-04", "title": "News badges and filters", "what": "Every story is labeled National, California or by state, and as news, analysis, commentary or government. The News page filters by both.", "link": "news.html"},
-  {"date": "2026-12-04", "title": "Latest row on the home page", "what": "Issue briefs, research, news and Glenn Melnick's interviews in one scrolling row, with each publisher's preview image.", "link": "index.html#latest"},
-  {"date": "2026-12-03", "title": "Chart cards with a detail view", "what": "Each chart opens to a summary, why it matters, what it means, the numbers, caveats and related news.", "link": "exhibits.html"},
-  {"date": "2026-12-03", "title": "Six more Glenn Melnick interviews", "what": "Interviews and quotes from October 2025 to November 2026, each opened and checked.", "link": "news.html#events"},
-  {"date": "2026-11-29", "title": "Hospitals near a ZIP code", "what": "Exact state-licensed locations and emergency departments, with the nearest hospitals to any California ZIP code.", "link": "hospital.html"},
-  {"date": "2026-11-28", "title": "A page for every hospital and county", "what": "Each hospital and each of 58 counties has its own page, linked to each other.", "link": "county.html"},
-  {"date": "2026-11-27", "title": "Simple reports, county profiles and an RSS feed", "what": "Plain printable reports for each topic, county and hospital; county profiles; similar-hospital comparisons; and an RSS feed.", "link": "county.html"},
-  {"date": "2026-11-27", "title": "Twelve more Glenn Melnick interviews, testimony and an op-ed", "what": "Each opened and checked before listing.", "link": "news.html#events"},
-  {"date": "2026-11-23", "title": "Access to care story", "what": "A scrolling story on maternity closures, hospital closures and who goes without care.", "link": "story-access.html"},
-  {"date": "2026-11-22", "title": "Topics split into sub-topics, and three scroll stories", "what": "Each topic is organized by sub-topic, with stories on spending, prices and finances.", "link": "index.html#topics"},
-  {"date": "2026-11-20", "title": "Five topics, chart embeds, site search and a glossary", "what": "Affordability, spending, hospital prices, hospital finances and access, each with its own page.", "link": "index.html#topics"},
-  {"date": "2026-11-10", "title": "Hospital profiles and congressional districts", "what": "A profile for each hospital with side-by-side comparison, and premiums and money strain for each congressional district.", "link": "districts.html"},
-  {"date": "2026-11-06", "title": "Charts computed from the data", "what": "25 charts calculated from the public data files at each build, with tables, CSV downloads and citations.", "link": "exhibits.html"},
-  {"date": "2026-11-01", "title": "Hospital price lookup and household calculator", "what": "What insurers and Medicare paid every hospital, CMS quality ratings, regional spending, and a sources page.", "link": "hospital-prices.html"},
-  {"date": "2026-10-23", "title": "Household affordability story", "what": "What employer coverage costs a California household, year by year, from federal survey and Census data.", "link": "affordability.html"},
-  {"date": "2026-10-13", "title": "Hospital closures, verified one by one", "what": "Every hospital that stopped filing state disclosures since 2012, with what happened to it.", "link": "theme-access.html"},
-  {"date": "2026-10-12", "title": "Data explorer", "what": "Chart, map and filter all 441 hospitals from FY2012 to FY2024.", "link": "explorer.html"},
-  {"date": "2026-10-11", "title": "Site launched", "what": "First version, built on HCAI hospital financial disclosures for fiscal year 2023.", "link": "about.html"}
- ]}
+  {
+   "date": "2026-12-10",
+   "title": "News and research are now separate pages",
+   "what": "The News page lists reporting from newsrooms and the trade press only. Studies, reports and analyses from research groups, journals and agencies moved to a rebuilt Research page: the Center's papers, reports we've read, and new work from research groups with its own filters. Issue briefs now lists the Center's briefs only. A sorting step re-files the whole feed twice a day, drops sponsored posts and duplicates, and the build fails if anything lands on the wrong page.",
+   "link": "research.html"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Download every chart in one Excel workbook",
+   "what": "An index sheet with each chart's finding and source, then one sheet of numbers per chart.",
+   "link": "exhibits.html"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Hospital pages show the change from the year before",
+   "what": "Each key figure on a hospital page now says how much it moved since the prior fiscal year.",
+   "link": "hospital.html"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "At a glance: 17 key numbers with their trends",
+   "what": "One page of the main figures on coverage costs, spending, prices, hospital finances and access, each linked to its chart.",
+   "link": "dashboard.html"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Share any chart by email, LinkedIn or Bluesky",
+   "what": "Share links sit next to Copy link, Copy citation and Embed in every chart's detail view.",
+   "link": "exhibits.html"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "News badges and filters",
+   "what": "Every story is labeled National, California or by state, and as news, analysis, commentary or government. The News page filters by both.",
+   "link": "news.html"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Latest row on the home page",
+   "what": "Issue briefs, research, news and Glenn Melnick's interviews in one scrolling row, with each publisher's preview image.",
+   "link": "index.html#latest"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Chart cards with a detail view",
+   "what": "Each chart opens to a summary, why it matters, what it means, the numbers, caveats and related news.",
+   "link": "exhibits.html"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Six more Glenn Melnick interviews",
+   "what": "Interviews and quotes from October 2025 to November 2026, each opened and checked.",
+   "link": "news.html#events"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Hospitals near a ZIP code",
+   "what": "Exact state-licensed locations and emergency departments, with the nearest hospitals to any California ZIP code.",
+   "link": "hospital.html"
+  },
+  {
+   "date": "2026-11-28",
+   "title": "A page for every hospital and county",
+   "what": "Each hospital and each of 58 counties has its own page, linked to each other.",
+   "link": "county.html"
+  },
+  {
+   "date": "2026-11-27",
+   "title": "Simple reports, county profiles and an RSS feed",
+   "what": "Plain printable reports for each topic, county and hospital; county profiles; similar-hospital comparisons; and an RSS feed.",
+   "link": "county.html"
+  },
+  {
+   "date": "2026-11-27",
+   "title": "Twelve more Glenn Melnick interviews, testimony and an op-ed",
+   "what": "Each opened and checked before listing.",
+   "link": "news.html#events"
+  },
+  {
+   "date": "2026-11-23",
+   "title": "Access to care story",
+   "what": "A scrolling story on maternity closures, hospital closures and who goes without care.",
+   "link": "story-access.html"
+  },
+  {
+   "date": "2026-11-22",
+   "title": "Topics split into sub-topics, and three scroll stories",
+   "what": "Each topic is organized by sub-topic, with stories on spending, prices and finances.",
+   "link": "index.html#topics"
+  },
+  {
+   "date": "2026-11-20",
+   "title": "Five topics, chart embeds, site search and a glossary",
+   "what": "Affordability, spending, hospital prices, hospital finances and access, each with its own page.",
+   "link": "index.html#topics"
+  },
+  {
+   "date": "2026-11-10",
+   "title": "Hospital profiles and congressional districts",
+   "what": "A profile for each hospital with side-by-side comparison, and premiums and money strain for each congressional district.",
+   "link": "districts.html"
+  },
+  {
+   "date": "2026-11-06",
+   "title": "Charts computed from the data",
+   "what": "25 charts calculated from the public data files at each build, with tables, CSV downloads and citations.",
+   "link": "exhibits.html"
+  },
+  {
+   "date": "2026-11-01",
+   "title": "Hospital price lookup and household calculator",
+   "what": "What insurers and Medicare paid every hospital, CMS quality ratings, regional spending, and a sources page.",
+   "link": "hospital-prices.html"
+  },
+  {
+   "date": "2026-10-23",
+   "title": "Household affordability story",
+   "what": "What employer coverage costs a California household, year by year, from federal survey and Census data.",
+   "link": "affordability.html"
+  },
+  {
+   "date": "2026-10-13",
+   "title": "Hospital closures, verified one by one",
+   "what": "Every hospital that stopped filing state disclosures since 2012, with what happened to it.",
+   "link": "theme-access.html"
+  },
+  {
+   "date": "2026-10-12",
+   "title": "Data explorer",
+   "what": "Chart, map and filter all 441 hospitals from FY2012 to FY2024.",
+   "link": "explorer.html"
+  },
+  {
+   "date": "2026-10-11",
+   "title": "Site launched",
+   "what": "First version, built on HCAI hospital financial disclosures for fiscal year 2023.",
+   "link": "about.html"
+  }
+ ]
+}

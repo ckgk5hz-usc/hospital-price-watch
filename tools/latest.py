@@ -2,7 +2,8 @@
 row of cards (image, publisher, authors, date, title, key line). home.js runs the tabs, arrows, drag and scrubber.
 
 Key line, by kind. Issue brief: the first sentence of our own summary. Interview: Melnick's quote as published, or our
-one-line description. News: the first sentence of the publisher's own feed summary. Research: none.
+one-line description. News and feed research: the first sentence of the publisher's own feed summary. Listed research: its summary, if any.
+News and research come from the two sections of data/news.json (tools/news/sort_items.py), so the same item is never in both tabs.
 Images: the publisher's preview image (data/media_images.json, tools/news/fetch_media.py), else a publisher tile."""
 import datetime, html, json, os, re, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'news'))
@@ -54,11 +55,17 @@ def items(root, BRIEFS, RESEARCH, NEWS):
         add(kind='brief', url=b['url'], title=b['title'], pub=p, by=a, date=b['date'], line=first(b.get('summary')), quote=False)
     for r in RESEARCH:
         a, p = split_by(r.get('by'))
-        add(kind='research', url=r['url'], title=r['title'], pub=p, by=a, date=r['date'], line='', quote=False)
+        add(kind='research', url=r['url'], title=r['title'], pub=p, by=a, date=r['date'], line=first(r.get('summary')), quote=False, chip='Peer-reviewed' if badges.JOURNAL.search(r['url']) else 'Report')
+    # and the newest work from research groups in the daily feed (the research section of data/news.json)
+    feed = json.load(open(os.path.join(root, 'data', 'news.json')))['items']
+    for n in sorted([n for n in feed if n.get('section') == 'research'], key=lambda n: n.get('date') or '', reverse=True)[:4]:
+        tg = themes_page.news_tags(n)
+        add(kind='research', url=n['url'], title=n['title'], pub=n['source'], by='', date=n.get('date') or '', line=first(n.get('summary')), quote=False, chip=badges.kind(n),
+            badges=badges.html_badges(n, (tg[0][3], tg[0][4]) if tg else None, show_kind=False))
     # news from every scope: the newest California, national and other-state stories (4, 4, 2)
     pick = []
     for sc, k in (('california', 4), ('national', 4), ('state', 2)):
-        pick += sorted([n for n in NEWS if n.get('place') == sc], key=lambda n: n.get('date') or '', reverse=True)[:k]
+        pick += sorted([n for n in NEWS if n.get('place') == sc and n.get('section', 'news') == 'news'], key=lambda n: n.get('date') or '', reverse=True)[:k]
     for n in pick:   # California first, then national, then other states; newest first within each
         tg = themes_page.news_tags(n)
         add(kind='news', url=n['url'], title=n['title'], pub=n['source'], by='', date=n.get('date') or '', line=first(n.get('summary')), quote=False, chip=badges.kind(n),

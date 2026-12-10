@@ -1,20 +1,40 @@
-"""Badges for a news item, shared by the News page, the home Latest rail and the chart detail views.
+"""Where a feed item belongs, and its badges. One rule, used by the sorting step (sort_items.py), the News and Research pages,
+the home Latest rail and the chart detail views.
 
-  Scope: National, California, or the other state's name (from the feed pipeline's place label).
-  Type:  set by rules on the publisher and the link, never by reading the article:
-         Commentary  the link sits under /commentary/, /opinion/, /op-ed/ or Health Affairs Forefront
-         Government  a state or federal agency's own site
-         Analysis    research and policy groups (KFF, Peterson-KFF, Health Affairs, NASHP, Georgetown CHIR, CHCF)
-         News        everything else (newsrooms and trade press)
-  Paywall: the headline is marked STAT+."""
+  Section:  research  the publisher is a research or policy group, a journal, or a government agency (RESEARCH_SOURCES, or a
+                      .gov / ca.gov link). Its work is a study, report, survey, brief or analysis.
+            news      everything else: newsrooms and trade press, including their opinion pages.
+            drop      sponsored posts (a publisher's paid "spons" or "sponsored" pages).
+  Scope:    National, California, or the other state's name (from the feed pipeline's place label).
+  Type:     News items:     News, or Commentary (the link sits under /opinion/, /commentary/, /op-ed/, /perspective/, or
+                            the headline starts "Opinion:").
+            Research items: Peer-reviewed (a journal article: a DOI link or a journal's article path), Government (an agency
+                            site), Commentary (Health Affairs Forefront and other blog-style analysis), else Analysis.
+  Paywall:  the headline is marked STAT+.
+Set by rules on the publisher and the link, never by reading the article."""
 import html, re
 
 H = lambda s: html.escape(str(s), quote=True)
-ANALYSIS = {'KFF', 'Peterson-KFF Health System Tracker', 'Health Affairs', 'National Academy for State Health Policy',
-            'Georgetown CHIR', 'California Health Care Foundation'}
-GOV = re.compile(r'\.gov/|\.ca\.gov|hcai\.ca|\bHCAI\b|\bCMS\b$', re.I)
-OPINION = re.compile(r'/(commentary|opinion|op-ed|opinions|perspective)/|/content/forefront/', re.I)
-TYPES = ['News', 'Analysis', 'Commentary', 'Government']
+RESEARCH_SOURCES = {'KFF', 'Peterson-KFF Health System Tracker', 'Health Affairs', 'Commonwealth Fund', 'California Health Care Foundation',
+                    'National Academy for State Health Policy', 'Georgetown CHIR', 'California HCAI', 'Urban Institute', 'RAND',
+                    'Health Care Cost Institute', 'Altarum', 'JAMA Health Forum', 'NBER'}
+GOV = re.compile(r'https?://[^/]*\.gov(/|$)|https?://[^/]*\.ca\.gov(/|$)', re.I)
+SPONSORED = re.compile(r'/spons/|/sponsored/|/sponsored-content/', re.I)
+OPINION = re.compile(r'/(commentary|opinion|opinions|op-ed|perspective|first-opinion)/', re.I)
+JOURNAL = re.compile(r'doi\.org/|/doi/(abs/|full/)?10\.|jamanetwork\.com/journals/|nejm\.org/doi/', re.I)
+BLOG = re.compile(r'/content/forefront/|/blog/', re.I)
+NEWS_TYPES = ['News', 'Commentary']
+RESEARCH_TYPES = ['Peer-reviewed', 'Analysis', 'Commentary', 'Government']
+TYPES = ['News', 'Peer-reviewed', 'Analysis', 'Commentary', 'Government']
+
+
+def section(i):
+    u, s = i.get('url', ''), i.get('source', '')
+    if SPONSORED.search(u):
+        return 'drop'
+    if s in RESEARCH_SOURCES or GOV.search(u):
+        return 'research'
+    return 'news'
 
 
 def scope(i):
@@ -27,13 +47,17 @@ def scope(i):
 
 
 def kind(i):
-    u, s = i.get('url', ''), i.get('source', '')
-    if OPINION.search(u):
-        return 'Commentary'
-    if GOV.search(u) or GOV.search(s):
-        return 'Government'
-    if s in ANALYSIS:
+    u, t = i.get('url', ''), i.get('title') or ''
+    if (i.get('section') or section(i)) == 'research':
+        if GOV.search(u):
+            return 'Government'
+        if JOURNAL.search(u):
+            return 'Peer-reviewed'
+        if BLOG.search(u) or OPINION.search(u):
+            return 'Commentary'
         return 'Analysis'
+    if OPINION.search(u) or re.match(r'(Opinion|Commentary|Op-ed)\s*:', t, re.I):
+        return 'Commentary'
     return 'News'
 
 
