@@ -62,7 +62,7 @@
       var g=S.div ? 'linear-gradient(90deg,#eb6834,#c9ccd3,#2a78d6)' : 'linear-gradient(90deg,#bcd4f3,#0d366b)';
       var lo=S.div?S.ends[0]:S.fmt(S.lo), hi=S.div?S.ends[1]:S.fmt(S.hi);
       keyEl.innerHTML='<b style="font-weight:600">'+S.title+'</b>&ensp;'+lo+'<span class="grad" style="background:'+g+'"></span>'+hi+(S.maternity?'&emsp;<span class="tri"></span>Maternity unit lost':'');
-      note.textContent = S.maternity ? 'Natural (non-cesarean) births only. Purple triangles are inferred from filings (births reported as zero and staying zero), not announcements. Dots sit at city centers.' : 'Dots sit at city centers, not street addresses. FY2024 is preliminary.';
+      note.textContent = S.maternity ? 'Natural (non-cesarean) births only. Purple triangles are inferred from filings (births reported as zero and staying zero), not announcements. Dots sit at city centers.' : 'Dots sit at city centers, not street addresses.';
     }
     function go(i,instant){ cur=i; curS=SCENES[i]; SCENES.forEach(function(S,j){ S.btn.setAttribute('aria-pressed',j===i?'true':'false'); }); legend(curS); blend = (instant||reduced) ? 1 : 0; if (instant && !reduced) blend=0; prevCols = dots.map(function(d){ return d.c.getAttribute('fill'); }); if (reduced) { prevCols=null; paint(); } }
     function paint(){

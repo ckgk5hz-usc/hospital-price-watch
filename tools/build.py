@@ -375,7 +375,7 @@ home += """<main id="main">
     <div id="map" role="img" aria-label="Map of California hospitals, colored by the selected measure and changing smoothly from 2012 to 2024."><div class="map-loading">Loading the map&hellip;</div></div>
     <p class="map-stat" id="map-stat" aria-live="off"></p>
     <div class="map-ctl"><button type="button" class="btn ghost sm" id="map-play" aria-label="Pause the map animation">Pause</button><input type="range" id="map-year" min="2012" max="2024" step="0.01" value="2023" aria-label="Fiscal year"><output id="map-fy" for="map-year">FY2023</output></div>
-    <figcaption><span class="key" id="map-key"></span><span class="small" id="map-note">Dots sit at city centers, not street addresses. FY2024 is preliminary.</span></figcaption>
+    <figcaption><span class="key" id="map-key"></span><span class="small" id="map-note">Dots sit at city centers, not street addresses.</span></figcaption>
   </figure>
 </div></section>
 %s
@@ -421,7 +421,7 @@ about += '''<main id="main"><div class="page-head"><div class="wrap"><h1>About</
 <h2 id="data">Data and limits</h2>
 <ul>
 <li>441 California hospitals, fiscal years 2012 to 2024. A fiscal year is the year the reporting period ends. The state's FY2023 file has 449 records because eight hospitals filed a second, short report after a change of operator or fiscal year; the short reports (under a year) are not counted as separate hospitals.</li>
-<li>FY2024 figures are preliminary. Reports covering less than a full year are left out of yearly figures.</li>
+<li>FY2024 figures are from HCAI's audited October 2026 re-release; FY2025 is not shown until most hospitals' reports are final. Reports covering less than a full year are left out of yearly figures.</li>
 <li>Map positions are city centers from the Census Gazetteer, not street addresses. 27 hospitals could not be placed and are not on the map.</li>
 <li>Medians are used throughout so a few very large or very small hospitals do not drive results.</li>
 </ul>

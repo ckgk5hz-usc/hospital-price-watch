@@ -1,5 +1,5 @@
 """Builds per-hospital yearly series (FY2012-FY2024) and segment fields from the HCAI multi-year panel
-(years_data.xlsx, one harmonized sheet per year) and merges them into data/hospitals.json.
+(panel v2 via hcai_panel.PANEL_PATH: years_data_v2.xlsx, audited FY2024 re-release; FY2025 left out while mostly In Process) and merges them into data/hospitals.json.
 Run from the repo root with the Issue Brief Project venv:  <venv>/bin/python tools/data/build_panel.py
 Needs local files (OneDrive), so it is NOT run in GitHub Actions; the output JSON is committed."""
 import sys, json, math
@@ -73,12 +73,8 @@ for h in H:
         ann[str(y)] = m
     if ann: covered += 1
     else: ann = old_annual.get(oid, {})
-    # FY2024: the standalone FY2024 disclosure file is newer than the panel's 'In Process' 2024 rows, so its values win for the base measures
-    o24 = old_annual.get(oid, {}).get('2024')
-    if o24:
-        base = ann.setdefault('2024', {})
-        for k, v in o24.items():
-            if v is not None: base[k] = v
+    # (FY2024 used to be overridden by a standalone FY2024 disclosure file that was newer than the panel's In Process rows;
+    #  panel v2 carries HCAI's audited October 2026 re-release, which is newer than both, so the panel now wins.)
     h['annual'] = ann
     h['operating_margin_trend'] = {y: v.get('operating_margin') for y, v in ann.items()}
 SUMMARY['hospitals_with_panel_series'] = covered; SUMMARY['partial_year_reports_dropped'] = partial
@@ -122,7 +118,7 @@ for y in ('2022', '2023'):
             if abs(a - b) <= max(tol, 1): ok += 1
         chk['%s/%s' % (y, k)] = (ok, tot)
 SUMMARY['panel_vs_disclosure_files(match, compared)'] = chk
-data['years_note'] = 'annual: per-hospital yearly series FY2012-FY2024 from the HCAI multi-year panel (harmonized annual disclosure); FY2024 base measures are overridden by the newer standalone FY2024 disclosure file. Fiscal year = year the reporting period ends. Reports shorter than 350 days are left out. FY2024 is preliminary.'
+data['years_note'] = 'annual: per-hospital yearly series FY2012-FY2024 from the HCAI multi-year panel v2 (harmonized annual disclosure; FY2024 is HCAI\'s audited October 2026 re-release). Fiscal year = year the reporting period ends. Reports shorter than 350 days are left out. FY2025 is not shown while most reports are In Process.'
 s = json.dumps(data, allow_nan=False, separators=(',', ':'))
 open('data/hospitals.json', 'w').write(s)
 print(json.dumps(SUMMARY, indent=1)); print(len(s) // 1024, 'KB')

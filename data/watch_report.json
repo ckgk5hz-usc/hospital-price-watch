@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T22:02:52+00:00",
+ "generated": "2026-12-10T23:54:21+00:00",
  "hcai": {
   "site_latest_fy": 2024,
   "site_built": "2026-10-11",
@@ -10,7 +10,9 @@
     "posted": "2026-09-30",
     "fiscal_year": 2025,
     "newer_than_site": true,
-    "url": "https://data.chhs.ca.gov/dataset/9c594ceb-fe46-4e6d-9553-c138a868bdc5/resource/c8fe3980-0eae-44d3-a6e8-0d8d709ea6f3/download/50hospitaldata.xlsx"
+    "url": "https://data.chhs.ca.gov/dataset/9c594ceb-fe46-4e6d-9553-c138a868bdc5/resource/c8fe3980-0eae-44d3-a6e8-0d8d709ea6f3/download/50hospitaldata.xlsx",
+    "on_hold_until": "2027-03-01",
+    "hold_reason": "HCAI's first CY2025 release (Nov 13, 2026) had 85 of 437 hospital reports final and 352 In Process, which under-report Medi-Cal revenue and charity care. Add FY2025 once most reports are final."
    }
   ]
  },

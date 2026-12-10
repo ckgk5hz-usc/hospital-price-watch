@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T22:02:49+00:00",
+ "generated": "2026-12-10T22:31:07+00:00",
  "feeds": [
   {
    "feed": "https://schaeffer.usc.edu/feed/",
@@ -13,36 +13,19 @@
   },
   {
    "feed": "https://news.google.com/rss/search?q=%22Glenn%20Melnick%22&hl=en-US&gl=US&ceid=US:en",
-   "ok": true,
-   "items": 20
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "https://news.google.com/rss/search?q=Melnick%20USC%20hospital&hl=en-US&gl=US&ceid=US:en",
-   "ok": true,
-   "items": 19
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "https://news.google.com/rss/search?q=Melnick%20%22health%20economist%22&hl=en-US&gl=US&ceid=US:en",
-   "ok": true,
-   "items": 8
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   }
  ],
- "candidates": [
-  {
-   "source": "USC Price School",
-   "via": "USC Price School",
-   "title": "Melnick interviewed about the healthcare challenges facing California Gov.-elect Xavier Becerra",
-   "url": "https://priceschool.usc.edu/news/melnick-interviewed-about-the-healthcare-challenges-facing-california-gov-elect-xavier-becerra/",
-   "date": "2026-12-04",
-   "snippet": ""
-  },
-  {
-   "source": "Patch",
-   "via": "Google News",
-   "title": "Study Of Napa Hospital Sale Raises Questions About Care",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUFZBZGMwZGRTX2o4NHZUblNSN1AzQktSWEtGRWNOQl9RdnRlQ29ET0s2V3RKSDI1UkVTUkJWREpyN29MWl9Mc19XY3NJM2ZLQ0NaazNiWE1VdFVOTk12Q0N6bndZbFJ2eVhCUERvaVBYRnZMUVdoTUxtTndIbV8wT2hwcV9URzc4Yks2aU5YSQ?oc=5",
-   "date": "2026-11-19",
-   "snippet": "Study Of Napa Hospital Sale Raises Questions About Care Patch"
-  }
- ]
+ "candidates": []
 }

@@ -3,6 +3,18 @@
  "items": [
   {
    "date": "2026-12-10",
+   "title": "Hospital figures updated to HCAI's audited FY2024 data",
+   "what": "Hospital pages, the explorer, the map and charts now use HCAI's audited October 2026 re-release of FY2024 instead of the preliminary extract, so FY2024 is no longer marked preliminary. Headline medians did not change; three hospitals moved from investor-owned to nonprofit, and some hospitals' births, discharges and payer shares were revised. FY2025 will be added once most hospitals' reports are final.",
+   "link": "explorer.html"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Two new Melnick press appearances",
+   "what": "Added The Mercury News on Governor-elect Becerra's affordability challenge and Patch's coverage of Melnick's impact statement on the Napa hospital sale.",
+   "link": "news.html#events"
+  },
+  {
+   "date": "2026-12-10",
    "title": "News and research are now separate pages",
    "what": "The News page lists reporting from newsrooms and the trade press only. Studies, reports and analyses from research groups, journals and agencies moved to a rebuilt Research page: the Center's papers, reports we've read, and new work from research groups with its own filters. Issue briefs now lists the Center's briefs only. A sorting step re-files the whole feed twice a day, drops sponsored posts and duplicates, and the build fails if anything lands on the wrong page.",
    "link": "research.html"

@@ -2,6 +2,34 @@
  "note": "Publicly available interviews, talks, testimony and podcasts involving Glenn Melnick or the Center. Add entries BY HAND after opening the link and confirming it. tools/news/scan_events.py lists candidates in data/events_candidates.json for review; nothing there is published until it is copied here. Each entry's 'subs' lists the chart sub-topics (theme/sub) it speaks to; matching chart cards list it first under Related news.",
  "items": [
   {
+   "date": "2026-11-29",
+   "datelabel": "November 29, 2026",
+   "format": "Quoted in the news",
+   "title": "Gov.-elect Xavier Becerra vows to protect health coverage as California braces for steep cuts",
+   "host": "The Mercury News (Bay Area News Group; Grace Hase and Grant Stringer)",
+   "url": "https://www.mercurynews.com/2026/11/29/xavier-becerra-california-medi-cal-cuts/",
+   "about": "Glenn Melnick on affordability as the biggest health care challenge facing Governor-elect Becerra, as state and federal cuts threaten coverage.",
+   "quote": "I think he's going to face maybe the biggest challenge now, which is affordability.",
+   "subs": [
+    "affordability/strain"
+   ],
+   "checked": "2026-12-10"
+  },
+  {
+   "date": "2026-11-19",
+   "datelabel": "November 19, 2026",
+   "format": "Study covered in the news",
+   "title": "Study Of Napa Hospital Sale Raises Questions About Care",
+   "host": "Patch, Napa Valley (Angela Woodall)",
+   "url": "https://patch.com/california/napavalley/study-napa-hospital-sale-raises-questions-care",
+   "about": "Covers Glenn Melnick's health care impact statement for the California Attorney General on NorthBay Health's $450 million purchase of Queen of the Valley Medical Center, which recommends seven to 10 years of service guarantees instead of the three NorthBay offered.",
+   "quote": null,
+   "subs": [
+    "access/closures"
+   ],
+   "checked": "2026-12-10"
+  },
+  {
    "date": "2026-11-19",
    "datelabel": "November 19, 2026",
    "format": "Podcast and story",
@@ -45,43 +73,17 @@
    "checked": "2026-12-03"
   },
   {
-   "date": "2026-06-10",
-   "datelabel": "June 10, 2026",
+   "date": "2026-10-25",
+   "datelabel": "October 25, 2026",
    "format": "Quoted in the news",
-   "title": "Looming Medicaid Cuts Supercharge California's Latest Labor-Industry Fight",
-   "host": "KFF Health News (also in the Los Angeles Times)",
-   "url": "https://kffhealthnews.org/medicaid/seiu-uhw-union-healthcare-industry-california-ballot-initiatives-clinic-executive-pay/",
-   "about": "On the SEIU-UHW ballot initiative to cap pay for health care executives: Glenn Melnick doubts that, even if fully carried out, it would lower what patients pay for care.",
-   "subs": [],
-   "checked": "2026-12-03"
-  },
-  {
-   "date": "2026-04-08",
-   "datelabel": "April 8, 2026",
-   "format": "Quoted in the news",
-   "title": "Federal cuts threaten South L.A.'s only safety-net hospital",
-   "host": "Los Angeles Wave",
-   "url": "https://wavepublication.com/federal-cuts-threaten-south-l-a-s-only-public-hospital/",
-   "about": "On Martin Luther King Jr. Community Hospital: Glenn Melnick explains that, unlike most hospitals, it has few commercially insured patients to offset losses on Medi-Cal, and calls for payment models that account for those differences.",
+   "title": "UCLA Health expansion raises costs and concerns",
+   "host": "Los Angeles Times",
+   "url": "https://www.latimes.com/business/story/2026-10-25/ucla-health-expansion-raises-costs-concerns",
+   "about": "Melnick, who has documented how hospital consolidation in Northern California raised costs, says mergers have continued in Southern California and that rising premiums leave employers little room for raises.",
+   "check_note": "Opened and read on 2026-11-27.",
    "subs": [
-    "finances/who"
-   ],
-   "checked": "2026-12-03"
-  },
-  {
-   "date": "2025-10-31",
-   "datelabel": "October 31, 2025",
-   "format": "TV interview",
-   "title": "Navigating the costs of health coverage as open enrollment begins",
-   "host": "ABC 10News San Diego (KGTV)",
-   "url": "https://www.10news.com/consumer/navigating-the-costs-of-health-coverage-as-open-enrollment-begins",
-   "about": "Glenn Melnick on rising hospital prices as a main driver of premium increases in California, and why families should compare the total cost of each plan option rather than renew on autopilot.",
-   "quote": "One of the biggest factors is rising hospital prices in California.",
-   "subs": [
-    "affordability/employer",
-    "affordability/marketplace"
-   ],
-   "checked": "2026-12-03"
+    "prices/power"
+   ]
   },
   {
    "date": "2026-10-07",
@@ -94,56 +96,6 @@
    "checked": "2026-10-12",
    "check_note": "Read in full on the check date. The site blocks automated link checkers.",
    "subs": []
-  },
-  {
-   "date": "2020-10-27",
-   "datelabel": "October 27, 2020",
-   "format": "Legislative hearing",
-   "title": "Health Care Affordability: How to Control Costs in California?",
-   "host": "California Assembly Committee on Health",
-   "url": "https://ahea.assembly.ca.gov/hearings/2021-2022-informationaloversight-hearings/2019-2020-informational-hearings",
-   "about": "Informational hearing at the State Capitol. Glenn Melnick presented two slide decks on health spending and on setting targets (linked from the hearing page). No video is posted on the page.",
-   "links": [
-    {
-     "label": "Slides 1: health spending",
-     "url": "https://ahea.assembly.ca.gov/sites/ahea.assembly.ca.gov/files/Dr.%20Melnick%20Deck%201%20Health%20Spending%2010%2023%202020%20%28002%29.pdf"
-    },
-    {
-     "label": "Slides 2: setting targets",
-     "url": "https://ahea.assembly.ca.gov/sites/ahea.assembly.ca.gov/files/Dr.%20Melnick%20Hearing%20Slides%20Deck%202%20Setting%20Targets%2010%2023%202020.pdf"
-    }
-   ],
-   "checked": "2026-10-12",
-   "subs": [
-    "spending/growth"
-   ]
-  },
-  {
-   "date": "",
-   "datelabel": "Date not shown on the page",
-   "format": "Podcast with transcript",
-   "title": "The Consolidation Trend in Healthcare: What Does it Mean for Patients, Providers, and Payers? with Glenn Melnick, PhD",
-   "host": "APG on American Healthcare, America's Physician Groups (host Don Crane)",
-   "url": "https://www.apg.org/press-release/9582/",
-   "about": "Melnick discusses how consolidation affects prices and quality. The episode refers to his October 27 testimony, which points to a recording made in late 2020 or 2021.",
-   "checked": "2026-10-12",
-   "check_note": "Read in full on the check date. The site blocks automated link checkers.",
-   "subs": [
-    "prices/power"
-   ]
-  },
-  {
-   "date": "2026-10-25",
-   "datelabel": "October 25, 2026",
-   "format": "Quoted in the news",
-   "title": "UCLA Health expansion raises costs and concerns",
-   "host": "Los Angeles Times",
-   "url": "https://www.latimes.com/business/story/2026-10-25/ucla-health-expansion-raises-costs-concerns",
-   "about": "Melnick, who has documented how hospital consolidation in Northern California raised costs, says mergers have continued in Southern California and that rising premiums leave employers little room for raises.",
-   "check_note": "Opened and read on 2026-11-27.",
-   "subs": [
-    "prices/power"
-   ]
   },
   {
    "date": "2026-10-01",
@@ -200,6 +152,17 @@
    ]
   },
   {
+   "date": "2026-06-10",
+   "datelabel": "June 10, 2026",
+   "format": "Quoted in the news",
+   "title": "Looming Medicaid Cuts Supercharge California's Latest Labor-Industry Fight",
+   "host": "KFF Health News (also in the Los Angeles Times)",
+   "url": "https://kffhealthnews.org/medicaid/seiu-uhw-union-healthcare-industry-california-ballot-initiatives-clinic-executive-pay/",
+   "about": "On the SEIU-UHW ballot initiative to cap pay for health care executives: Glenn Melnick doubts that, even if fully carried out, it would lower what patients pay for care.",
+   "subs": [],
+   "checked": "2026-12-03"
+  },
+  {
    "date": "2026-04-10",
    "datelabel": "April 10, 2026",
    "format": "Op-ed by Melnick",
@@ -212,6 +175,19 @@
     "spending/growth",
     "prices/paid"
    ]
+  },
+  {
+   "date": "2026-04-08",
+   "datelabel": "April 8, 2026",
+   "format": "Quoted in the news",
+   "title": "Federal cuts threaten South L.A.'s only safety-net hospital",
+   "host": "Los Angeles Wave",
+   "url": "https://wavepublication.com/federal-cuts-threaten-south-l-a-s-only-public-hospital/",
+   "about": "On Martin Luther King Jr. Community Hospital: Glenn Melnick explains that, unlike most hospitals, it has few commercially insured patients to offset losses on Medi-Cal, and calls for payment models that account for those differences.",
+   "subs": [
+    "finances/who"
+   ],
+   "checked": "2026-12-03"
   },
   {
    "date": "2026-02-14",
@@ -240,6 +216,21 @@
    "subs": [
     "prices/power"
    ]
+  },
+  {
+   "date": "2025-10-31",
+   "datelabel": "October 31, 2025",
+   "format": "TV interview",
+   "title": "Navigating the costs of health coverage as open enrollment begins",
+   "host": "ABC 10News San Diego (KGTV)",
+   "url": "https://www.10news.com/consumer/navigating-the-costs-of-health-coverage-as-open-enrollment-begins",
+   "about": "Glenn Melnick on rising hospital prices as a main driver of premium increases in California, and why families should compare the total cost of each plan option rather than renew on autopilot.",
+   "quote": "One of the biggest factors is rising hospital prices in California.",
+   "subs": [
+    "affordability/employer",
+    "affordability/marketplace"
+   ],
+   "checked": "2026-12-03"
   },
   {
    "date": "2025-10-24",
@@ -294,6 +285,43 @@
    "check_note": "Opened and read on 2026-11-27.",
    "subs": [
     "access/closures"
+   ]
+  },
+  {
+   "date": "2020-10-27",
+   "datelabel": "October 27, 2020",
+   "format": "Legislative hearing",
+   "title": "Health Care Affordability: How to Control Costs in California?",
+   "host": "California Assembly Committee on Health",
+   "url": "https://ahea.assembly.ca.gov/hearings/2021-2022-informationaloversight-hearings/2019-2020-informational-hearings",
+   "about": "Informational hearing at the State Capitol. Glenn Melnick presented two slide decks on health spending and on setting targets (linked from the hearing page). No video is posted on the page.",
+   "links": [
+    {
+     "label": "Slides 1: health spending",
+     "url": "https://ahea.assembly.ca.gov/sites/ahea.assembly.ca.gov/files/Dr.%20Melnick%20Deck%201%20Health%20Spending%2010%2023%202020%20%28002%29.pdf"
+    },
+    {
+     "label": "Slides 2: setting targets",
+     "url": "https://ahea.assembly.ca.gov/sites/ahea.assembly.ca.gov/files/Dr.%20Melnick%20Hearing%20Slides%20Deck%202%20Setting%20Targets%2010%2023%202020.pdf"
+    }
+   ],
+   "checked": "2026-10-12",
+   "subs": [
+    "spending/growth"
+   ]
+  },
+  {
+   "date": "",
+   "datelabel": "Date not shown on the page",
+   "format": "Podcast with transcript",
+   "title": "The Consolidation Trend in Healthcare: What Does it Mean for Patients, Providers, and Payers? with Glenn Melnick, PhD",
+   "host": "APG on American Healthcare, America's Physician Groups (host Don Crane)",
+   "url": "https://www.apg.org/press-release/9582/",
+   "about": "Melnick discusses how consolidation affects prices and quality. The episode refers to his October 27 testimony, which points to a recording made in late 2020 or 2021.",
+   "checked": "2026-10-12",
+   "check_note": "Read in full on the check date. The site blocks automated link checkers.",
+   "subs": [
+    "prices/power"
    ]
   }
  ]

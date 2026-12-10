@@ -116,7 +116,7 @@ def build(root, H, head, header, tail, write):
 <ul class="pf-pick" id="pf-pick"></ul></section>
 <div id="pf-body"></div>
 <section aria-labelledby="pf-read"><h2 id="pf-read">How to read a profile</h2><ul class="gaps">
-<li><b>Source.</b> Finances, volumes and payer mix come from each hospital's annual financial disclosure to HCAI. A fiscal year is the year the reporting period ends; FY2024 is preliminary. Reports shorter than a full year are left out.</li>
+<li><b>Source.</b> Finances, volumes and payer mix come from each hospital's annual financial disclosure to HCAI. A fiscal year is the year the reporting period ends. Reports shorter than a full year are left out.</li>
 <li><b>Operating margin</b> is income from patient care and other operations, divided by operating revenue. <b>Total margin</b> adds investment and other income. Hospitals in a system can book costs and income at the parent, so one facility's margin may not show the system's position.</li>
 <li><b>State median</b> is the middle hospital among general-acute hospitals with data that year (the explorer's default group), so a few outliers do not move it.</li>
 <li><b>Payer mix</b> is each payer's share of gross charges, not of payments; charges are list prices that few payers pay in full.</li>

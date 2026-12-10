@@ -263,7 +263,7 @@
     <div class="chart-stage" id="chart-stage"><div class="empty-state">Loading real data&hellip;</div></div>
     <div class="panel" id="reg-panel" style="display:none"></div>
     <div class="tip" id="tip" role="tooltip"></div>
-    <p class="src-note">Source: California HCAI Hospital Annual Financial Disclosure Data. Levels are FYE 2023; yearly trends use the FY2022 to FY2024 annual filings (fiscal year = year the reporting period ends) and, for operating margin, the multi-year panel (2020 to 2024). FY2024 is preliminary. Map dots sit at city centers, not street addresses. <a href="about.html#method">How we source numbers</a> &middot; <a href="https://github.com/ckgk5hz-usc/hospital-price-watch/blob/main/data/README.md" target="_blank" rel="noopener">Data notes and known gaps</a></p>
+    <p class="src-note">Source: California HCAI Hospital Annual Financial Disclosure Data. Levels are FYE 2023; yearly trends use the FY2022 to FY2024 annual filings (fiscal year = year the reporting period ends) and, for operating margin, the multi-year panel (2020 to 2024). FY2024 is HCAI's audited October 2026 re-release. Map dots sit at city centers, not street addresses. <a href="about.html#method">How we source numbers</a> &middot; <a href="https://github.com/ckgk5hz-usc/hospital-price-watch/blob/main/data/README.md" target="_blank" rel="noopener">Data notes and known gaps</a></p>
   </main>
 </div>
 <script>
@@ -617,13 +617,13 @@
   function updateYearUI(){
     var yr = document.getElementById('yr'), a = document.getElementById('yr-min'), b = document.getElementById('yr-max');
     yr.value = state.yr; a.value = state.y0; b.value = state.y1;
-    document.getElementById('yr-val').textContent = 'FY'+state.yr+(state.yr==='2024' ? ' (preliminary)' : '');
+    document.getElementById('yr-val').textContent = 'FY'+state.yr+'';
     document.getElementById('yrs-val').textContent = 'FY'+state.y0+' to FY'+state.y1;
     var span = 12, f = document.getElementById('yr-fill');
     f.style.left = ((+state.y0-2012)/span*100)+'%'; f.style.width = ((+state.y1-+state.y0)/span*100)+'%';
     a.style.zIndex = (+state.y0-2012) > span/2 ? 3 : 2;
     var yearly = isYearly(state.yKey);
-    document.getElementById('yr-hint').textContent = yearly ? 'FY is the year the reporting period ends. FY2024 is preliminary.' : 'The selected measure does not change by year, so the slider has no effect on it.';
+    document.getElementById('yr-hint').textContent = yearly ? 'FY is the year the reporting period ends.' : 'The selected measure does not change by year, so the slider has no effect on it.';
     document.getElementById('sum-years').textContent = (CT_USES[state.ct]||[]).indexOf('years')>-1 ? 'FY'+state.y0+' to FY'+state.y1 : 'FY'+state.yr;
   }
   document.getElementById('yr').addEventListener('input', function(e){ state.yr = e.target.value; updateYearUI(); render(); });

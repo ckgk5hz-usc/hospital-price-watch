@@ -50,7 +50,7 @@ GROUPS = [
   ('HCAI', 'The California Department of Health Care Access and Information, which collects hospitals\' annual financial disclosures and publishes the Hospital Measurement dataset used for prices on this site.', 'sources.html'),
   ('MEPS-IC', 'The Insurance Component of the federal Medical Expenditure Panel Survey: a yearly survey of private employers on premiums, contributions and deductibles, with estimates for every state.', 'sources.html'),
   ('Median', 'The middle value when hospitals or places are ranked. Half are above and half below, so a few extreme values do not move it.', 'about.html#method'),
-  ('Preliminary', 'Data the source may still revise. On this site FY2024 hospital figures are preliminary.', 'explorer.html'),
+  ('Preliminary', 'Data the source may still revise. HCAI marks a hospital\'s report In Process until it is final; this site shows a fiscal year only once most reports are final.', 'explorer.html'),
   ('Congressional district', 'One of California\'s 52 areas that each elect a member of the U.S. House. This site uses the boundaries in effect for the 119th Congress.', 'districts.html'),
  ]),
 ]

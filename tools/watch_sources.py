@@ -27,6 +27,11 @@ RECURRING = {'premium': (12, 'KFF Employer Health Benefits Survey, each October'
              'rand': (24, 'RAND hospital price transparency study, next round')}
 
 
+# Fiscal years deliberately not on the site yet. Each is shown in the queue as "on hold" (not an open item) until its recheck date.
+HOLD = {2025: ('2027-03-01', 'HCAI\'s first CY2025 release (Nov 13, 2026) had 85 of 437 hospital reports final and 352 In Process, which under-report '
+                             'Medi-Cal revenue and charity care. Add FY2025 once most reports are final.')}
+
+
 def ckan():
     hosp = json.load(open(os.path.join(ROOT, 'data', 'hospitals.json')))
     site_fy = max(int(y) for h in hosp['hospitals'] for y in h['annual'])
@@ -43,7 +48,10 @@ def ckan():
             newer = fy > site_fy
             since_build = bool(built) and posted > built[:10]
             if newer or since_build:
-                out.append({'dataset': label, 'name': x['name'], 'posted': posted, 'fiscal_year': fy, 'newer_than_site': newer, 'url': x.get('url')})
+                hold = HOLD.get(fy)
+                held = bool(hold) and dt.date.today().isoformat() < hold[0]
+                out.append({'dataset': label, 'name': x['name'], 'posted': posted, 'fiscal_year': fy, 'newer_than_site': newer, 'url': x.get('url'),
+                            'on_hold_until': hold[0] if held else None, 'hold_reason': hold[1] if held else None})
     out.sort(key=lambda r: r['posted'], reverse=True)
     return {'site_latest_fy': site_fy, 'site_built': built[:10], 'new': out[:8]}
 

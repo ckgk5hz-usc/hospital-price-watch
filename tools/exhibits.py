@@ -20,36 +20,38 @@ def computed(root):
     hp = _j(root, 'hospital_prices.json'); out = _j(root, 'outcomes.json'); mat = _j(root, 'maternity.json'); clo = _j(root, 'closures.json')
     E = []
     HCAI = 'HCAI annual disclosure data, computed on this site.'
+    PRELIM = ''   # a fiscal year still mostly In Process at HCAI gets a * and "(preliminary)"; none since the audited FY2024 re-release
+    PN = (' *FY%s is preliminary.' % PRELIM) if PRELIM else ''
 
     # ---- hospital finances: same cohort as the explorer's default view (general acute unless HCAI marks it otherwise)
     ga = [h for h in hosp['hospitals'] if h['is_general_acute'] is not False]
     yrs = ['2020', '2021', '2022', '2023', '2024']
     def series(field):
         return {y: [h['annual'][y][field] for h in ga if y in h['annual'] and h['annual'][y].get(field) is not None] for y in yrs}
-    lab = lambda y: 'FY%s%s' % (y[2:], '*' if y == '2024' else '')
+    lab = lambda y: 'FY%s%s' % (y[2:], '*' if y == PRELIM else '')
     om = series('operating_margin')
     neg = {y: 100 * sum(v < 0 for v in om[y]) / len(om[y]) for y in yrs}
     ns = '%d to %d' % (min(len(om[y]) for y in yrs), max(len(om[y]) for y in yrs))
     E.append(dict(id='losing', kind='computed', place='ca', topics=['finances'], date=hosp['generated'],
         claim='**%s** of California general-acute hospitals lost money on operations in FY2023.' % pct0(neg['2023']),
-        chart=('bars', [(lab(y), neg[y], 'bar', 'FY%s%s: %s had a negative operating margin' % (y, ' (preliminary)' if y == '2024' else '', pct0(neg[y]))) for y in yrs], 0, 70, pct0,
+        chart=('bars', [(lab(y), neg[y], 'bar', 'FY%s%s: %s had a negative operating margin' % (y, ' (preliminary)' if y == PRELIM else '', pct0(neg[y]))) for y in yrs], 0, 70, pct0,
                'Bar chart of the share of general-acute hospitals with a negative operating margin, FY2020 to FY2024: ' + ', '.join('%s %s' % (y, pct0(neg[y])) for y in yrs)),
-        source="Share with a negative operating margin among %s general-acute hospitals with data each year (the explorer's default view, one record per hospital). %s *FY2024 is preliminary." % (ns, HCAI),
+        source="Share with a negative operating margin among %s general-acute hospitals with data each year (the explorer's default view, one record per hospital). %s%s" % (ns, HCAI, PN),
         link=('Open in the explorer', 'explorer.html#preset=losing')))
     med = {y: 100 * st.median(om[y]) for y in yrs}
     E.append(dict(id='margin', kind='computed', place='ca', topics=['finances'], date=hosp['generated'],
-        claim='Median operating margin was **%s** in FY2023 and **%s** in preliminary FY2024.' % (sgn1(med['2023']), sgn1(med['2024'])),
-        chart=('line', [(lab(y), med[y], 'FY%s%s: %s' % (y, ' (preliminary)' if y == '2024' else '', sgn1(med[y]))) for y in yrs], -3, 4, sgn1,
+        claim='Median operating margin was **%s** in FY2023 and **%s** in FY2024.' % (sgn1(med['2023']), sgn1(med['2024'])),
+        chart=('line', [(lab(y), med[y], 'FY%s%s: %s' % (y, ' (preliminary)' if y == PRELIM else '', sgn1(med[y]))) for y in yrs], -3, 4, sgn1,
                'Line chart of median operating margin, FY2020 to FY2024: ' + ', '.join('%s %s' % (y, sgn1(med[y])) for y in yrs)),
-        source='Median of %s general-acute hospitals each year, so a few outliers do not drive it. %s *FY2024 is preliminary.' % (ns, HCAI),
+        source='Median of %s general-acute hospitals each year, so a few outliers do not drive it. %s%s' % (ns, HCAI, PN),
         link=('Open in the explorer', 'explorer.html#preset=covid')))
     uc = series('uncompensated_care_rate'); u3 = ['2022', '2023', '2024']
     umed = {y: 100 * st.median(uc[y]) for y in u3}
     E.append(dict(id='uncomp', kind='computed', place='ca', topics=['access', 'finances'], date=hosp['generated'],
         claim='The median general-acute hospital wrote off **%s** of billed charges as bad debt or charity care in FY2023.' % pct1(umed['2023']),
-        chart=('bars', [(lab(y), umed[y], 'bar', 'FY%s%s: %s' % (y, ' (preliminary)' if y == '2024' else '', pct1(umed[y]))) for y in u3], 0, 2.4, pct1,
+        chart=('bars', [(lab(y), umed[y], 'bar', 'FY%s%s: %s' % (y, ' (preliminary)' if y == PRELIM else '', pct1(umed[y]))) for y in u3], 0, 2.4, pct1,
                'Bar chart of the median uncompensated care rate: ' + ', '.join('FY%s %s' % (y, pct1(umed[y])) for y in u3)),
-        source='Bad debt plus charity discounts (HCAI line 355, "Other"; Hill-Burton and restricted donations are not included), divided by gross patient revenue. Median of %d to %d general-acute hospitals each year. %s *FY2024 is preliminary.' % (min(len(uc[y]) for y in u3), max(len(uc[y]) for y in u3), HCAI),
+        source='Bad debt plus charity discounts (HCAI line 355, "Other"; Hill-Burton and restricted donations are not included), divided by gross patient revenue. Median of %d to %d general-acute hospitals each year. %s%s' % (min(len(uc[y]) for y in u3), max(len(uc[y]) for y in u3), HCAI, PN),
         link=('Open in the explorer', 'explorer.html#preset=free')))
 
     def by_group(key):
@@ -94,9 +96,9 @@ def computed(root):
     show = [y for y in oy if y in omed and int(y) % 2 == 0]
     E.append(dict(id='outpatient', kind='computed', place='ca', topics=['finances'], date=hosp['generated'],
         claim='Outpatient care made up **%s** of gross patient revenue at the median hospital in FY2024, up from %s in FY2014.' % (pct0(omed['2024']), pct0(omed['2014'])),
-        chart=('line', [('FY%s%s' % (y[2:], '*' if y == '2024' else ''), omed[y], 'FY%s%s: %s' % (y, ' (preliminary)' if y == '2024' else '', pct1(omed[y]))) for y in show], 0, 60, pct0,
+        chart=('line', [('FY%s%s' % (y[2:], '*' if y == PRELIM else ''), omed[y], 'FY%s%s: %s' % (y, ' (preliminary)' if y == PRELIM else '', pct1(omed[y]))) for y in show], 0, 60, pct0,
                'Line chart of the median outpatient share of gross patient revenue: ' + ', '.join('FY%s %s' % (y, pct0(omed[y])) for y in show)),
-        source='Median of general-acute hospitals with data each year (%d in FY2014, %d in FY2024), so the set of hospitals changes a little from year to year. The Center\'s brief uses a fixed set of 248 hospitals and aggregate revenue, so its figures differ. %s *FY2024 is preliminary.' % (len(osh['2014']), len(osh['2024']), HCAI),
+        source='Median of general-acute hospitals with data each year (%d in FY2014, %d in FY2024), so the set of hospitals changes a little from year to year. The Center\'s brief uses a fixed set of 248 hospitals and aggregate revenue, so its figures differ. %s%s' % (len(osh['2014']), len(osh['2024']), HCAI, PN),
         link=('Read the Center\'s brief', 'https://sites.usc.edu/improvinghealth/issue-briefs/california-hospital-outpatient-revenue-shift/')))
 
     # ---- hospital prices (HCAI Hospital Measurement dataset, built by tools/data/build_hospital_prices.py)
@@ -275,7 +277,7 @@ def computed(root):
         claim='At least **%d** California hospitals stopped natural births between %d and %d, by this site\'s count from state filings.' % (len(mi), my[0], my[-1]),
         chart=('bars', [("'" + str(y)[2:], cnt[y], 'bar', '%d: %d hospital%s first reported zero natural births' % (y, cnt[y], '' if cnt[y] == 1 else 's')) for y in yrs_m], 0, max(cnt.values()) + 2, lambda v: '%d' % v if v else '',
                'Bar chart of hospitals by first year with zero natural births, %d to %d, %d in all' % (my[0], my[-1], len(mi))),
-        source='Hospitals with 100 or more natural births whose count fell to zero and stayed there, inferred from HCAI disclosures, not announcements (%d rest on preliminary FY2024 data). CalMatters counted 56 hospitals that stopped delivering babies since 2012, with a broader method.' % prelim,
+        source='Hospitals with 100 or more natural births whose count fell to zero and stayed there, inferred from HCAI disclosures, not announcements%s. CalMatters counted 56 hospitals that stopped delivering babies since 2012, with a broader method.' % (' (%d rest on preliminary data)' % prelim if prelim else ''),
         link=('Map them in the explorer', 'explorer.html')))
     cc = clo['counts']
     cats = [('Closed for good', cc.get('closed_permanent', 0)), ('Ended inpatient care', cc.get('ceased_inpatient_converted', 0)), ('New license or name', cc.get('continues_under_new_license_or_name', 0)),

@@ -22,10 +22,14 @@ def main():
         n += len(c)
         parts.append('## Possible new papers (%d)\nFrom PubMed and Crossref. Add a confirmed one to `RESEARCH` in `tools/content.py`; otherwise dismiss it.\n\n%s' % (
             len(c), '\n'.join('- [ ] %s **%s**. %s. *%s* %s' % (x['date'], x['title'], x['by'], x['venue'], x['url']) for x in c)))
-    h = (w.get('hcai') or {}).get('new', [])
+    allh = (w.get('hcai') or {}).get('new', [])
+    held = [x for x in allh if x.get('on_hold_until')]
+    h = [x for x in allh if not x.get('on_hold_until')]
+    if held:
+        parts.append('## On hold (not counted)\n' + '\n'.join('- FY%d: %s Recheck after %s.' % (x['fiscal_year'], x['hold_reason'], x['on_hold_until']) for x in held))
     if h:
         n += len(h)
-        parts.append('## New HCAI hospital data (%d)\nThe site has fiscal years through FY%s. The hospital panel is built from local files, so run it on the Mac: download the extract (`hcai-data` skill), refresh `years_data.xlsx`, then `tools/data/build_panel.py`, `build_maternity.py`, `tools/build.py`.\n\n%s' % (
+        parts.append('## New HCAI hospital data (%d)\nThe site has fiscal years through FY%s. The hospital panel is built from local files, so run it on the Mac: download the extract (`hcai-data` skill), rebuild panel v2 (`Issue Brief Project/code/build_panel_v2.py`), then `tools/data/build_panel.py`, `build_maternity.py`, `tools/build.py`.\n\n%s' % (
             len(h), w['hcai']['site_latest_fy'], '\n'.join('- [ ] %s, posted %s (FY%d%s) %s' % (x['name'], x['posted'], x['fiscal_year'], ', newer than the site' if x['newer_than_site'] else '', x['url'] or '') for x in h)))
     p = w.get('published', [])
     if p:
