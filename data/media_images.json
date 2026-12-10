@@ -27,6 +27,10 @@
 "checked": "2026-12-04",
 "img": null
 },
+"https://doi.org/10.3390/healthcare13121424": {
+"checked": "2026-12-10",
+"img": null
+},
 "https://healthcostinstitute.org/all-hcci-reports/placeholder-hospital/": {
 "checked": "2026-12-04",
 "img": "https://healthcostinstitute.org/wp-content/uploads/images/easyblog_articles/759/Screenshot-2025-07-14-141748.png"
@@ -67,14 +71,6 @@
 "checked": "2026-12-04",
 "img": null
 },
-"https://sites.usc.edu/improvinghealth/publications/#covid": {
-"checked": "2026-12-04",
-"img": null
-},
-"https://sites.usc.edu/improvinghealth/publications/#trauma": {
-"checked": "2026-12-04",
-"img": null
-},
 "https://tradeoffs.org/2026/11/19/california-sued-a-hospital-giant-over-high-prices-did-anything-change/": {
 "checked": "2026-12-04",
 "img": "https://tradeoffs.org/wp-content/uploads/2026/11/19289704750609.jpg"
@@ -95,9 +91,13 @@
 "checked": "2026-12-04",
 "img": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/07/25/d30d9325-0c2c-425a-9773-f14a87e68a9c/thumbnail/1200x630/9eb3d47dbffa6f14fcc476c790566f5a/snapshot-6.jpg"
 },
-"https://www.fiercehealthcare.com/payers/increases-healthcare-spending-largest-driver-behind-premium-growth-yale-study": {
-"checked": "2026-12-04",
-"img": "https://qtxasset.com/quartz/qcloud5/media/image/Featured%20Images%20-%20Fierce%20Healthcare%20-%202024-07-29T153211.808.jpg?VersionId=kLInGB1X.eJYa3HlYar7uiDobwCfSa9O"
+"https://www.fiercehealthcare.com/finance/health-insurer-antidote-health-banks-200m-funding-round-hits-12b-valuation": {
+"checked": "2026-12-10",
+"img": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-2207160096%20%281%29.jpg?VersionId=ClXjsEgney3C9tyHyHG6uzOXqr_Ae3g0"
+},
+"https://www.fiercehealthcare.com/health-tech/stellarus-rolls-out-marketplace-health-plans": {
+"checked": "2026-12-10",
+"img": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-2206482871.jpg?VersionId=ZUD_jA83yaaBQF4f6GSAgB.gCbJVxMBJ"
 },
 "https://www.fiercehealthcare.com/payers/unitedhealthcare-temple-health-secure-new-medicaid-contract-agreement": {
 "checked": "2026-12-04",
@@ -119,6 +119,18 @@
 "checked": "2026-12-04",
 "img": "https://www.kff.org/wp-content/uploads/sites/7/2026/05/Hospital-Prices-Have-Risen-Much-Faster-for-Private-Insurance-Than-Medicare-Since-2019_FI.png"
 },
+"https://www.kff.org/medicaid/medicaid-50-state-medicaid-budget-survey-fy-2026-2027/": {
+"checked": "2026-12-10",
+"img": "https://www.kff.org/wp-content/uploads/sites/7/2026/12/261203_Medicaid-Budget-Survey-2026-2027-Key-Themes_FI-1.png"
+},
+"https://www.kff.org/medicaid/medicaid-enrollment-spending-growth-fy-2026-2027/": {
+"checked": "2026-12-10",
+"img": "https://www.kff.org/wp-content/uploads/sites/7/2026/12/Medicaid-SE-FY2627-2.png"
+},
+"https://www.kff.org/medicaid/medicaid-spending-growth-of-8-2-projected-for-state-fiscal-year-2027-as-budget-pressures-grow-and-enrollment-continues-to-decline/": {
+"checked": "2026-12-10",
+"img": "https://www.kff.org/wp-content/uploads/sites/7/2024/01/kff-news-release-4-2.jpg"
+},
 "https://www.kff.org/medicaid/pauses-in-federal-medicaid-funding-for-minnesota-a-timeline-of-events/": {
 "checked": "2026-12-04",
 "img": "https://www.kff.org/wp-content/uploads/sites/7/2026/12/Pauses-in-Federal-Medicaid-Funding-7.png"
@@ -126,10 +138,6 @@
 "https://www.kff.org/public-opinion/spotlight-on-cancer-health-care-cost-and-access-challenges/": {
 "checked": "2026-12-10",
 "img": "https://www.kff.org/wp-content/uploads/sites/7/2026/12/Spotlight-on-Cancer_-Health-Care-Cost-and-Access-Challenges-.png"
-},
-"https://www.kff.org/public-opinion/spotlight-on-cardiovascular-disease-health-care-cost-and-access-challenges/": {
-"checked": "2026-12-10",
-"img": "https://www.kff.org/wp-content/uploads/sites/7/2026/12/Spotlight-on-Cardiovascular-Disease_-Health-Care-Cost-and-Access-Challenges.png"
 },
 "https://www.kff.org/public-opinion/spotlight-on-diabetes-health-care-cost-and-access-challenges/": {
 "checked": "2026-12-10",
@@ -154,13 +162,5 @@
 "https://www.rand.org/pubs/research_reports/RRA1144-2-v2.html": {
 "checked": "2026-12-04",
 "img": "https://www.rand.org/content/rand/pubs/research_reports/RRA1144-2-v2/jcr:content/par/teaser.crop.1200x900.ct.jpeg/1733322823378.jpeg"
-},
-"https://www.statnews.com/2026/12/08/congress-deal-to-avoid-shutdown-maha-nonprofit-dc-diagnosis/?utm_campaign=rss": {
-"checked": "2026-12-08",
-"img": "https://www.statnews.com/wp-content/uploads/2026/01/GettyImages-2201158573-1024x576.jpg"
-},
-"https://www.statnews.com/2026/12/09/sanders-wyden-medicare-for-all-hearings-insurance-ceo/?utm_campaign=rss": {
-"checked": "2026-12-10",
-"img": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2308444734-1024x576.jpg"
 }
 }

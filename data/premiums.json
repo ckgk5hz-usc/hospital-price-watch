@@ -1,11 +1,35 @@
 {
- "generated": "2026-12-10T01:28:08+00:00",
+ "generated": "2026-12-10T22:27:56+00:00",
  "queries": 109,
- "failed_queries": [
-  "Fierce Healthcare"
- ],
- "count": 189,
+ "failed_queries": [],
+ "count": 192,
  "items": [
+  {
+   "id": "507fd609ba7e",
+   "title": "Long Beach lawmaker introduces bill to reopen Medi-Cal coverage to undocumented immigrants",
+   "source": "LAist",
+   "date": "2026-12-10",
+   "url": "https://laist.com/news/politics/long-beach-lawmaker-introduces-bill-to-reopen-medi-cal-coverage-to-undocumented-immigrants",
+   "place": "california",
+   "state": null,
+   "figure": null,
+   "found_via": "direct feed",
+   "kind": "cost",
+   "tier": "public_media"
+  },
+  {
+   "id": "d5cf8e91375e",
+   "title": "After criticism, New Mexico insurance agency orders hearings for health insurers seeking rate hikes",
+   "source": "Source New Mexico",
+   "date": "2026-12-09",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV0plT2M4c2M4V2JkaGNUSWdYM3BaTmEyN3Z1WTlxVEpxMjR2SzZTNTNHdGRVR2dXX3JoUzZPU3lydW1DalU0X2JIMUZXN0pIT2h5N0N4c25xWlF4TkJuSFMzWXBicWx2dlZVdjl5TUlUNGlaSlJUN0ZlaUw5RksyN2ZNR2VVUlpNaGFEaUNCSlJrek4xejRxWGtqSTNSR0ZPTEJsUjM3azRHdGZ0YWRqd2xCa3UyRzVlTEFuQ0Fyb20wSXVGOW9MWWl6dw?oc=5",
+   "place": "state",
+   "state": "New Mexico",
+   "figure": null,
+   "found_via": "New Mexico",
+   "kind": "premium",
+   "tier": "nonprofit"
+  },
   {
    "id": "a84ccb92d2e4",
    "title": "Democrats Push to Reverse Cuts to Medi-Cal for Immigrants Without Legal Status",
@@ -1500,6 +1524,19 @@
    "found_via": "National",
    "tier": "metro",
    "kind": "premium"
+  },
+  {
+   "id": "5cb961eb4b7b",
+   "title": "Across California’s IVF insurance divide, many are priced out of parenthood",
+   "source": "Los Angeles Times",
+   "date": "2026-09-27",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNktRYjdHM0ttdjlaZzZZUldsSlhwRzM5ZkNoaWZ6b0ZlclhzOWU3WFE0MnA0eUFVU1FmcW9jRGx2RzBxSHlqU0pxYmNycFZoMWhQeDJpclZTWV9YQWoxS2wwS01ITXBqNm84UmZ4QXdTVEw5V0w2ZFY1OGhEeUZtbkRhbzRQQzFfSmRnVE5Da1JCM29HOU1z?oc=5",
+   "place": "california",
+   "state": null,
+   "figure": null,
+   "found_via": "California",
+   "kind": "cost",
+   "tier": "national"
   },
   {
    "id": "213a1d81d0f4",
