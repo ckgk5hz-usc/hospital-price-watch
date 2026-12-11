@@ -55,6 +55,10 @@
 "checked": "2026-12-05",
 "img": "https://kffhealthnews.org/wp-content/uploads/sites/8/2023/04/2023_kffhealthnews-on-air_weekly.jpg"
 },
+"https://patch.com/california/napavalley/study-napa-hospital-sale-raises-questions-care": {
+"checked": "2026-12-11",
+"img": "https://patch.com/img/cdn20/users/27173486/20261119/043444/styles/patch_image/public/hospitalcoveragearea___19162854554.png"
+},
 "https://priceschool.usc.edu/news/california-hospital-bankruptcy-covid": {
 "checked": "2026-12-04",
 "img": "https://priceschool.usc.edu/wp-content/uploads/2024/05/1000x600-1.png"
@@ -135,10 +139,6 @@
 "checked": "2026-12-04",
 "img": "https://www.kff.org/wp-content/uploads/sites/7/2026/12/Pauses-in-Federal-Medicaid-Funding-7.png"
 },
-"https://www.kff.org/public-opinion/spotlight-on-cancer-health-care-cost-and-access-challenges/": {
-"checked": "2026-12-10",
-"img": "https://www.kff.org/wp-content/uploads/sites/7/2026/12/Spotlight-on-Cancer_-Health-Care-Cost-and-Access-Challenges-.png"
-},
 "https://www.kff.org/public-opinion/spotlight-on-diabetes-health-care-cost-and-access-challenges/": {
 "checked": "2026-12-10",
 "img": "https://www.kff.org/wp-content/uploads/sites/7/2026/12/Spotlight-on-Diabetes_-Health-Care-Cost-and-Access-Challenges.png"
@@ -159,8 +159,20 @@
 "checked": "2026-12-04",
 "img": "https://img.apmcdn.org/7afe9319004970036d668eee38316c83819346c4/widescreen/82057f-20261006-a-shirt-reads-billionaire-tax-now-with-a-checkbox-2000.jpg"
 },
+"https://www.mercurynews.com/2026/11/29/xavier-becerra-california-medi-cal-cuts/": {
+"checked": "2026-12-11",
+"img": "https://www.mercurynews.com/wp-content/uploads/2026/10/202610060400MCT_____PHOTO____OPED-SKELTON-COLUMN-FILEPIC-GET.jpg?w=2000&h=1344"
+},
 "https://www.rand.org/pubs/research_reports/RRA1144-2-v2.html": {
 "checked": "2026-12-04",
 "img": "https://www.rand.org/content/rand/pubs/research_reports/RRA1144-2-v2/jcr:content/par/teaser.crop.1200x900.ct.jpeg/1733322823378.jpeg"
+},
+"https://www.statnews.com/2026/12/10/massachusetts-health-care-cost-regulator-targets-bcbs-unitedhealthcare/?utm_campaign=rss": {
+"checked": "2026-12-11",
+"img": "https://www.statnews.com/wp-content/uploads/2023/06/STAT-Meta-Image-1-1024x576.png"
+},
+"https://www.statnews.com/2026/12/11/health-care-affordability-ceo-compensation-tops-4-billion-dollars/?utm_campaign=rss": {
+"checked": "2026-12-11",
+"img": "https://www.statnews.com/wp-content/uploads/2026/12/STAT_CEOPay_StockPayout_F1_3000-1024x576.jpg"
 }
 }

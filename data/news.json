@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T22:27:43+00:00",
+ "generated": "2026-12-11T12:07:07+00:00",
  "mode": "rules-only (no ANTHROPIC_API_KEY)",
  "model": null,
  "feeds": [
@@ -124,8 +124,29 @@
    "error": null
   }
  ],
- "count": 380,
+ "count": 381,
  "items": [
+  {
+   "id": "d06a9aa15db9",
+   "title": "STAT+: Average health care CEO pay jumps 19% as execs take home a collective $4.3 billion",
+   "url": "https://www.statnews.com/2026/12/11/health-care-affordability-ceo-compensation-tops-4-billion-dollars/?utm_campaign=rss",
+   "source": "STAT",
+   "date": "2026-12-11",
+   "summary": "Health care execs are reaping massive personal fortunes — six took home more than $100 million.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "finances"
+   ],
+   "subtopics": [
+    "finances/nonprofit-status"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-11T12:07:07+00:00",
+   "section": "news",
+   "type": "News"
+  },
   {
    "id": "f9167ed83016",
    "title": "Medicaid Spending Growth of 8.2% Projected for State Fiscal Year 2027 As Budget Pressures Grow and Enrollment Continues to Decline",
@@ -236,6 +257,31 @@
    "verified_by": "rules-only",
    "link_ok": true,
    "fetched_at": "2026-12-10T22:27:43+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "632a19722498",
+   "title": "STAT+: Massachusetts watchdog demands UnitedHealth, other firms rein in health spending",
+   "url": "https://www.statnews.com/2026/12/10/massachusetts-health-care-cost-regulator-targets-bcbs-unitedhealthcare/?utm_campaign=rss",
+   "source": "STAT",
+   "date": "2026-12-10",
+   "summary": "State regulators are pushing major insurers and a hospital system to limit costs.",
+   "place": "state",
+   "state": "Massachusetts",
+   "topics": [
+    "prices",
+    "insurance",
+    "policy"
+   ],
+   "subtopics": [
+    "prices/affordability-spending",
+    "insurance/insurer-performance",
+    "policy/state-policy"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-11T12:07:07+00:00",
    "section": "news",
    "type": "News"
   },
@@ -8556,31 +8602,10 @@
    ],
    "section": "research",
    "type": "Commentary"
-  },
-  {
-   "id": "9b45eda75d28",
-   "title": "Immigrants Value Medi-Cal Coverage, But New Rules Risk Cutting Them Off",
-   "url": "https://www.chcf.org/blog/2026/08/12/immigrants-value-medi-cal-coverage-but-new-rules-risk-cutting-them-off/",
-   "source": "California Health Care Foundation",
-   "date": "2026-08-12",
-   "summary": "While many still eligible for full coverage are reenrolling, gaps in trusted information are discouraging others from seeking care.",
-   "place": "california",
-   "state": null,
-   "topics": [
-    "access"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": true,
-   "fetched_at": "2026-10-13T01:05:12+00:00",
-   "subtopics": [
-    "access/medicaid-cuts"
-   ],
-   "section": "research",
-   "type": "Commentary"
   }
  ],
  "sections": {
-  "news": 257,
-  "research": 118
+  "news": 259,
+  "research": 117
  }
 }
