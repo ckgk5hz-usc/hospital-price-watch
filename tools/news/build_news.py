@@ -9,7 +9,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import themes_page
 
 
-def feed(H, items, fid, noun, types, url_state=False):
+def feed(H, items, fid, noun, types, url_state=False, body=None):
     """One filterable list of feed items (news or research): scope, theme, sub-topic and type. news.js runs every .feed on a page;
     the one marked data-url keeps its filters in the address."""
     def pretty(d):
@@ -52,9 +52,9 @@ def feed(H, items, fid, noun, types, url_state=False):
       '<label class="state-pick" hidden><span class="sr">Choose a state</span><select class="f-state"><option value="">All states</option>%s</select></label>'
       '<label class="topic-pick f-subpick" hidden><span class="sr">Filter by sub-topic</span><select class="f-sub">%s</select></label>'
       '<label class="topic-pick"><span class="sr">Filter by type</span><select class="f-kind">%s</select></label></div>%s'
-      '<ul class="rows f-list">%s</ul><p class="empty f-empty" hidden>No %s matches these filters. The feeds are checked daily.</p></div>') % (
+      '%s</div>') % (
         fid, ' data-url' if url_state else '', len(items), n('national'), n('california'), n('state'), ''.join('<option>%s</option>' % H(x) for x in states), sub_opts, kind_opts, theme_bar,
-        ''.join(row(i) for i in items), noun)
+        body if body is not None else '<ul class="rows f-list">%s</ul><!--/feed--><p class="empty f-empty" hidden>No %s matches these filters. The feeds are checked daily.</p>' % (''.join(row(i) for i in items), noun))
 
 def build(ROOT, H, head, header, tail, write, TOPICS, BRIEFS, BRIEFS_ALSO):
     def load(name, default):
@@ -93,10 +93,10 @@ def build(ROOT, H, head, header, tail, write, TOPICS, BRIEFS, BRIEFS_ALSO):
     mode_txt = 'A model double-checked each item\'s relevance and labels.' if mode.startswith('llm') else 'Items were labeled by keyword rules.'
     bad = [f['name'] for f in news.get('feeds', []) if not f.get('ok')]
     feeds_txt = ', '.join(sorted({f['name'] for f in news.get('feeds', []) if f.get('ok') and f['name'] not in badges.RESEARCH_SOURCES}))
+    import newsroom
     current = ('<section class="panel" id="news" data-panel="news"><h2 class="ph">Coverage</h2>'
-      '<p class="lede2">Reporting from newsrooms and the health care trade press. Studies, reports and analyses from research groups are on the <a href="research.html#latest">Research</a> page.</p>%s'
-      '<p class="src" style="margin-top:20px;max-width:75ch">Updated %s from public RSS feeds (%s). Headlines, snippets and dates are the publisher\'s own. Only stories about hospital prices and finances, insurance costs and affordability are kept, and a daily sorting step sends work from research groups to the Research page, drops sponsored posts and removes duplicates. Badges: where the story is about; News or Commentary (opinion pages); Subscriber when it is behind a paywall. %s%s</p></section>') % (
-        feed(H, items, 'news-feed', 'story', badges.NEWS_TYPES, url_state=True), H(gen), H(feeds_txt), H(mode_txt), (' Feeds that failed on the last run: %s.' % H(', '.join(bad))) if bad else '')
+      '<p class="lede2">Reporting from newsrooms and the health care trade press, newest first. Studies and reports from research groups are on the <a href="research.html#latest">Research</a> page.</p>%s</section>') % (
+        feed(H, items, 'news-feed', 'story', badges.NEWS_TYPES, url_state=True, body=newsroom.render(H, items, feeds_txt, gen, mode_txt, bad)))
 
     def ev_row(e):
         links = ''.join(' <a href="%s" target="_blank" rel="noopener">%s</a>' % (H(l['url']), H(l['label'])) for l in e.get('links', []))

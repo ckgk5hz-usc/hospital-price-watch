@@ -115,6 +115,8 @@ One rule in `tools/news/badges.py` (`section()`) decides where a feed item goes,
 - **News** (`news.html`, Coverage): newsrooms and trade press, including KFF Health News. Types: News, Commentary.
 - **Dropped**: sponsored posts (`/spons/`, `/sponsored/`).
 
+Layouts differ on purpose: `news.html` Coverage is a newsroom feed (`tools/news/newsroom.py`: day headings, same-event folding by headline overlap, outlet and this-week side panel, `news.js`); `research.html` is a card library (`tools/research_page.py`, `research.js`: search, type tabs, publisher, theme, sort, Cite, `data/downloads/research.bib`). RSS: `news.xml`, `research.xml` (`tools/news/rss.py`).
+
 `research.html` also lists the Center's papers and "Reports we've read" (`RESEARCH` in `tools/content.py` + `data/external_briefs.json`). `briefs.html` is the Center's briefs only. `check_site.py` fails the build if an item is unsorted or mis-sorted, a link is on both pages, or a non-Center brief is in `BRIEFS`.
 
 ## Keeping it fresh (GitHub Actions)

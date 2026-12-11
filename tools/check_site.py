@@ -36,7 +36,7 @@ for i in n.get('items', []):
 def links(page, start, end=None):
     h = open(page, encoding='utf-8').read().split(start, 1)[-1]
     return set(re.findall(r'<h3><a href="([^"]+)"', h.split(end, 1)[0] if end else h))
-on_news, on_research = links('news.html', 'id="news-feed"', '</ul>'), links('research.html', 'id="center"')
+on_news, on_research = links('news.html', 'id="news-feed"', '<!--/feed-->'), links('research.html', 'id="center"')
 for u in sorted(on_news & on_research):
     bad.append(f'on both the News and Research pages: {u}')
 for i in n.get('items', []):

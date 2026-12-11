@@ -3,6 +3,12 @@
  "items": [
   {
    "date": "2026-12-10",
+   "title": "News reads like a newsroom, Research like a library",
+   "what": "News now groups stories by day, folds stories about the same event under one headline with the other outlets listed, and adds a side panel with this week's most-covered themes and an outlet filter. Research is now a library of cards with the type of work, publisher and the summary's first sentence, plus search, publisher, theme and sort controls, a one-click Cite button and a BibTeX download of the reading list. Each has its own RSS feed: news.xml and research.xml.",
+   "link": "research.html"
+  },
+  {
+   "date": "2026-12-10",
    "title": "Hospital figures updated to HCAI's audited FY2024 data",
    "what": "Hospital pages, the explorer, the map and charts now use HCAI's audited October 2026 re-release of FY2024 instead of the preliminary extract, so FY2024 is no longer marked preliminary. Headline medians did not change; three hospitals moved from investor-owned to nonprofit, and some hospitals' births, discharges and payer shares were revised. FY2025 will be added once most hospitals' reports are final.",
    "link": "explorer.html"

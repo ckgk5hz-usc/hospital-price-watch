@@ -327,6 +327,7 @@ listpage('briefs.html', 'Issue briefs on California hospital finances and prices
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'news'))
 import build_news
 _news_stats = build_news.build(os.getcwd(), H, head, header, tail, write, TOPICS, BRIEFS, BRIEFS_ALSO)
+import rss; rss.write(os.getcwd(), BASE)
 import research_page
 print('research', research_page.build(os.getcwd(), H, head, header, tail, write, RESEARCH, BRIEFS))
 
