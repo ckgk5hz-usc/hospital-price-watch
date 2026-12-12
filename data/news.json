@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T12:07:07+00:00",
+ "generated": "2026-12-12T12:21:58+00:00",
  "mode": "rules-only (no ANTHROPIC_API_KEY)",
  "model": null,
  "feeds": [
@@ -31,9 +31,9 @@
    "id": "fierce",
    "name": "Fierce Healthcare",
    "url": "https://www.fiercehealthcare.com/rss/xml",
-   "ok": true,
-   "items": 25,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "id": "stat",
@@ -124,8 +124,29 @@
    "error": null
   }
  ],
- "count": 381,
+ "count": 388,
  "items": [
+  {
+   "id": "b664a1afe32d",
+   "title": "Journalists Assess Healthcare Costs, Your Measles Risk, and a Maternal Health Deficit",
+   "url": "https://kffhealthnews.org/on-air/december-12-2026-high-healthcare-costs-measles-maternal-health/",
+   "source": "KFF Health News",
+   "date": "2026-12-12",
+   "summary": "KFF Health News journalists made the rounds on national and local media recently to discuss topical stories. Here’s a collection of their appearances.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "prices"
+   ],
+   "subtopics": [
+    "prices/affordability-spending"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-12T12:21:58+00:00",
+   "section": "news",
+   "type": "News"
+  },
   {
    "id": "d06a9aa15db9",
    "title": "STAT+: Average health care CEO pay jumps 19% as execs take home a collective $4.3 billion",
@@ -144,6 +165,117 @@
    "verified_by": "rules-only",
    "link_ok": true,
    "fetched_at": "2026-12-11T12:07:07+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "4479257a4247",
+   "title": "About Six in Ten Surveyed Hospitals Used AI for Billing or Claims Purposes in 2025",
+   "url": "https://www.kff.org/health-costs/about-six-in-ten-surveyed-hospitals-used-ai-for-billing-or-claims-purposes-in-2025/",
+   "source": "KFF",
+   "date": "2026-12-11",
+   "summary": "This analysis describes the extent to which hospitals have adopted AI for billing and claims purposes, using data from the 2025 American Hospital Association (AHA) Information Technology (IT) Survey.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance"
+   ],
+   "subtopics": [
+    "insurance/denials-prior-auth"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-12T12:21:58+00:00",
+   "section": "research",
+   "type": "Analysis"
+  },
+  {
+   "id": "e5840e684260",
+   "title": "Half of state Medicaid programs expect budget deficits in 2027: KFF",
+   "url": "https://www.healthcaredive.com/news/half-of-state-medicaid-programs-expect-budget-deficits-in-2027-kff/877094/",
+   "source": "Healthcare Dive",
+   "date": "2026-12-11",
+   "summary": "Enrollment in Medicaid is projected to fall next year even as spending continues to grow, leaving states “almost certain” they will face a budget shortfall, according to the report.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "finances",
+    "access",
+    "policy"
+   ],
+   "subtopics": [
+    "finances/distress-layoffs",
+    "access/medicaid-cuts",
+    "policy/state-policy"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-12T12:21:58+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "8f75a2ef7422",
+   "title": "Adventist Health to sell planned hospital site in Hawaii",
+   "url": "https://www.beckershospitalreview.com/capital/adventist-health-to-sell-planned-hospital-site-in-hawaii/",
+   "source": "Becker's Hospital Review",
+   "date": "2026-12-11",
+   "summary": "Roseville, Calif.-based Adventist Health is selling an east coast Oahu property where it had planned to build a new hospital campus. The system’s Kailua hospital will stay open, an Adventist Health spokesperson told Becker’s. The property is the former Hawaii Loa campus of Hawaii Pacific University…",
+   "place": "california",
+   "state": null,
+   "topics": [
+    "markets"
+   ],
+   "subtopics": [
+    "markets/mergers"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-12T12:21:58+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "282e9889f5ab",
+   "title": "GWU’s physician group saved from closure in revised UHS deal",
+   "url": "https://www.beckershospitalreview.com/hospital-transactions-and-valuation/gwus-physician-group-saved-from-closure-in-revised-deal/",
+   "source": "Becker's Hospital Review",
+   "date": "2026-12-11",
+   "summary": "Washington, D.C., Attorney General Brian Schwalb has required George Washington University and King of Prussia, Pa.-based Universal Health Services to change the terms of UHS’ takeover of GW’s Medical Faculty Associates, the District’s largest physician practice group, according to a Dec. 11 news…",
+   "place": "state",
+   "state": "Pennsylvania",
+   "topics": [
+    "markets",
+    "access"
+   ],
+   "subtopics": [
+    "markets/physician-practices",
+    "access/medicaid-cuts"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-12T12:21:58+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "7799a1d8b1b6",
+   "title": "Medi-Cal is changing in 2027. 5 things you need to know about the new rules",
+   "url": "https://calmatters.org/health/2026/12/medi-cal-work-requirements-2027-changes/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+   "source": "CalMatters",
+   "date": "2026-12-11",
+   "summary": "On Thursdays, Hailey Moreno lines up in the parking lot of New Kingdom Church in Fresno to retrieve boxes of food for her clients: Medi-Cal enrollees who don’t have a ride to the food pantry. Lately, she’s also been helping people polish their resumes and search for extra work or volunteer hours.…",
+   "place": "california",
+   "state": null,
+   "topics": [
+    "access"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-12T12:21:58+00:00",
    "section": "news",
    "type": "News"
   },
@@ -282,6 +414,30 @@
    "verified_by": "rules-only",
    "link_ok": true,
    "fetched_at": "2026-12-11T12:07:07+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "885223f0aa23",
+   "title": "Humana issues rosy earnings outlook despite Medicare Advantage risks",
+   "url": "https://www.healthcaredive.com/news/humana-issues-rosy-earnings-outlook-despite-medicare-advantage-risks/877009/",
+   "source": "Healthcare Dive",
+   "date": "2026-12-10",
+   "summary": "During a Thursday investor day, Humana sketched its path towards profit growth in 2027 and beyond. CMS proposals could throw a wrench in the works.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "finances",
+    "insurance"
+   ],
+   "subtopics": [
+    "finances/margins-profits",
+    "insurance/medicare-advantage",
+    "insurance/insurer-performance"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-12T12:21:58+00:00",
    "section": "news",
    "type": "News"
   },
@@ -8605,7 +8761,7 @@
   }
  ],
  "sections": {
-  "news": 259,
-  "research": 117
+  "news": 265,
+  "research": 118
  }
 }
