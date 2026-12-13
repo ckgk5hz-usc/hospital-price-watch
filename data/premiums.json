@@ -1,11 +1,24 @@
 {
- "generated": "2026-12-12T12:22:07+00:00",
+ "generated": "2026-12-13T10:02:56+00:00",
  "queries": 109,
  "failed_queries": [
   "Fierce Healthcare"
  ],
- "count": 192,
+ "count": 193,
  "items": [
+  {
+   "id": "6bc7fb01e49f",
+   "title": "California bill would reopen Medi-Cal enrollment to undocumented adults",
+   "source": "The Mercury News",
+   "date": "2026-12-12",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWTllY01pOUVNQ0N2UzBUOVlOYUJtQTJ4WDNlb2dWN0NnR3djcEVaTmN4dEFjWFFCcFZKZWJDTzBjX1FMZmJuazhQR0NWQjdGZTVYSFltLVo0ZTBtVE1wTi13V0lxYWE2TjNKTWdKdl9uVnE3Um1fdGFOR1laWXZucERXQ0FLMVBjMGpTTm40eC11VHI5bU40OVZB?oc=5",
+   "place": "california",
+   "state": null,
+   "figure": null,
+   "found_via": "California",
+   "kind": "cost",
+   "tier": "metro"
+  },
   {
    "id": "507fd609ba7e",
    "title": "Long Beach lawmaker introduces bill to reopen Medi-Cal coverage to undocumented immigrants",
