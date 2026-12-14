@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T10:02:50+00:00",
+ "generated": "2026-12-14T02:31:59+00:00",
  "mode": "rules-only (no ANTHROPIC_API_KEY)",
  "model": null,
  "feeds": [
@@ -31,9 +31,9 @@
    "id": "fierce",
    "name": "Fierce Healthcare",
    "url": "https://www.fiercehealthcare.com/rss/xml",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "items": 25,
+   "error": null
   },
   {
    "id": "stat",
@@ -124,8 +124,31 @@
    "error": null
   }
  ],
- "count": 388,
+ "count": 389,
  "items": [
+  {
+   "id": "961dff143b8b",
+   "title": "Congress Can Tackle Health Care Affordability Right Away",
+   "url": "https://chir.georgetown.edu/congress-can-tackle-health-care-affordability-right-away/",
+   "source": "Georgetown CHIR",
+   "date": "2026-12-13",
+   "summary": "With health care affordability top-of-mind for voters and policymakers, Congress can take important steps to improve coverage and lower consumers' costs while addressing the underlying drivers of health care spending. In this blog, CHIR experts share specific strategies—including capping…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "prices",
+    "policy"
+   ],
+   "subtopics": [
+    "prices/affordability-spending",
+    "policy/congress"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-14T02:31:59+00:00",
+   "section": "research",
+   "type": "Analysis"
+  },
   {
    "id": "b664a1afe32d",
    "title": "Journalists Assess Healthcare Costs, Your Measles Risk, and a Maternal Health Deficit",
@@ -8762,6 +8785,6 @@
  ],
  "sections": {
   "news": 265,
-  "research": 118
+  "research": 119
  }
 }
