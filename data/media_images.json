@@ -51,6 +51,10 @@
 "checked": "2026-12-04",
 "img": "https://kffhealthnews.org/wp-content/uploads/sites/8/2026/12/kim-cuban.jpg"
 },
+"https://kffhealthnews.org/medicaid/medicaid-work-requirements-federal-delay-states-uninsured-red-tape/": {
+"checked": "2026-12-15",
+"img": "https://kffhealthnews.org/wp-content/uploads/sites/8/2026/12/Medicaid-work-requirements-featured-lo.jpg"
+},
 "https://kffhealthnews.org/medicaid/seiu-uhw-union-healthcare-industry-california-ballot-initiatives-clinic-executive-pay/": {
 "checked": "2026-12-04",
 "img": "https://kffhealthnews.org/wp-content/uploads/sites/8/2026/06/GettyImages-1411010011-resized.jpg"
@@ -119,29 +123,17 @@
 "checked": "2026-12-04",
 "img": "https://www.kff.org/wp-content/uploads/sites/7/2025/10/251010_EHBS_FI.png"
 },
-"https://www.kff.org/health-costs/about-six-in-ten-surveyed-hospitals-used-ai-for-billing-or-claims-purposes-in-2025/": {
-"checked": "2026-12-12",
-"img": "https://www.kff.org/wp-content/uploads/sites/7/2026/12/Ut6eR-about-6-in-10-surveyed-hospitals-used-artificial-intelligence-for-billing-or-claims-purposes-in-2025-.png"
-},
 "https://www.kff.org/health-costs/hospital-prices-have-risen-much-faster-for-private-insurance-than-medicare-since-2019/": {
 "checked": "2026-12-04",
 "img": "https://www.kff.org/wp-content/uploads/sites/7/2026/05/Hospital-Prices-Have-Risen-Much-Faster-for-Private-Insurance-Than-Medicare-Since-2019_FI.png"
 },
-"https://www.kff.org/medicaid/medicaid-50-state-medicaid-budget-survey-fy-2026-2027/": {
-"checked": "2026-12-10",
-"img": "https://www.kff.org/wp-content/uploads/sites/7/2026/12/261203_Medicaid-Budget-Survey-2026-2027-Key-Themes_FI-1.png"
-},
-"https://www.kff.org/medicaid/medicaid-enrollment-spending-growth-fy-2026-2027/": {
-"checked": "2026-12-10",
-"img": "https://www.kff.org/wp-content/uploads/sites/7/2026/12/Medicaid-SE-FY2627-2.png"
-},
-"https://www.kff.org/medicaid/medicaid-spending-growth-of-8-2-projected-for-state-fiscal-year-2027-as-budget-pressures-grow-and-enrollment-continues-to-decline/": {
-"checked": "2026-12-10",
-"img": "https://www.kff.org/wp-content/uploads/sites/7/2024/01/kff-news-release-4-2.jpg"
-},
 "https://www.kff.org/medicaid/pauses-in-federal-medicaid-funding-for-minnesota-a-timeline-of-events/": {
 "checked": "2026-12-04",
 "img": "https://www.kff.org/wp-content/uploads/sites/7/2026/12/Pauses-in-Federal-Medicaid-Funding-7.png"
+},
+"https://www.kff.org/medicare/how-much-do-people-with-medicare-pay-for-coverage/": {
+"checked": "2026-12-15",
+"img": "https://www.kff.org/wp-content/uploads/sites/7/2026/12/Medicare-Beneficiaries-with-Incomes-Above-112000-Per-Person-Pay-an-Income-Related-Monthly-Adjustment-to-the-Standard-Part-B-Premium_FI.png"
 },
 "https://www.ktvu.com/video/1729524": {
 "checked": "2026-12-04",
@@ -174,5 +166,9 @@
 "https://www.statnews.com/2026/12/11/health-care-affordability-ceo-compensation-tops-4-billion-dollars/?utm_campaign=rss": {
 "checked": "2026-12-11",
 "img": "https://www.statnews.com/wp-content/uploads/2026/12/STAT_CEOPay_StockPayout_F1_3000-1024x576.jpg"
+},
+"https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/?utm_campaign=rss": {
+"checked": "2026-12-15",
+"img": "https://www.statnews.com/wp-content/uploads/2026/12/IMG_2209-1024x576.jpg"
 }
 }

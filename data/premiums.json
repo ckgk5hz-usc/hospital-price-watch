@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-14T02:32:10+00:00",
+ "generated": "2026-12-15T08:45:17+00:00",
  "queries": 109,
  "failed_queries": [],
- "count": 193,
+ "count": 194,
  "items": [
   {
    "id": "6bc7fb01e49f",
@@ -432,6 +432,19 @@
    "found_via": "Colorado",
    "kind": "premium",
    "tier": "metro"
+  },
+  {
+   "id": "4694fbba6e5f",
+   "title": "ACA premiums climb as midterm voters weigh costs",
+   "source": "Healthcare Finance News",
+   "date": "2026-11-02",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWkFUUF85RUMyWnV4TVJYeVNSVjlENUZWTVA1X2wyX1EwdlRLRUZQaUhSNE5oeE1fbll0Vzl3Z2h0LS1wSk14enY3WFZVZnZOa3FjaXZiV3lMdWlPdUIyZFNoaVVfUDhSS3BndFdKR19sbUFZMEpDVjRRSHNFQXNjb0FwQS1tUFQxeDlpVGpVdFh2dw?oc=5",
+   "place": "national",
+   "state": null,
+   "figure": null,
+   "found_via": "National",
+   "kind": "premium",
+   "tier": "trade"
   },
   {
    "id": "355b518c0f3f",

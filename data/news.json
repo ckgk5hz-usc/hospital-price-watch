@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T02:31:59+00:00",
+ "generated": "2026-12-15T08:45:05+00:00",
  "mode": "rules-only (no ANTHROPIC_API_KEY)",
  "model": null,
  "feeds": [
@@ -124,8 +124,119 @@
    "error": null
   }
  ],
- "count": 389,
+ "count": 394,
  "items": [
+  {
+   "id": "58375b018a5b",
+   "title": "UnitedHealth beats Justice Department in long-running Medicare Advantage fraud case",
+   "url": "https://www.beckershospitalreview.com/legal-regulatory-issues/unitedhealth-beats-justice-department-in-long-running-medicare-advantage-fraud-case/",
+   "source": "Becker's Hospital Review",
+   "date": "2026-12-15",
+   "summary": "A federal judge has thrown out a 15-year-old lawsuit from the Justice Department that accused UnitedHealth Group of keeping more than $2 billion in Medicare Advantage overpayments. U.S. District Judge Fernando Olguin of the Central District of California dismissed the case with prejudice Dec. 14…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance",
+    "policy"
+   ],
+   "subtopics": [
+    "insurance/medicare-advantage",
+    "insurance/insurer-performance",
+    "policy/courts-enforcement"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-15T08:45:05+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "39c4e80e23c8",
+   "title": "Medicaid, a Key US Safety Net, Is Already Fraying Under Trump’s Work Rules",
+   "url": "https://kffhealthnews.org/medicaid/medicaid-work-requirements-federal-delay-states-uninsured-red-tape/",
+   "source": "KFF Health News",
+   "date": "2026-12-14",
+   "summary": "Millions of Americans have turned to Medicaid after life-altering medical diagnoses or job loss. President Donald Trump’s signature tax-and-domestic-policy law is poised to tear a hole in that safety net.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "access"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts",
+    "access/rural-safety-net"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-15T08:45:05+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "3384a22837ee",
+   "title": "How Much Do People with Medicare Pay for Coverage?",
+   "url": "https://www.kff.org/medicare/how-much-do-people-with-medicare-pay-for-coverage/",
+   "source": "KFF",
+   "date": "2026-12-14",
+   "summary": "While Medicare covers a wide range of health care services, Medicare beneficiaries generally pay out-of-pocket for their monthly premiums, deductibles, and cost sharing for Medicare covered services. This brief provides an overview of the costs faced by Medicare beneficiaries in traditional…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance"
+   ],
+   "subtopics": [
+    "insurance/coverage-insurers"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-15T08:45:05+00:00",
+   "section": "research",
+   "type": "Analysis"
+  },
+  {
+   "id": "7f0041e2efcd",
+   "title": "Congress eyes standalone healthcare package after stopgap fizzle",
+   "url": "https://www.healthcaredive.com/news/congress-healthcare-package-stopgap-fizzle-year-end/877184/",
+   "source": "Healthcare Dive",
+   "date": "2026-12-14",
+   "summary": "On Saturday, President Donald Trump signed a bill funding the government through mid-March that had been stripped of most healthcare provisions. Lawmakers have less than a week to act if they want them passed.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "policy",
+    "insurance"
+   ],
+   "subtopics": [
+    "policy/congress",
+    "insurance/coverage-insurers"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-15T08:45:05+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "9a2002e359a9",
+   "title": "AI could make the biggest impact at safety-net hospitals. Can they implement it safely?",
+   "url": "https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/?utm_campaign=rss",
+   "source": "STAT",
+   "date": "2026-12-14",
+   "summary": "AI could be a boon to safety-net hospitals. But with fewer resources, can they implement it safely?",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "access"
+   ],
+   "subtopics": [
+    "access/rural-safety-net"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-15T08:45:05+00:00",
+   "section": "news",
+   "type": "News"
+  },
   {
    "id": "961dff143b8b",
    "title": "Congress Can Tackle Health Care Affordability Right Away",
@@ -8784,7 +8895,7 @@
   }
  ],
  "sections": {
-  "news": 265,
-  "research": 119
+  "news": 269,
+  "research": 120
  }
 }
