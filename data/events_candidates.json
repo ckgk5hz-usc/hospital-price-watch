@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T23:54:55+00:00",
+ "generated": "2026-12-15T10:59:30+00:00",
  "feeds": [
   {
    "feed": "https://schaeffer.usc.edu/feed/",
@@ -14,7 +14,7 @@
   {
    "feed": "https://news.google.com/rss/search?q=%22Glenn%20Melnick%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "items": 21
+   "items": 20
   },
   {
    "feed": "https://news.google.com/rss/search?q=Melnick%20USC%20hospital&hl=en-US&gl=US&ceid=US:en",
@@ -24,7 +24,7 @@
   {
    "feed": "https://news.google.com/rss/search?q=Melnick%20%22health%20economist%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "items": 8
+   "items": 7
   }
  ],
  "candidates": []
