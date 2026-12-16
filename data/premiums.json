@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-15T08:45:17+00:00",
+ "generated": "2026-12-16T05:04:56+00:00",
  "queries": 109,
  "failed_queries": [],
- "count": 194,
+ "count": 196,
  "items": [
+  {
+   "id": "a4466ffc3235",
+   "title": "Nevada Health Link 2027 sign-ups dip as premiums rise; open enrollment extended to Jan. 31",
+   "source": "Nevada Current",
+   "date": "2026-12-15",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU094STVvUDhlbmlsZ280ZVlVWmRMMEM4MnFZb0ZsT1pQd09MU3I1WEhUU0NFRmxwdnQ0YTRIYWxMT0FTb1lHZk1XQ2wtSktPSDYzWGx3a0pWaUU4YXkzQzhwRm05ZkNIandVZGY5S1BVTzl5TlFoaU1yR1Y0LWcwMVpNb2VsRTlWY2JGNllOdm4tdVdDTmFTdHpEaWcxV0tHekJNRGIwenlQMlMyMWZCZTRLUU9JSDRPdldLaWVZVlFUUHB6?oc=5",
+   "place": "state",
+   "state": "Nevada",
+   "figure": null,
+   "found_via": "Georgia",
+   "kind": "premium",
+   "tier": "nonprofit"
+  },
   {
    "id": "6bc7fb01e49f",
    "title": "California bill would reopen Medi-Cal enrollment to undocumented adults",
@@ -289,6 +302,19 @@
    "found_via": "direct feed",
    "kind": "premium",
    "tier": "national"
+  },
+  {
+   "id": "aed5d71b3e32",
+   "title": "Health insurance premiums in Mass. climb 38% since 2019, outpacing the national average, report finds",
+   "source": "The Boston Globe",
+   "date": "2026-11-10",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSFg3M1M0aG5kNXZoNFcxYnZhN0dIXzUyRzFzY2xwVnBzTUJ0cy1QUGlXWnp1WUg3SXVIN0ExWTdlckpjVmdUM1VqOE5oTDJvWjY4cW1HWkRycnI2QXJlY2Q2TGJrTkFBVEtzY19OWUZaNnBtY0xwb3dNb0FTbXl2T1V0MHk0RE1hZGNLTDQybFRaUnJjalZBMVhUY2pLLW94TVRXQVotdmoxVGF1YTlxUmNOQ3lmTm4xemJtREVuaGY0alRyTWdCMzZ5V3ljX1Ywd2s1bmFB?oc=5",
+   "place": "state",
+   "state": "Massachusetts",
+   "figure": "38%",
+   "found_via": "Massachusetts",
+   "kind": "premium",
+   "tier": "metro"
   },
   {
    "id": "c3a3fe0ea13a",

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T08:45:05+00:00",
+ "generated": "2026-12-16T05:04:44+00:00",
  "mode": "rules-only (no ANTHROPIC_API_KEY)",
  "model": null,
  "feeds": [
@@ -124,7 +124,7 @@
    "error": null
   }
  ],
- "count": 394,
+ "count": 400,
  "items": [
   {
    "id": "58375b018a5b",
@@ -147,6 +147,256 @@
    "verified_by": "rules-only",
    "link_ok": null,
    "fetched_at": "2026-12-15T08:45:05+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "055ea96a9296",
+   "title": "The Hyde Amendment and Coverage for Abortion Services Under Medicaid in",
+   "url": "https://www.kff.org/womens-health-policy/the-hyde-amendment-and-coverage-for-abortion-services-under-medicaid-in-the-post-roe-era/",
+   "source": "KFF",
+   "date": "2026-12-15",
+   "summary": "This brief details the federal programs that are affected by the Hyde Amendment and laws and regulations that have a similar goal, provides estimates on the share of women insured by Medicaid affected by the law, reviews the impact of the law on their access to abortion services, and discusses the…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "access"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-16T05:04:44+00:00",
+   "section": "research",
+   "type": "Analysis"
+  },
+  {
+   "id": "c879994d87fb",
+   "title": "Most hospitals use AI for billing, sparking questions about healthcare costs: KFF",
+   "url": "https://www.healthcaredive.com/news/most-hospitals-use-ai-for-billing-sparking-questions-about-healthcare-cost/877371/",
+   "source": "Healthcare Dive",
+   "date": "2026-12-15",
+   "summary": "Large hospitals, nonprofits and Epic users are more likely to report using AI for billing, according to the KFF. But ongoing adoption continues to raise questions about the technology’s impact on healthcare costs.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "prices",
+    "finances"
+   ],
+   "subtopics": [
+    "prices/affordability-spending",
+    "finances/margins-profits"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-16T05:04:44+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "0b11cd3a7268",
+   "title": "31 states opt to push back Medicaid work requirements: KFF",
+   "url": "https://www.healthcaredive.com/news/31-states-opt-to-push-back-medicaid-work-requirements-kff/877363/",
+   "source": "Healthcare Dive",
+   "date": "2026-12-15",
+   "summary": "More than half of U.S. states will delay Medicaid work requirements by six months amid growing concerns over the rules' impact. A dozen states, however, still plan to meet the Jan. 1 deadline.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "access",
+    "policy"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts",
+    "policy/state-policy"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-16T05:04:44+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "0177ca3b0826",
+   "title": "Early signs of ACA enrollment losses as US hits deadline for Jan. 1 coverage",
+   "url": "https://www.healthcaredive.com/news/early-signs-of-aca-enrollment-losses-as-us-hits-deadline-for-jan-1-coverag/877200/",
+   "source": "Healthcare Dive",
+   "date": "2026-12-15",
+   "summary": "As the federal window for sign-ups draws to a close, early data from states shows slower enrollment — a worrying trend experts chalk up to the Trump administration’s anti-fraud push.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance"
+   ],
+   "subtopics": [
+    "insurance/marketplace-premiums"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-16T05:04:44+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "2a87f45af818",
+   "title": "UnitedHealth wins dismissal of DOJ Medicare fraud case",
+   "url": "https://www.healthcaredive.com/news/unitedhealth-doj-medicare-fraud-case-dismissed-ma-overbilling/877337/",
+   "source": "Healthcare Dive",
+   "date": "2026-12-15",
+   "summary": "A California judge tossed out the case on Monday, ruling the DOJ’s evidence was “speculative and insufficient.” It’s a big legal victory for UnitedHealth, and one that could hamstring regulators’ future attempts to prove Medicare fraud.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance",
+    "policy"
+   ],
+   "subtopics": [
+    "insurance/coverage-insurers",
+    "insurance/insurer-performance",
+    "policy/courts-enforcement"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-16T05:04:44+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "02e32591bfa6",
+   "title": "Insurers set for a 'neutral' 2027 outlook as cost management efforts take effect: Fitch Ratings",
+   "url": "https://www.fiercehealthcare.com/payers/insurers-set-neutral-2027-outlook-cost-management-efforts-take-effect-fitch-ratings",
+   "source": "Fierce Healthcare",
+   "date": "2026-12-15",
+   "summary": "Fitch Ratings has assigned insurers a \"neutral\" outlook for 2027, with rising medical costs set to carry forward as the primary pressure point for the industry.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "finances",
+    "insurance",
+    "prices"
+   ],
+   "subtopics": [
+    "finances/margins-profits",
+    "insurance/coverage-insurers",
+    "prices/affordability-spending"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-16T05:04:44+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "470e9475a302",
+   "title": "Court dismisses $2.1B Medicare Advantage fraud suit against UnitedHealth Group",
+   "url": "https://www.fiercehealthcare.com/payers/court-dismisses-21b-medicare-advantage-fraud-suit-against-unitedhealth-group",
+   "source": "Fierce Healthcare",
+   "date": "2026-12-15",
+   "summary": "UnitedHealth Group emerged victorious in a long-running lawsuit over an alleged $2.1 billion in Medicare fraud.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance",
+    "policy"
+   ],
+   "subtopics": [
+    "insurance/medicare-advantage",
+    "insurance/insurer-performance",
+    "policy/courts-enforcement"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-16T05:04:44+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "7ff3c89733d0",
+   "title": "Opinion: Medical school should split into physician and surgery tracks",
+   "url": "https://www.statnews.com/2026/12/15/medical-school-physician-surgery-tracks-proposal/?utm_campaign=rss",
+   "source": "STAT",
+   "date": "2026-12-15",
+   "summary": "\"At what point does mutual understanding between physicians and surgeons compromise foundational learning of each discipline?\"",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "access"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-16T05:04:44+00:00",
+   "section": "news",
+   "type": "Commentary"
+  },
+  {
+   "id": "6d7bc92721bd",
+   "title": "STAT+: UnitedHealth wins dismissal of Medicare Advantage fraud lawsuit",
+   "url": "https://www.statnews.com/2026/12/15/medicare-advantage-lawsuit-dismissal-unitedhealth-justice-department/?utm_campaign=rss",
+   "source": "STAT",
+   "date": "2026-12-15",
+   "summary": "A judge has tossed out a federal lawsuit against UnitedHealth Group over Medicare Advantage payments, a major victory for the insurer.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance",
+    "policy"
+   ],
+   "subtopics": [
+    "insurance/medicare-advantage",
+    "insurance/insurer-performance",
+    "policy/courts-enforcement"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-16T05:04:44+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "b08a3223ce0b",
+   "title": "Hackensack Meridian CEO on healthcare affordability: ‘We need to start from scratch’",
+   "url": "https://www.beckershospitalreview.com/hospital-management-administration/hackensack-meridian-ceo-on-healthcare-affordability-we-need-to-start-from-scratch/",
+   "source": "Becker's Hospital Review",
+   "date": "2026-12-15",
+   "summary": "The healthcare affordability crisis is serious but solvable, according to Bob Garrett, president and CEO of Edison, N.J.-based Hackensack Meridian Health. Mr. Garrett spoke at the Wall Street Journal Leadership Institute CEO Council Summit, which took place Dec. 7-8, and shared his views on what it…",
+   "place": "state",
+   "state": "New Jersey",
+   "topics": [
+    "prices"
+   ],
+   "subtopics": [
+    "prices/affordability-spending"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-16T05:04:44+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "e3d33e71ec59",
+   "title": "The Affordable Care Act exchanges are shrinking",
+   "url": "https://www.axios.com/2026/12/15/affordable-care-act-exchanges-shrinking",
+   "source": "Axios",
+   "date": "2026-12-15",
+   "summary": "Individual marketplace enrollment fell by more than 5 million this year, according to a new analysis, and all signs point to further shrinkage on Affordable Care Act exchanges next year. Why it matters: It's the largest drop since the ACA marketplaces opened, and it's at least partly due to the…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "prices",
+    "insurance"
+   ],
+   "subtopics": [
+    "prices/affordability-spending",
+    "insurance/marketplace-premiums"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-16T05:04:44+00:00",
    "section": "news",
    "type": "News"
   },
@@ -234,6 +484,29 @@
    "verified_by": "rules-only",
    "link_ok": true,
    "fetched_at": "2026-12-15T08:45:05+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "a3641b9cae98",
+   "title": "Portfolio editing may be the next big trend in healthcare M&A: PwC",
+   "url": "https://www.fiercehealthcare.com/finance/portfolio-editing-may-be-next-big-trend-healthcare-ma-pwc",
+   "source": "Fierce Healthcare",
+   "date": "2026-12-14",
+   "summary": "As rising costs continue to pressure healthcare organizations, determining the strongest portfolio may become the more effective strategy compared to simply building scale, according to a new report.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "markets",
+    "prices"
+   ],
+   "subtopics": [
+    "markets/mergers",
+    "prices/affordability-spending"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-16T05:04:44+00:00",
    "section": "news",
    "type": "News"
   },
@@ -8787,115 +9060,10 @@
    "fetched_at": "2026-10-20T22:47:41+00:00",
    "section": "research",
    "type": "Peer-reviewed"
-  },
-  {
-   "id": "57c6d4b3f3b9",
-   "title": "Medicaid Maternity Care Payment Reform: Overview of State Value-Based Models",
-   "url": "https://nashp.org/medicaid-maternity-care-payment-reform-overview-of-state-value-based-models/",
-   "source": "National Academy for State Health Policy",
-   "date": "2026-09-14",
-   "summary": "Learn how states are using maternity-specific Medicaid value-based payment strategies to control costs, improve care quality, and strengthen perinatal outcomes.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "access"
-   ],
-   "subtopics": [
-    "access/medicaid-cuts",
-    "access/closures-service-cuts"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-20T22:46:54+00:00",
-   "section": "research",
-   "type": "Analysis"
-  },
-  {
-   "id": "b1fc867692e2",
-   "title": "North Carolina Integrates Care for Children and Youth with Chronic and Complex Needs through Tailored Medicaid Managed Care Plans",
-   "url": "https://nashp.org/north-carolina-integrates-care-for-children-and-youth-with-chronic-and-complex-needs-through-tailored-medicaid-managed-care-plans/",
-   "source": "National Academy for State Health Policy",
-   "date": "2026-09-14",
-   "summary": "Explore how North Carolina’s Tailored Plans improve care for children with I/DD and behavioral health conditions.",
-   "place": "state",
-   "state": "North Carolina",
-   "topics": [
-    "access"
-   ],
-   "subtopics": [
-    "access/medicaid-cuts"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-20T22:46:54+00:00",
-   "section": "research",
-   "type": "Analysis"
-  },
-  {
-   "summary": "",
-   "state": null,
-   "verified_by": "hand-checked",
-   "link_ok": true,
-   "fetched_at": "2026-10-12",
-   "curated": true,
-   "id": "3db565c3c1fd",
-   "title": "Insurer markups only a small part of premium increases",
-   "url": "https://www.axios.com/2026/09/09/health-insurance-markups-premiums",
-   "source": "Axios",
-   "date": "2026-09-09",
-   "place": "national",
-   "topics": [
-    "insurance"
-   ],
-   "section": "news",
-   "type": "News"
-  },
-  {
-   "summary": "",
-   "state": null,
-   "verified_by": "hand-checked",
-   "link_ok": true,
-   "fetched_at": "2026-10-12",
-   "curated": true,
-   "id": "76e1f97e75e0",
-   "title": "Increases in healthcare spending the largest driver behind premium growth: Yale study",
-   "url": "https://www.fiercehealthcare.com/payers/increases-healthcare-spending-largest-driver-behind-premium-growth-yale-study",
-   "source": "Fierce Healthcare",
-   "date": "2026-09-05",
-   "place": "national",
-   "topics": [
-    "insurance",
-    "prices"
-   ],
-   "section": "news",
-   "type": "News"
-  },
-  {
-   "id": "d7802acf01d5",
-   "title": "Listening to the Frontlines: Kaiser Permanente’s Lessons on Integrating Doulas for Medi-Cal",
-   "url": "https://www.chcf.org/blog/2026/08/20/kaiser-permanente-doulas-medi-cal/",
-   "source": "California Health Care Foundation",
-   "date": "2026-08-20",
-   "summary": "Kaiser Permanente's experience with California's doula benefit reveals the importance of listening to the people closest to the work.",
-   "place": "california",
-   "state": null,
-   "topics": [
-    "access",
-    "insurance"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": true,
-   "fetched_at": "2026-10-13T01:05:12+00:00",
-   "subtopics": [
-    "access/medicaid-cuts",
-    "insurance/insurer-performance"
-   ],
-   "section": "research",
-   "type": "Commentary"
   }
  ],
  "sections": {
-  "news": 269,
-  "research": 120
+  "news": 278,
+  "research": 118
  }
 }
