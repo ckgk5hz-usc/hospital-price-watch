@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-16T05:04:56+00:00",
+ "generated": "2026-12-16T20:20:49+00:00",
  "queries": 109,
  "failed_queries": [],
- "count": 196,
+ "count": 197,
  "items": [
+  {
+   "id": "77b20b5b3f67",
+   "title": "Without Federal Action, Consumers Can Expect Higher Premiums and Loss of Coverage in 2027",
+   "source": "Commonwealth Fund",
+   "date": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMW1ZNFdMc2ppN2d1NzJfb3g0TDJFVnh5SzBpVzVPcDlkbnFZV1RRa2ZQakdITGxxRG5MM1pST2ZuUUxfZU5iU3VILU9ISDI0NkpwbUNDLTFxdU5jeDlHaG5wdmRkNnRwY1RaTTlnOEFEcEVfTmkzUEdsdDByVnJIc3dGRnV5WWNNN3dVZEszd0dTRnJEUlBldl9qV3ByTWNnak9QTF8wYUNVNHJIZG1GX0tBaHlGUlFlSTBQWEluR1hVY0U?oc=5",
+   "place": "national",
+   "state": null,
+   "figure": null,
+   "found_via": "Georgia",
+   "kind": "premium",
+   "tier": "research"
+  },
   {
    "id": "a4466ffc3235",
    "title": "Nevada Health Link 2027 sign-ups dip as premiums rise; open enrollment extended to Jan. 31",

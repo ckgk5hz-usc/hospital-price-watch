@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T05:04:44+00:00",
+ "generated": "2026-12-16T20:20:36+00:00",
  "mode": "rules-only (no ANTHROPIC_API_KEY)",
  "model": null,
  "feeds": [
@@ -126,6 +126,102 @@
  ],
  "count": 400,
  "items": [
+  {
+   "id": "5955485477c2",
+   "title": "How Indiana Businesses Got Republicans and Democrats To Tackle Hospital Prices",
+   "url": "https://kffhealthnews.org/health-care-costs/indiana-hospital-price-cap-tax-exempt-nonprofit-law-republicans-democrats/",
+   "source": "KFF Health News",
+   "date": "2026-12-16",
+   "summary": "Pushed by business leaders struggling with healthcare costs, Indiana legislators passed a law that threatens the tax-exempt status of major hospital systems that don’t meet price limits set by the state.",
+   "place": "state",
+   "state": "Indiana",
+   "topics": [
+    "prices",
+    "finances"
+   ],
+   "subtopics": [
+    "prices/price-transparency",
+    "prices/commercial-rates",
+    "finances/nonprofit-status"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-16T20:20:36+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "5a7003843e47",
+   "title": "CMS extends ACA enrollment deadline to Dec. 22",
+   "url": "https://www.fiercehealthcare.com/regulatory/cms-extends-aca-enrollment-deadline-dec-22",
+   "source": "Fierce Healthcare",
+   "date": "2026-12-16",
+   "summary": "The Trump administration has quietly extended the deadline for initial sign ups on the Affordable Care Act's exchanges.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance",
+    "policy",
+    "prices"
+   ],
+   "subtopics": [
+    "insurance/marketplace-premiums",
+    "policy/federal-rules",
+    "prices/affordability-spending"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-16T20:20:36+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "9406f7c148a1",
+   "title": "Elevance Health launches new, deductible-free employer plan offering",
+   "url": "https://www.fiercehealthcare.com/payers/elevance-health-launches-new-deductible-free-employer-plan-offering",
+   "source": "Fierce Healthcare",
+   "date": "2026-12-16",
+   "summary": "Elevance Health is joining the wave of deductible-free alternative health plans with the launch of its new Clear Choice Flex offering.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance"
+   ],
+   "subtopics": [
+    "insurance/employer-coverage",
+    "insurance/insurer-performance"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-16T20:20:36+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "d9a8578219fc",
+   "title": "Maryland awards $25M to safety-net clinics ahead of Medicaid coverage losses",
+   "url": "https://www.beckershospitalreview.com/finance/maryland-awards-25m-to-safety-net-clinics-ahead-of-medicaid-coverage-losses/",
+   "source": "Becker's Hospital Review",
+   "date": "2026-12-16",
+   "summary": "The Maryland Health Care Commission is sending $25 million to safety-net primary care providers. The state expects federal changes under HR1 to leave more residents uninsured. The MHCC announced awards in a Dec. 16 news release for its Uncompensated Care Grant Program. Every federally qualified…",
+   "place": "state",
+   "state": "Maryland",
+   "topics": [
+    "access",
+    "insurance"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts",
+    "access/charity-medical-debt",
+    "access/rural-safety-net",
+    "insurance/coverage-insurers"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-16T20:20:36+00:00",
+   "section": "news",
+   "type": "News"
+  },
   {
    "id": "58375b018a5b",
    "title": "UnitedHealth beats Justice Department in long-running Medicare Advantage fraud case",
@@ -8974,96 +9070,10 @@
    "fetched_at": "2026-10-20T22:44:25+00:00",
    "section": "research",
    "type": "Peer-reviewed"
-  },
-  {
-   "id": "fbed1df2d25d",
-   "title": "Medicaid Asset Limits And Enrollment: The Authors Reply",
-   "url": "https://www.healthaffairs.org/doi/abs/10.1377/hlthaff.2026.01341?af=R",
-   "source": "Health Affairs",
-   "date": "2026-10-05",
-   "summary": "Health Affairs, Volume 45, Issue 10, Page 1187-1187, October 2026.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "access"
-   ],
-   "subtopics": [
-    "access/medicaid-cuts"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00",
-   "section": "research",
-   "type": "Peer-reviewed"
-  },
-  {
-   "id": "e2e8e2dc0de3",
-   "title": "The Payment Model That’s Holding Back California’s Health Care System",
-   "url": "https://www.chcf.org/blog/2026/09/29/payment-model-holding-back-californias-health-care-system/",
-   "source": "California Health Care Foundation",
-   "date": "2026-09-29",
-   "summary": "Fee-for-service arrangements pay clinicians to treat health crises. Prevention goes unreimbursed.",
-   "place": "california",
-   "state": null,
-   "topics": [
-    "policy"
-   ],
-   "subtopics": [
-    "policy/federal-rules"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:44+00:00",
-   "section": "research",
-   "type": "Commentary"
-  },
-  {
-   "id": "4274b6391eba",
-   "title": "A 3-Part Strategy for Better Health Insurance: Reducing Costs, Complexity, and Corporate Abuses",
-   "url": "https://chir.georgetown.edu/a-3-part-strategy-for-better-health-insurance-reducing-costs-complexity-and-corporate-abuses/",
-   "source": "Georgetown CHIR",
-   "date": "2026-09-24",
-   "summary": "Consumers have experienced unsustainable increases in healthcare costs over the last year. In their most recent brief, CHIR experts outline a pragmatic, 3-part package of federal policies to lower costs, eliminate administrative hassles, and restore patient-centered care.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "insurance",
-    "prices"
-   ],
-   "subtopics": [
-    "insurance/coverage-insurers",
-    "prices/affordability-spending"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-20T22:47:41+00:00",
-   "section": "research",
-   "type": "Analysis"
-  },
-  {
-   "id": "e5c9f1dc3620",
-   "title": "Real-World Brinkmanship In Hospital-Insurer Negotiations",
-   "url": "https://www.healthaffairs.org/doi/abs/10.1377/hlthaff.2025.01663?af=R",
-   "source": "Health Affairs",
-   "date": "2026-09-23",
-   "summary": "Health Affairs, Volume 45, Issue 10, Page 1078-1087, October 2026.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "insurance"
-   ],
-   "subtopics": [
-    "insurance/coverage-insurers"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-20T22:47:41+00:00",
-   "section": "research",
-   "type": "Peer-reviewed"
   }
  ],
  "sections": {
-  "news": 278,
-  "research": 118
+  "news": 282,
+  "research": 114
  }
 }
