@@ -99,22 +99,6 @@
 "checked": "2026-12-04",
 "img": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/07/25/d30d9325-0c2c-425a-9773-f14a87e68a9c/thumbnail/1200x630/9eb3d47dbffa6f14fcc476c790566f5a/snapshot-6.jpg"
 },
-"https://www.fiercehealthcare.com/payers/elevance-health-launches-new-deductible-free-employer-plan-offering": {
-"checked": "2026-12-16",
-"img": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-2211161233.jpg?VersionId=BMeTdkqQzEngMSmJ.ntx2Gky1QIbtLIN"
-},
-"https://www.fiercehealthcare.com/providers/octobers-tight-margins-bad-debt-burden-threaten-hospitals-cash-reserves": {
-"checked": "2026-12-17",
-"img": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-1179324818%20%281%29.jpg?VersionId=PtKoysE__Z5ykcbf1m7w07eFVe9.cwyq"
-},
-"https://www.fiercehealthcare.com/regulatory/cms-extends-aca-enrollment-deadline-dec-22": {
-"checked": "2026-12-16",
-"img": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-807078502.jpg?VersionId=kV3xMyM29D6z1lJ2DVHy0kD6g3LPivmc"
-},
-"https://www.fiercehealthcare.com/regulatory/us-healthcare-spending-reached-57t-2025-cms-study-shows": {
-"checked": "2026-12-17",
-"img": "https://qtxasset.com/quartz/qcloud5/media/image/Healthcare%20costs%20Turquoise%20data.jpg?VersionId=eP6C8zqTDmbxtltqpwu9RDsb8Uqbtzk_"
-},
 "https://www.iheart.com/podcast/1248-monks-merrill-323543803/episode/skyrocketing-health-costs-the-digital-341704487": {
 "checked": "2026-12-04",
 "img": "https://i.iheart.com/v3/url/aHR0cHM6Ly93d3cub21ueWNvbnRlbnQuY29tL2QvcGxheWxpc3QvOThhMjU5OWYtY2Q5Yi00ZjJhLTliZTQtYjIyYzAwZTU4NWYyLzdhODAwODIzLTYwODQtNDI4ZS1hZDNlLWIzZjUwMTMyMmZjZi8wOGEzZTcxZC0xNzA0LTQyMjMtOTYyOS1iM2Y1MDEzMjM0M2IvaW1hZ2UuanBnP3Q9MTc3MTQzOTk4MyZzaXplPUxhcmdl?ops=ratio%281%2C1%29%2Cgravity%28%22center%22%29%2Ccontain%281200%2C630%29&cacheable=true"
@@ -126,6 +110,14 @@
 "https://www.kff.org/health-costs/hospital-prices-have-risen-much-faster-for-private-insurance-than-medicare-since-2019/": {
 "checked": "2026-12-04",
 "img": "https://www.kff.org/wp-content/uploads/sites/7/2026/05/Hospital-Prices-Have-Risen-Much-Faster-for-Private-Insurance-Than-Medicare-Since-2019_FI.png"
+},
+"https://www.kff.org/health-costs/national-health-spending-explorer/": {
+"checked": "2026-12-17",
+"img": "https://www.kff.org/wp-content/uploads/sites/7/2025/08/Feature-Image.png"
+},
+"https://www.kff.org/uninsured/a-profile-of-adults-ages-55-64-who-are-uninsured/": {
+"checked": "2026-12-17",
+"img": "https://www.kff.org/wp-content/uploads/sites/7/2026/12/S4bGw-seven-percent-of-adults-ages-55-to-64-or-about-3.1-million-were-uninsured-in-2024-_5fcf37.png"
 },
 "https://www.ktvu.com/video/1729524": {
 "checked": "2026-12-04",
@@ -154,5 +146,9 @@
 "https://www.statnews.com/2026/12/10/massachusetts-health-care-cost-regulator-targets-bcbs-unitedhealthcare/?utm_campaign=rss": {
 "checked": "2026-12-11",
 "img": "https://www.statnews.com/wp-content/uploads/2023/06/STAT-Meta-Image-1-1024x576.png"
+},
+"https://www.statnews.com/2026/12/17/how-health-insurers-squeeze-employers/?utm_campaign=rss": {
+"checked": "2026-12-17",
+"img": "https://www.statnews.com/wp-content/uploads/2026/12/20261119-SNJulie-108-1024x576.jpg"
 }
 }

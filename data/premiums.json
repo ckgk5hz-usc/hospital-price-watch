@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-17T03:19:09+00:00",
+ "generated": "2026-12-17T17:14:55+00:00",
  "queries": 109,
  "failed_queries": [],
- "count": 196,
+ "count": 197,
  "items": [
   {
    "id": "77b20b5b3f67",
@@ -42,6 +42,19 @@
    "found_via": "Georgia",
    "kind": "premium",
    "tier": "nonprofit"
+  },
+  {
+   "id": "27310f42a913",
+   "title": "National Health Spending Almanac — 2026 Edition",
+   "source": "California Health Care Foundation",
+   "date": "2026-12-14",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41TXJROGgwZ2pnUTJGRU9mQmZqVzlZTlRuTW10TGYzTjh1UzJqcDdpeTFXRXNhQ3B2c3czdnZhR1l2UWtTQTd4OWk2NnRTc09KSmtMWEhMOEVEd0t5ZUV4M0JNM2hRbF92djRCYnBkTHo?oc=5",
+   "place": "california",
+   "state": null,
+   "figure": null,
+   "found_via": "California",
+   "kind": "cost",
+   "tier": "research"
   },
   {
    "id": "6bc7fb01e49f",

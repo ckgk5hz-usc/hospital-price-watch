@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T03:18:59+00:00",
+ "generated": "2026-12-17T17:14:46+00:00",
  "mode": "rules-only (no ANTHROPIC_API_KEY)",
  "model": null,
  "feeds": [
@@ -126,6 +126,184 @@
  ],
  "count": 400,
  "items": [
+  {
+   "id": "85427f8b7752",
+   "title": "A Profile of Adults Ages 55–64 Who Are Uninsured",
+   "url": "https://www.kff.org/uninsured/a-profile-of-adults-ages-55-64-who-are-uninsured/",
+   "source": "KFF",
+   "date": "2026-12-17",
+   "summary": "Who are the 3.1 million uninsured adults ages 55-64? A new data note looks at why they lack coverage and what it means for their access to care and finances.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance",
+    "access"
+   ],
+   "subtopics": [
+    "insurance/coverage-insurers",
+    "access/charity-medical-debt"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-17T17:14:46+00:00",
+   "section": "research",
+   "type": "Analysis"
+  },
+  {
+   "id": "54ffa528d83e",
+   "title": "National Health Spending Explorer",
+   "url": "https://www.kff.org/health-costs/national-health-spending-explorer/",
+   "source": "KFF",
+   "date": "2026-12-17",
+   "summary": "The Health Spending Explorer on the Peterson-KFF Health System Tracker helps users examine five decades worth of numbers documenting expenditures by federal and local governments, private insurers, and individuals on 15 categories of health services, including hospitals, physician and clinic care…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "prices",
+    "insurance"
+   ],
+   "subtopics": [
+    "prices/affordability-spending",
+    "insurance/coverage-insurers"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-17T17:14:46+00:00",
+   "section": "research",
+   "type": "Analysis"
+  },
+  {
+   "id": "21c7b6a76d10",
+   "title": "Hospital margins weaken as costs keep climbing, Kaufman Hall finds",
+   "url": "https://www.healthcaredive.com/news/hospital-margins-weaken-as-costs-keep-climbing-kaufman-hall-finds/886181/",
+   "source": "Healthcare Dive",
+   "date": "2026-12-17",
+   "summary": "The median hospital operating margin dropped to a near-low this year at 1.4% in October, as uncompensated care costs surged. Researchers worry about whether hospitals can regain their footing before new coverage losses add pressure.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "finances",
+    "access"
+   ],
+   "subtopics": [
+    "finances/margins-profits",
+    "access/charity-medical-debt"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-17T17:14:46+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "69763d5b3d79",
+   "title": "How health insurers built a system that ensures they come out ahead",
+   "url": "https://www.statnews.com/2026/12/17/how-health-insurers-squeeze-employers/?utm_campaign=rss",
+   "source": "STAT",
+   "date": "2026-12-17",
+   "summary": "A STAT examination reveals how the nation’s largest health insurers have constructed a system that entangles employers in restrictive contracts.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance"
+   ],
+   "subtopics": [
+    "insurance/coverage-insurers"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-17T17:14:46+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "b9b6660f530e",
+   "title": "HHS cuts off 340B pathway for some STD, TB clinics",
+   "url": "https://www.beckershospitalreview.com/pharmacy/hhs-cuts-off-340b-pathway-for-some-std-tb-clinics/",
+   "source": "Becker's Hospital Review",
+   "date": "2026-12-17",
+   "summary": "HHS will no longer allow sexually transmitted disease and tuberculosis clinics to qualify for the 340B program based solely on in-kind products or services. Federal officials said some of those clinics were using the discounts to buy GLP-1s, cancer drugs and other medications unrelated to STD or TB…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "prices",
+    "policy"
+   ],
+   "subtopics": [
+    "prices/drug-prices",
+    "policy/federal-rules"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-17T17:14:46+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "8b1fd9fb409d",
+   "title": "2025 vs. 2026: How healthcare bankruptcies, hospital closures, layoffs compare",
+   "url": "https://www.beckershospitalreview.com/finance/2025-vs-2026-how-healthcare-bankruptcies-hospital-closures-layoffs-compare/",
+   "source": "Becker's Hospital Review",
+   "date": "2026-12-17",
+   "summary": "While fewer hospitals closed their doors and fewer health systems laid off employees in 2026 compared to 2025, the number of healthcare bankruptcies held roughly steady. Becker’s has tracked hospital closures, healthcare bankruptcies and job cuts across both 2026 and 2025. Here is how both years…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "finances",
+    "access"
+   ],
+   "subtopics": [
+    "finances/distress-layoffs",
+    "access/closures-service-cuts"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-17T17:14:46+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "1218d3ffe1ff",
+   "title": "‘Stuck between two bad decisions’: Hospitals’ 2027 Medicare Advantage dilemma",
+   "url": "https://www.beckershospitalreview.com/finance/stuck-between-two-bad-decisions-hospitals-2027-medicare-advantage-dilemma/",
+   "source": "Becker's Hospital Review",
+   "date": "2026-12-17",
+   "summary": "Medicare Advantage has never covered more seniors. It has also never had more hospitals heading for the exits. About 35.9 million people, or 56% of eligible beneficiaries, were enrolled in MA as of March, according to the Better Medicare Alliance’s annual State of Medicare Advantage report. Yet…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance"
+   ],
+   "subtopics": [
+    "insurance/medicare-advantage"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-17T17:14:46+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "eca0e615afaf",
+   "title": "How Medicare fails at containing health costs compared with other countries",
+   "url": "https://www.axios.com/2026/12/17/health-care-medicare-high-costs-countries",
+   "source": "Axios",
+   "date": "2026-12-17",
+   "summary": "Data: Commonwealth Fund 2026 International Health Policy Survey; Note: U.S. entries are by source of insurance; Chart: Caitlin Owens/Axios Medicare may be the key to Democrats' efforts to expand health coverage, but the program still lags other wealthy countries' health systems for affordable care…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "prices"
+   ],
+   "subtopics": [
+    "prices/affordability-spending"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-17T17:14:46+00:00",
+   "section": "news",
+   "type": "News"
+  },
   {
    "id": "5955485477c2",
    "title": "How Indiana Businesses Got Republicans and Democrats To Tackle Hospital Prices",
@@ -338,6 +516,32 @@
    "fetched_at": "2026-12-17T03:18:59+00:00",
    "section": "research",
    "type": "Peer-reviewed"
+  },
+  {
+   "id": "228d4e4d5c7f",
+   "title": "Without Federal Action, Consumers Can Expect Higher Premiums and Loss of Coverage in 2027",
+   "url": "https://chir.georgetown.edu/without-federal-action-consumers-can-expect-higher-premiums-and-loss-of-coverage-in-2027/",
+   "source": "Georgetown CHIR",
+   "date": "2026-12-16",
+   "summary": "The incoming Congress ran on making life more affordable, but without swift action, consumers in the individual market will face steeper health care costs, potential coverage losses, and reduced enrollment assistance during confusing times. In a new blog post for the Commonwealth Fund’s To The…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance",
+    "prices",
+    "access"
+   ],
+   "subtopics": [
+    "insurance/premium-increases",
+    "insurance/coverage-insurers",
+    "prices/affordability-spending",
+    "access/charity-medical-debt"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-17T17:14:46+00:00",
+   "section": "research",
+   "type": "Analysis"
   },
   {
    "id": "58375b018a5b",
@@ -8897,191 +9101,10 @@
    ],
    "section": "research",
    "type": "Commentary"
-  },
-  {
-   "summary": "",
-   "state": null,
-   "verified_by": "hand-checked",
-   "link_ok": true,
-   "fetched_at": "2026-10-12",
-   "curated": true,
-   "id": "bbe2d30219a8",
-   "title": "Lead, Partner, or Follow: A Framework for Advocacy",
-   "url": "https://www.chcf.org/blog/2026/10/08/lead-partner-or-follow-a-framework-for-advocacy/",
-   "source": "California Health Care Foundation",
-   "date": "2026-10-08",
-   "place": "california",
-   "topics": [
-    "policy"
-   ],
-   "section": "research",
-   "type": "Commentary"
-  },
-  {
-   "id": "eec5fb3ee06e",
-   "title": "‘Medicare for All’ Message Attracts Voters Buckling Under Medical Bills",
-   "url": "https://kffhealthnews.org/elections/medicare-for-all-abdul-el-sayed-michigan-midterm-elections/",
-   "source": "KFF Health News",
-   "date": "2026-10-07",
-   "summary": "The idea of scrapping the U.S. health insurance system for a massive expansion of government-funded healthcare isn’t new. But voters hit by ballooning private health insurance costs are rallying behind midterm candidates calling for universal coverage.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "prices",
-    "access",
-    "insurance"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": true,
-   "fetched_at": "2026-10-13T01:05:12+00:00",
-   "subtopics": [
-    "prices/surprise-billing",
-    "access/medicaid-cuts",
-    "insurance/marketplace-premiums"
-   ],
-   "section": "news",
-   "type": "News"
-  },
-  {
-   "id": "d6ab961ba7e7",
-   "title": "First Look at New Hospital Price Transparency Provisions: Some Factors Complicate Price Comparisons",
-   "url": "https://www.kff.org/health-costs/first-look-at-new-hospital-price-transparency-provisions-some-factors-complicate-price-comparisons/",
-   "source": "KFF",
-   "date": "2026-10-07",
-   "summary": "This analysis takes a first look at how hospitals are reporting prices under updated federal hospital price transparency requirements that took effect in January 2026.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "prices"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": true,
-   "fetched_at": "2026-10-13T01:05:12+00:00",
-   "subtopics": [
-    "prices/price-transparency",
-    "prices/commercial-rates"
-   ],
-   "section": "research",
-   "type": "Analysis"
-  },
-  {
-   "id": "d8bc21484731",
-   "title": "Which States Will Be Affected by Key Medicaid Provisions in the 2025 Reconciliation Law?",
-   "url": "https://www.kff.org/medicaid/which-states-will-be-affected-by-key-medicaid-provisions-in-the-2025-reconciliation-law/",
-   "source": "KFF",
-   "date": "2026-10-07",
-   "summary": "The 2025 reconciliation law makes sweeping changes to Medicaid that will affect every state through key eligibility and financing changes, including new work requirements, immigrant eligibility restrictions, and changes to provider taxes and state directed payments. This issue brief explains which…",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "access",
-    "policy"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": true,
-   "fetched_at": "2026-10-13T01:05:12+00:00",
-   "subtopics": [
-    "access/medicaid-cuts",
-    "policy/congress",
-    "policy/state-policy"
-   ],
-   "section": "research",
-   "type": "Analysis"
-  },
-  {
-   "id": "b39bee2e0f60",
-   "title": "Midterm Election Update: The Affordable Care Act Marketplaces",
-   "url": "https://www.kff.org/elections/midterm-election-update-the-affordable-care-act-marketplaces/",
-   "source": "KFF",
-   "date": "2026-10-06",
-   "summary": "More people than ever got coverage through the Affordable Care Act (ACA) Marketplaces in 2025, but the expiration of enhanced premium tax credits has driven up what people pay and contributed to declining enrollment in 2026. Law and regulatory changes also tightened ACA eligibility and enrollment…",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "prices",
-    "insurance"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": true,
-   "fetched_at": "2026-10-13T01:05:12+00:00",
-   "subtopics": [
-    "prices/affordability-spending",
-    "insurance/marketplace-premiums"
-   ],
-   "section": "research",
-   "type": "Analysis"
-  },
-  {
-   "id": "9afb73bceed9",
-   "title": "Price Negotiations, Health Care Spending, And More",
-   "url": "https://www.healthaffairs.org/doi/abs/10.1377/hlthaff.2026.01506?af=R",
-   "source": "Health Affairs",
-   "date": "2026-10-05",
-   "summary": "Health Affairs, Volume 45, Issue 10, Page 1077-1077, October 2026.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "prices"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-13T01:05:12+00:00",
-   "subtopics": [
-    "prices/commercial-rates",
-    "prices/drug-prices",
-    "prices/affordability-spending"
-   ],
-   "section": "research",
-   "type": "Peer-reviewed"
-  },
-  {
-   "id": "4c9e47dec65e",
-   "title": "Slower Price Growth, Modest Utilization Increases Drove Slowdown In US Health Care Spending Growth, 2014–19",
-   "url": "https://www.healthaffairs.org/doi/abs/10.1377/hlthaff.2026.00207?af=R",
-   "source": "Health Affairs",
-   "date": "2026-10-05",
-   "summary": "Health Affairs, Volume 45, Issue 10, Page 1096-1105, October 2026.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "prices"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-13T01:05:12+00:00",
-   "subtopics": [
-    "prices/commercial-rates",
-    "prices/affordability-spending"
-   ],
-   "section": "research",
-   "type": "Peer-reviewed"
-  },
-  {
-   "id": "3a6c30fb63e8",
-   "title": "Spending Growth In A Large Massachusetts Insurer Driven By Volume And Intensity",
-   "url": "https://www.healthaffairs.org/doi/abs/10.1377/hlthaff.2026.00282?af=R",
-   "source": "Health Affairs",
-   "date": "2026-10-05",
-   "summary": "Health Affairs, Volume 45, Issue 10, Page 1106-1111, October 2026.",
-   "place": "state",
-   "state": "Massachusetts",
-   "topics": [
-    "prices",
-    "insurance"
-   ],
-   "subtopics": [
-    "prices/affordability-spending",
-    "insurance/coverage-insurers"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00",
-   "section": "research",
-   "type": "Peer-reviewed"
   }
  ],
  "sections": {
-  "news": 286,
-  "research": 110
+  "news": 291,
+  "research": 106
  }
 }
