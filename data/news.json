@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T20:20:36+00:00",
+ "generated": "2026-12-17T03:18:59+00:00",
  "mode": "rules-only (no ANTHROPIC_API_KEY)",
  "model": null,
  "feeds": [
@@ -64,7 +64,7 @@
    "name": "Health Affairs",
    "url": "https://www.healthaffairs.org/action/showFeed?type=etoc&feed=rss&jc=hlthaff",
    "ok": true,
-   "items": 19,
+   "items": 20,
    "error": null
   },
   {
@@ -221,6 +221,123 @@
    "fetched_at": "2026-12-16T20:20:36+00:00",
    "section": "news",
    "type": "News"
+  },
+  {
+   "id": "904baeb5b683",
+   "title": "Medicare AI prior authorization model shows early success, CMS says",
+   "url": "https://www.healthcaredive.com/news/medicare-ai-prior-authorization-model-shows-early-success-cms-says/886038/",
+   "source": "Healthcare Dive",
+   "date": "2026-12-16",
+   "summary": "The agency released results from the first six months of the WISeR model showing the pilot has cut healthcare utilization. But whether or not that utilization was medically unnecessary is still unclear.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance",
+    "policy"
+   ],
+   "subtopics": [
+    "insurance/denials-prior-auth",
+    "policy/federal-rules"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-17T03:18:59+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "c2e21847a0c5",
+   "title": "US healthcare spending reached $5.7T in 2025, CMS study shows",
+   "url": "https://www.fiercehealthcare.com/regulatory/us-healthcare-spending-reached-57t-2025-cms-study-shows",
+   "source": "Fierce Healthcare",
+   "date": "2026-12-16",
+   "summary": "Spending on healthcare reached $5.7 trillion in 2025, with the industry accounting for 18.5% of the United States' gross domestic product, according to new federal data.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "prices",
+    "policy"
+   ],
+   "subtopics": [
+    "prices/affordability-spending",
+    "policy/federal-rules"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-17T03:18:59+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "88da704d3355",
+   "title": "October's tight margins, bad debt burden threaten hospitals' cash reserves",
+   "url": "https://www.fiercehealthcare.com/providers/octobers-tight-margins-bad-debt-burden-threaten-hospitals-cash-reserves",
+   "source": "Fierce Healthcare",
+   "date": "2026-12-16",
+   "summary": "Culprits of weak operating margins reported in October—higher expenses on the non-labor side, eroding payer mix and the rising burden of bad debt and charity care services hospitals are shouldering due to policy changes—have been a constant through 2026.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "access",
+    "finances"
+   ],
+   "subtopics": [
+    "access/charity-medical-debt",
+    "finances/margins-profits"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-17T03:18:59+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "9e65fb1b8391",
+   "title": "45 academic health systems acquiring hospitals",
+   "url": "https://www.beckershospitalreview.com/hospital-transactions-and-valuation/27-academic-health-systems-acquiring-hospitals/",
+   "source": "Becker's Hospital Review",
+   "date": "2026-12-16",
+   "summary": "Financial pressure is accelerating consolidation at a pace not seen in years. Staffing shortages, aging infrastructure, heavy Medicaid and Medicare dependence, and mounting payer denials have left hundreds of community hospitals with a stark choice: find a partner or close. Academic health systems…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "markets",
+    "finances",
+    "insurance"
+   ],
+   "subtopics": [
+    "markets/mergers",
+    "finances/margins-profits",
+    "insurance/denials-prior-auth"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-17T03:18:59+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "738450e22c47",
+   "title": "Growth In National Health Spending Continued At High Rates, Pushed Share Of GDP Higher In 2025",
+   "url": "https://www.healthaffairs.org/doi/abs/10.1377/hlthaff.2026.01637?af=R",
+   "source": "Health Affairs",
+   "date": "2026-12-16",
+   "summary": "Health Affairs, Ahead of Print.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance",
+    "prices"
+   ],
+   "subtopics": [
+    "insurance/premium-increases",
+    "prices/affordability-spending"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-17T03:18:59+00:00",
+   "section": "research",
+   "type": "Peer-reviewed"
   },
   {
    "id": "58375b018a5b",
@@ -8961,119 +9078,10 @@
    "fetched_at": "2026-10-20T22:44:25+00:00",
    "section": "research",
    "type": "Peer-reviewed"
-  },
-  {
-   "id": "95670f974eed",
-   "title": "Net Prescription Drug Prices And Spending In Medicare Part D Before And After Generic Entry",
-   "url": "https://www.healthaffairs.org/doi/abs/10.1377/hlthaff.2026.00257?af=R",
-   "source": "Health Affairs",
-   "date": "2026-10-05",
-   "summary": "Health Affairs, Volume 45, Issue 10, Page 1112-1116, October 2026.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "prices",
-    "insurance"
-   ],
-   "subtopics": [
-    "prices/drug-prices",
-    "insurance/medicare-advantage"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00",
-   "section": "research",
-   "type": "Peer-reviewed"
-  },
-  {
-   "id": "db133a4fc03f",
-   "title": "Supplemental Rebates From Drug Makers To State Medicaid Programs Grew Fivefold From 2017 To 2024",
-   "url": "https://www.healthaffairs.org/doi/abs/10.1377/hlthaff.2026.00122?af=R",
-   "source": "Health Affairs",
-   "date": "2026-10-05",
-   "summary": "Health Affairs, Volume 45, Issue 10, Page 1117-1124, October 2026.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "access",
-    "policy"
-   ],
-   "subtopics": [
-    "access/medicaid-cuts",
-    "policy/state-policy"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00",
-   "section": "research",
-   "type": "Peer-reviewed"
-  },
-  {
-   "id": "f6f9d3615d19",
-   "title": "Charting A Path Forward For Medicare Advantage: Expert Consensus On Policy Priorities And Trade-Offs",
-   "url": "https://www.healthaffairs.org/doi/abs/10.1377/hlthaff.2025.01724?af=R",
-   "source": "Health Affairs",
-   "date": "2026-10-05",
-   "summary": "Health Affairs, Volume 45, Issue 10, Page 1125-1132, October 2026.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "insurance"
-   ],
-   "subtopics": [
-    "insurance/medicare-advantage"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00",
-   "section": "research",
-   "type": "Peer-reviewed"
-  },
-  {
-   "id": "6c83a7e94351",
-   "title": "Systematic Review Of US Health Care Safety-Net Definitions",
-   "url": "https://www.healthaffairs.org/doi/abs/10.1377/hlthaff.2026.00414?af=R",
-   "source": "Health Affairs",
-   "date": "2026-10-05",
-   "summary": "Health Affairs, Volume 45, Issue 10, Page 1165-1173, October 2026.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "access"
-   ],
-   "subtopics": [
-    "access/rural-safety-net"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00",
-   "section": "research",
-   "type": "Peer-reviewed"
-  },
-  {
-   "id": "9b3d80603ee7",
-   "title": "Medicaid Asset Limits And Enrollment",
-   "url": "https://www.healthaffairs.org/doi/abs/10.1377/hlthaff.2026.00904?af=R",
-   "source": "Health Affairs",
-   "date": "2026-10-05",
-   "summary": "Health Affairs, Volume 45, Issue 10, Page 1187-1187, October 2026.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "access"
-   ],
-   "subtopics": [
-    "access/medicaid-cuts"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00",
-   "section": "research",
-   "type": "Peer-reviewed"
   }
  ],
  "sections": {
-  "news": 282,
-  "research": 114
+  "news": 286,
+  "research": 110
  }
 }

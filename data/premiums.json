@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-16T20:20:49+00:00",
+ "generated": "2026-12-17T03:19:09+00:00",
  "queries": 109,
  "failed_queries": [],
- "count": 197,
+ "count": 196,
  "items": [
   {
    "id": "77b20b5b3f67",
@@ -14,6 +14,19 @@
    "state": null,
    "figure": null,
    "found_via": "Georgia",
+   "kind": "premium",
+   "tier": "research"
+  },
+  {
+   "id": "738450e22c47",
+   "title": "Growth In National Health Spending Continued At High Rates, Pushed Share Of GDP Higher In 2025",
+   "source": "Health Affairs",
+   "date": "2026-12-16",
+   "url": "https://www.healthaffairs.org/doi/abs/10.1377/hlthaff.2026.01637?af=R",
+   "place": "national",
+   "state": null,
+   "figure": null,
+   "found_via": "direct feed",
    "kind": "premium",
    "tier": "research"
   },
@@ -2538,32 +2551,6 @@
    "found_via": "California",
    "kind": "cost",
    "tier": "national"
-  },
-  {
-   "id": "f4f97b81130a",
-   "title": "State Lists Santa Barbara Cottage Hospital as One of 7 ‘High-Cost Outliers’",
-   "source": "Noozhawk",
-   "date": "2026-08-18",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaGFKUkpkcGFURmtiTFFBa2lvLUtMdVh4czdESk55RTkwTEs5aXhFYnAtNTRXR2lVS0tUdW1rZVBPQl82WG91WGJpT0JLMENTNUZvVVhJOHViZ1NVcUZscnJBTjd4azQtamh2N0thN2w3c1AyZkp1ZFEyYTF1WmxVaElIVElFWF9OLVE2eGQ5QkZVMDdzOE05bkZldUo4blNw?oc=5",
-   "place": "california",
-   "state": null,
-   "figure": null,
-   "found_via": "California",
-   "kind": "cost",
-   "tier": "metro"
-  },
-  {
-   "id": "d0034b34f566",
-   "title": "What cuts to Medi-Cal youth gender-affirming care could mean for California's budget",
-   "source": "LAist",
-   "date": "2026-08-18",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQczAzV0xneGlSRHpaV2VMa1ZualkzR0FiVzk1aUZFY0drZHdfY3M1NS1iR25XZWhZTXJtbjFXX1V0NHNhWWVTdlN6c2xhTjBPMGxNNkRQaldaVTdKT3NlbGpmVW5PY0dTSEVnMGJ1VUZtdXJHb3hIS285elExUnNKdVZfYUpsZzdGejJQaXBNM19TdjhJZTJCejRKczd2ZlpneFlsUlRnQ1psUEd1SjZpbHBobTJDZWhvRU1xSg?oc=5",
-   "place": "california",
-   "state": null,
-   "figure": null,
-   "found_via": "California",
-   "kind": "cost",
-   "tier": "public_media"
   }
  ]
 }
