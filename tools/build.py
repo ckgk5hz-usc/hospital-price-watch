@@ -164,7 +164,8 @@ FOOTER = ('''<footer class="site-footer"><div class="wrap">
   <div class="fbottom"><span>Prototype built 2026. Not yet on its own domain. <a href="feed.xml">Follow updates (RSS)</a></span><span>Research by Glenn Melnick and the Center for Health Financing, Policy, and Management</span></div>
 </div></footer>
 <script src="site.js"></script>
-''' % ''.join('<div><h2>%s</h2>%s</div>' % (lab, ''.join('<a href="%s">%s</a>' % ((x, lab) if isinstance(x, str) else (f, t)) for f, t, _ in ([(x, lab, '')] if isinstance(x, str) else x))) for lab, x in SITE if not isinstance(x, str)) + '<div><h2>Also</h2><a href="exhibits.html">Exhibits</a><a href="news.html">News</a><a href="https://github.com/ckgk5hz-usc/hospital-price-watch/blob/main/data/README.md" target="_blank" rel="noopener">Data notes</a><a href="https://sites.usc.edu/improvinghealth/" target="_blank" rel="noopener">USC Center</a></div>')
+<script src="usc.js"></script>
+''' % (''.join('<div><h2>%s</h2>%s</div>' % (lab, ''.join('<a href="%s">%s</a>' % ((x, lab) if isinstance(x, str) else (f, t)) for f, t, _ in ([(x, lab, '')] if isinstance(x, str) else x))) for lab, x in SITE if not isinstance(x, str)) + '<div><h2>Also</h2><a href="news.html">News</a><a href="https://github.com/ckgk5hz-usc/hospital-price-watch/blob/main/data/README.md" target="_blank" rel="noopener">Data notes</a><a href="news.xml">News feed (RSS)</a></div>'))
 def tail(extra=''): return FOOTER + extra + '</body>\n</html>\n'
 _vcache = {}
 def _v(m):

@@ -434,3 +434,6 @@ dialog.xsheet[open]{animation:xs-in .22s ease-out}
 .nb-pay{background:#fff4e0;color:#8a4b08}
 .tags .nbs{margin-right:4px}
 .sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+.usc-tip{position:fixed;z-index:9999;pointer-events:none;padding:4px 9px;border-radius:6px;background:#990000;color:#fff;font:600 .75rem/1.4 "Public Sans",system-ui,sans-serif;white-space:nowrap;box-shadow:0 4px 12px rgba(17,21,28,.18);opacity:0;transform:translateY(-2px);transition:opacity .12s,transform .12s}
+.usc-tip.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.usc-tip{transition:none}}

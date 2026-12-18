@@ -2,6 +2,11 @@
  "_note": "Site updates for whats-new.html and the RSS feed. One entry per user-facing change, dated by the commit that shipped it. Newest first.",
  "items": [
   {
+   "date": "2026-12-17",
+   "title": "A note on links to USC, and a tidier footer",
+   "what": "Links that go to a USC website now show a small “Opens a USC website” note when you point at them or tab to them. A stray group of footer links that had slipped below the footer is back in its own column, with a link to the news feed."
+  },
+  {
    "date": "2026-12-10",
    "title": "News reads like a newsroom, Research like a library",
    "what": "News now groups stories by day, folds stories about the same event under one headline with the other outlets listed, and adds a side panel with this week's most-covered themes and an outlet filter. Research is now a library of cards with the type of work, publisher and the summary's first sentence, plus search, publisher, theme and sort controls, a one-click Cite button and a BibTeX download of the reading list. Each has its own RSS feed: news.xml and research.xml.",
