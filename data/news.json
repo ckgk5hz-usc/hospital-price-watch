@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T02:28:51+00:00",
+ "generated": "2026-12-18T16:49:31+00:00",
  "mode": "rules-only (no ANTHROPIC_API_KEY)",
  "model": null,
  "feeds": [
@@ -31,9 +31,9 @@
    "id": "fierce",
    "name": "Fierce Healthcare",
    "url": "https://www.fiercehealthcare.com/rss/xml",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "items": 25,
+   "error": null
   },
   {
    "id": "stat",
@@ -126,6 +126,208 @@
  ],
  "count": 400,
  "items": [
+  {
+   "id": "7db57d336479",
+   "title": "Inside Deloitte’s ‘Wizard of Oz’ Playbook To Deploy AI in Tennessee Medicaid",
+   "url": "https://kffhealthnews.org/medicaid/ai-artificial-intelligence-medicaid-deloitte-run-eligibility-systems-wizard-of-oz-tennessee/",
+   "source": "KFF Health News",
+   "date": "2026-12-18",
+   "summary": "Introducing themselves as the Wizard, Dorothy, Scarecrow, and other characters at an August conference, TennCare officials and Deloitte executives described a fantastical AI future for Medicaid. “We hope to eventually be comfortable enough to get to use AI to make eligibility decisions,” one…",
+   "place": "state",
+   "state": "Tennessee",
+   "topics": [
+    "access"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-18T16:49:31+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "684cf5fc3180",
+   "title": "Prescription Drug Usage Among Medicaid Expansion Adults",
+   "url": "https://www.kff.org/medicaid/prescription-drug-usage-among-medicaid-expansion-adults/",
+   "source": "KFF",
+   "date": "2026-12-18",
+   "summary": "This analysis uses 2024 Medicaid claims data to examine prescription drug utilization among Medicaid expansion adults, with a focus on those with chronic conditions, and illustrates the implications of losing prescription drug access for these Medicaid enrollees.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "access"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-18T16:49:31+00:00",
+   "section": "research",
+   "type": "Analysis"
+  },
+  {
+   "id": "3d8edcaa6ab4",
+   "title": "California AG sues Trump admin over nearly $2.3B in frozen Medicaid funding",
+   "url": "https://www.fiercehealthcare.com/regulatory/california-ag-sues-trump-admin-over-approximately-226b-frozen-medicaid-funding",
+   "source": "Fierce Healthcare",
+   "date": "2026-12-18",
+   "summary": "The lawsuit alleges CMS exceeded its legal authority by creating an “unwritten policy” to withhold funding, did not provide notice or comment opportunity and more.",
+   "place": "california",
+   "state": null,
+   "topics": [
+    "access",
+    "policy"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts",
+    "policy/courts-enforcement"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-18T16:49:31+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "3a6445d975a3",
+   "title": "Fewer actions, larger walkouts: 4 hospital strike trends in 2026",
+   "url": "https://www.beckershospitalreview.com/hr/fewer-actions-larger-walkouts-4-hospital-strike-trends-in-2026/",
+   "source": "Becker's Hospital Review",
+   "date": "2026-12-18",
+   "summary": "Becker’s tracked 23 healthcare strikes in 2026, down from 38 in 2025 — but the year’s actions were larger in scale, with tens of thousands of workers involved in individual disputes and several strikes stretching weeks or months. Health systems entered 2026 already navigating compounding financial…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "access"
+   ],
+   "subtopics": [
+    "access/closures-service-cuts",
+    "access/workforce-staffing"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-18T16:49:31+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "17dc7ae66852",
+   "title": "‘No one, including executive leadership, has received pay’: New York medical center pauses inpatient admissions, furloughs staff",
+   "url": "https://www.beckershospitalreview.com/finance/no-one-including-executive-leadership-has-received-pay-new-york-medical-center-pauses-inpatient-admissions-furloughs-staff/",
+   "source": "Becker's Hospital Review",
+   "date": "2026-12-18",
+   "summary": "New York Medical Center in Irving has paused inpatient admissions and is furloughing employees after operating for more than three months without generating patient-service revenue, according to a Dec. 16 statement from President and CEO Ray Manning. The medical center opened its 25-bed inpatient…",
+   "place": "state",
+   "state": "New York",
+   "topics": [
+    "finances",
+    "access"
+   ],
+   "subtopics": [
+    "finances/distress-layoffs",
+    "access/medicaid-cuts"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-18T16:49:31+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "08e06db67a9e",
+   "title": "Texas hospital could close Dec. 19",
+   "url": "https://www.beckershospitalreview.com/finance/texas-hospital-could-close-dec-19/",
+   "source": "Becker's Hospital Review",
+   "date": "2026-12-18",
+   "summary": "Cleveland (Texas) General Hospital could close as early as Dec. 19 unless it can secure emergency funding, hospital CEO Paul McCutcheon told Bluebonnet News Dec. 17. Cleveland General’s investor has exited and left administrators in search of other financial backing as the hospital waits for…",
+   "place": "state",
+   "state": "Texas",
+   "topics": [
+    "access"
+   ],
+   "subtopics": [
+    "access/closures-service-cuts"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-18T16:49:31+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "b314afd81ac4",
+   "title": "Health system CFOs go beyond days cash on hand",
+   "url": "https://www.beckershospitalreview.com/finance/health-system-cfos-go-beyond-days-cash-on-hand/",
+   "source": "Becker's Hospital Review",
+   "date": "2026-12-18",
+   "summary": "Becker’s regularly tracks days cash on hand across dozens of health systems and the numbers at the top end are striking. Children’s Wisconsin reported 461 days in June while Phoenix Children’s had 456 and Valley Health System reported nearly 438 days. Mayo Clinic reported 414 days cash on hand and…",
+   "place": "state",
+   "state": "Wisconsin",
+   "topics": [
+    "finances"
+   ],
+   "subtopics": [
+    "finances/margins-profits"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-18T16:49:31+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "b79bf6a7b290",
+   "title": "Soaring health costs are splitting up some couples' insurance coverage",
+   "url": "https://www.axios.com/2026/12/18/health-coverage-cuts-spouses",
+   "source": "Axios",
+   "date": "2026-12-18",
+   "summary": "Big-name companies are breaking up couples' health insurance plans next year. The big picture: Corporations are grappling with year-after-year spikes in medical costs , which they say have forced coverage cuts — including for spouses. But such changes can leave employees and their families…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "prices",
+    "insurance",
+    "access"
+   ],
+   "subtopics": [
+    "prices/affordability-spending",
+    "insurance/coverage-insurers",
+    "access/medicaid-cuts"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-18T16:49:31+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "43a3dabcc451",
+   "title": "Newsom wanted to be a healthcare governor. Now Becerra has to pay for it",
+   "url": "https://calmatters.org/health/2026/12/newsom-healthcare-legacy-becerra-budget/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+   "source": "CalMatters",
+   "date": "2026-12-18",
+   "summary": "Newsom steered California through COVID-19, helped undocumented immigrants get health insurance, and promised lower insulin prices. But state costs also doubled under his leadership.",
+   "place": "california",
+   "state": null,
+   "topics": [
+    "policy",
+    "prices",
+    "insurance"
+   ],
+   "subtopics": [
+    "policy/california-policy",
+    "prices/drug-prices",
+    "insurance/coverage-insurers"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-18T16:49:31+00:00",
+   "section": "news",
+   "type": "News"
+  },
   {
    "id": "85427f8b7752",
    "title": "A Profile of Adults Ages 55–64 Who Are Uninsured",
@@ -343,6 +545,29 @@
    "verified_by": "rules-only",
    "link_ok": null,
    "fetched_at": "2026-12-18T02:28:51+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "ee599799f96f",
+   "title": "HHS to restrict 340B program eligibility for thousands of HIV, TB clinics",
+   "url": "https://www.fiercehealthcare.com/providers/hhs-restrict-340b-program-eligibility-thousands-hiv-tb-clinics",
+   "source": "Fierce Healthcare",
+   "date": "2026-12-17",
+   "summary": "Audits and reviews found many providers participating in the drug discount program under STD and tuberculosis eligibility did not provide care for those conditions, and were purchasing unrelated drugs, the administration said.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "prices",
+    "policy"
+   ],
+   "subtopics": [
+    "prices/drug-prices",
+    "policy/federal-rules"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-18T16:49:31+00:00",
    "section": "news",
    "type": "News"
   },
@@ -8877,232 +9102,10 @@
    "fetched_at": "2026-10-20T22:44:25+00:00",
    "section": "research",
    "type": "Analysis"
-  },
-  {
-   "id": "8bfa4dfd25fe",
-   "title": "Rising health spending tied to 91% of private premium growth: Study",
-   "url": "https://www.beckershospitalreview.com/finance/rising-health-spending-tied-to-91-of-private-premium-growth-study/",
-   "source": "Becker's Hospital Review",
-   "date": "2026-10-12",
-   "summary": "Average private health insurance premiums rose 78.4% from 2011 to 2024, and growth in healthcare spending accounted for 91% of that increase, according to a study published Sept. 4 in JAMA Health Forum. Zack Cooper, PhD, an associate professor of health policy and economics at Yale University…",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "insurance",
-    "prices"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-13T01:05:12+00:00",
-   "subtopics": [
-    "insurance/premium-increases",
-    "prices/affordability-spending",
-    "insurance/marketplace-premiums",
-    "insurance/coverage-insurers"
-   ],
-   "section": "news",
-   "type": "News"
-  },
-  {
-   "id": "98d09e9a0de4",
-   "title": "Centene sues CMS over its 2027 Medicare Advantage star ratings",
-   "url": "https://www.fiercehealthcare.com/payers/alignment-healthcare-sues-cms-over-its-2027-medicare-advantage-star-ratings",
-   "source": "Fierce Healthcare",
-   "date": "2026-10-12",
-   "summary": "Centene has become the latest insurer to sue the federal government over its 2027 Medicare Advantage star ratings.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "insurance",
-    "policy"
-   ],
-   "subtopics": [
-    "insurance/medicare-advantage",
-    "insurance/insurer-performance",
-    "policy/federal-rules",
-    "policy/courts-enforcement"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": true,
-   "fetched_at": "2026-10-24T14:29:17+00:00",
-   "section": "news",
-   "type": "News"
-  },
-  {
-   "id": "beae33860e43",
-   "title": "Medicare Open Enrollment and Coverage Options: Key Questions and Answers",
-   "url": "https://www.kff.org/medicare/medicare-open-enrollment-and-coverage-options-key-questions-and-answers/",
-   "source": "KFF",
-   "date": "2026-10-09",
-   "summary": "Each year, Medicare beneficiaries have an opportunity to make changes to how they receive their Medicare coverage during the nearly 8-week annual open enrollment period. This brief answers key questions about the Medicare open enrollment period and Medicare coverage options.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "insurance"
-   ],
-   "subtopics": [
-    "insurance/marketplace-premiums"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00",
-   "section": "research",
-   "type": "Analysis"
-  },
-  {
-   "id": "135defc7c0ac",
-   "title": "Drugmakers, PhRMA seek to intervene in hospitals' 340B rebate challenge",
-   "url": "https://www.fiercehealthcare.com/providers/hospital-industry-files-lawsuit-block-hhs-340b-rebate-pilot-again",
-   "source": "Fierce Healthcare",
-   "date": "2026-10-09",
-   "summary": "The American Hospital Association and others have launched a legal rematch with the federal government over the second iteration of a pilot program swapping out safety-net hospitals’ upfront drug discounts for after-the-fact rebates.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "prices",
-    "access"
-   ],
-   "subtopics": [
-    "prices/drug-prices",
-    "access/rural-safety-net"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00",
-   "section": "news",
-   "type": "News"
-  },
-  {
-   "id": "0353d990190f",
-   "title": "Enhanced Care Coordination Services in Medicaid Managed Care for Children with Chronic and Complex Needs",
-   "url": "https://nashp.org/enhanced-care-coordination-services-in-medicaid-managed-care-for-children-with-chronic-and-complex-needs/",
-   "source": "National Academy for State Health Policy",
-   "date": "2026-10-09",
-   "summary": "Explore state approaches to enhanced care coordination for children with chronic and complex needs enrolled in Medicaid managed care.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "access"
-   ],
-   "subtopics": [
-    "access/medicaid-cuts"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-20T22:46:54+00:00",
-   "section": "research",
-   "type": "Analysis"
-  },
-  {
-   "summary": "",
-   "state": null,
-   "verified_by": "hand-checked",
-   "link_ok": true,
-   "fetched_at": "2026-10-12",
-   "curated": true,
-   "id": "17b4af94db83",
-   "title": "Humana soars, Alignment plummets in 2027 Medicare Advantage star ratings",
-   "url": "https://www.healthcaredive.com/news/medicare-advantage-stars-2027-winners-losers/832582/",
-   "source": "Healthcare Dive",
-   "date": "2026-10-09",
-   "place": "national",
-   "topics": [
-    "insurance",
-    "policy"
-   ],
-   "section": "news",
-   "type": "News"
-  },
-  {
-   "summary": "",
-   "state": null,
-   "verified_by": "hand-checked",
-   "link_ok": true,
-   "fetched_at": "2026-10-12",
-   "curated": true,
-   "id": "7f5fdfab08c9",
-   "title": "AI, Tech Leaders Are Lobbying Trump Health Officials in a Government-Run Chat Room",
-   "url": "https://kffhealthnews.org/health-industry/ai-tech-lobbying-medicare-medical-records-apps-trump-cms-slack-fda/",
-   "source": "KFF Health News",
-   "date": "2026-10-09",
-   "place": "national",
-   "topics": [
-    "policy"
-   ],
-   "section": "news",
-   "type": "News"
-  },
-  {
-   "id": "302a1a2a716d",
-   "title": "Medical Debt Is Crushing Hospital Patients in Los Angeles. Health Officials May Have a Fix.",
-   "url": "https://kffhealthnews.org/health-industry/medical-debt-hospital-patients-los-angeles-county-charity-care-presumptive-eligibility/",
-   "source": "KFF Health News",
-   "date": "2026-10-08",
-   "summary": "In Los Angeles County, the nation’s most populous, a new system could screen hospital patients for financial aid, preventing hundreds of thousands from getting bills they can’t pay.",
-   "place": "california",
-   "state": null,
-   "topics": [
-    "access"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": true,
-   "fetched_at": "2026-10-13T01:05:12+00:00",
-   "subtopics": [
-    "access/medicaid-cuts",
-    "access/charity-medical-debt"
-   ],
-   "section": "news",
-   "type": "News"
-  },
-  {
-   "id": "7dc3a3479f26",
-   "title": "Congressional District Interactive Map: Medicaid Enrollment by Eligibility Group",
-   "url": "https://www.kff.org/medicaid/congressional-district-interactive-map-medicaid-enrollment-by-eligibility-group/",
-   "source": "KFF",
-   "date": "2026-10-08",
-   "summary": "KFF’s new interactive maps illustrate Medicaid enrollment by congressional district and eligibility group. In half of Republican congressional districts, at least 20% of residents are enrolled in Medicaid, and in half of Democratic districts, at least 25% are enrolled.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "access",
-    "policy"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": true,
-   "fetched_at": "2026-10-13T01:05:12+00:00",
-   "subtopics": [
-    "access/medicaid-cuts",
-    "policy/congress"
-   ],
-   "section": "research",
-   "type": "Analysis"
-  },
-  {
-   "id": "737fa4cb9f6d",
-   "title": "How Does ACA Marketplace Enrollment in 2026 Vary Across Congressional Districts?",
-   "url": "https://www.kff.org/affordable-care-act/how-does-aca-marketplace-enrollment-in-2026-vary-across-congressional-districts/",
-   "source": "KFF",
-   "date": "2026-10-08",
-   "summary": "KFF’s new interactive maps illustrate ACA Marketplace enrollment and changes in enrollment by congressional district and state. Marketplace enrollment declined in most congressional districts between 2025 and 2026, with two-thirds of the decline (67%) occurring in Republican-held congressional…",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "insurance",
-    "policy"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": true,
-   "fetched_at": "2026-10-13T01:05:12+00:00",
-   "subtopics": [
-    "insurance/marketplace-premiums",
-    "policy/congress"
-   ],
-   "section": "research",
-   "type": "Analysis"
   }
  ],
  "sections": {
-  "news": 292,
-  "research": 105
+  "news": 295,
+  "research": 102
  }
 }

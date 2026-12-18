@@ -23,6 +23,10 @@
 "checked": "2026-12-12",
 "img": "https://calmatters.org/wp-content/uploads/2026/12/121026-Central-California-Food-Bank-LV-CM-05.jpg"
 },
+"https://calmatters.org/health/2026/12/newsom-healthcare-legacy-becerra-budget/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed": {
+"checked": "2026-12-18",
+"img": "https://i0.wp.com/calmatters.org/wp-content/uploads/2021/08/SFChronicle_NewsomClassroomVisit_081121_POOL_09.jpg?fit=2000%2C1333&ssl=1"
+},
 "https://capitolweekly.net/for-rural-hospitals-the-struggle-is-real-but-unpredictable/": {
 "checked": "2026-12-04",
 "img": "https://capitolweekly.net/wp-content/uploads/2026/11/IMG_8158-scaled.jpg"
@@ -47,17 +51,13 @@
 "checked": "2026-12-16",
 "img": "https://kffhealthnews.org/wp-content/uploads/sites/8/2026/12/Cummins.jpg"
 },
-"https://kffhealthnews.org/health-care-costs/mark-cuban-andy-kim-how-would-you-fix-it-american-healthcare-wamu-health-hub/": {
-"checked": "2026-12-04",
-"img": "https://kffhealthnews.org/wp-content/uploads/sites/8/2026/12/kim-cuban.jpg"
+"https://kffhealthnews.org/medicaid/ai-artificial-intelligence-medicaid-deloitte-run-eligibility-systems-wizard-of-oz-tennessee/": {
+"checked": "2026-12-18",
+"img": "https://kffhealthnews.org/wp-content/uploads/sites/8/2026/12/GettyImages-2219338782.jpg"
 },
 "https://kffhealthnews.org/medicaid/seiu-uhw-union-healthcare-industry-california-ballot-initiatives-clinic-executive-pay/": {
 "checked": "2026-12-04",
 "img": "https://kffhealthnews.org/wp-content/uploads/sites/8/2026/06/GettyImages-1411010011-resized.jpg"
-},
-"https://kffhealthnews.org/on-air/december-5-2026-caregiving-m4a-iowa-lead-upf-measles-aca-open-enrollment/": {
-"checked": "2026-12-05",
-"img": "https://kffhealthnews.org/wp-content/uploads/sites/8/2023/04/2023_kffhealthnews-on-air_weekly.jpg"
 },
 "https://patch.com/california/napavalley/study-napa-hospital-sale-raises-questions-care": {
 "checked": "2026-12-11",
@@ -99,6 +99,10 @@
 "checked": "2026-12-04",
 "img": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/07/25/d30d9325-0c2c-425a-9773-f14a87e68a9c/thumbnail/1200x630/9eb3d47dbffa6f14fcc476c790566f5a/snapshot-6.jpg"
 },
+"https://www.fiercehealthcare.com/regulatory/california-ag-sues-trump-admin-over-approximately-226b-frozen-medicaid-funding": {
+"checked": "2026-12-18",
+"img": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-2165663502.jpg?VersionId=bRHkAfJ2udDglZzvCMsyawk_HBwEbJyM"
+},
 "https://www.iheart.com/podcast/1248-monks-merrill-323543803/episode/skyrocketing-health-costs-the-digital-341704487": {
 "checked": "2026-12-04",
 "img": "https://i.iheart.com/v3/url/aHR0cHM6Ly93d3cub21ueWNvbnRlbnQuY29tL2QvcGxheWxpc3QvOThhMjU5OWYtY2Q5Yi00ZjJhLTliZTQtYjIyYzAwZTU4NWYyLzdhODAwODIzLTYwODQtNDI4ZS1hZDNlLWIzZjUwMTMyMmZjZi8wOGEzZTcxZC0xNzA0LTQyMjMtOTYyOS1iM2Y1MDEzMjM0M2IvaW1hZ2UuanBnP3Q9MTc3MTQzOTk4MyZzaXplPUxhcmdl?ops=ratio%281%2C1%29%2Cgravity%28%22center%22%29%2Ccontain%281200%2C630%29&cacheable=true"
@@ -114,6 +118,10 @@
 "https://www.kff.org/health-costs/national-health-spending-explorer/": {
 "checked": "2026-12-17",
 "img": "https://www.kff.org/wp-content/uploads/sites/7/2025/08/Feature-Image.png"
+},
+"https://www.kff.org/medicaid/prescription-drug-usage-among-medicaid-expansion-adults/": {
+"checked": "2026-12-18",
+"img": "https://www.kff.org/wp-content/uploads/sites/7/2026/12/ePpLK-over-half-of-medicaid-expansion-adults-filled-a-prescription-for-at-least-one-drug-including-1-in-6-who-filled-prescriptions-for-10-or-more-different-drugs-.png"
 },
 "https://www.kff.org/uninsured/a-profile-of-adults-ages-55-64-who-are-uninsured/": {
 "checked": "2026-12-17",
@@ -142,10 +150,6 @@
 "https://www.rand.org/pubs/research_reports/RRA1144-2-v2.html": {
 "checked": "2026-12-04",
 "img": "https://www.rand.org/content/rand/pubs/research_reports/RRA1144-2-v2/jcr:content/par/teaser.crop.1200x900.ct.jpeg/1733322823378.jpeg"
-},
-"https://www.statnews.com/2026/12/10/massachusetts-health-care-cost-regulator-targets-bcbs-unitedhealthcare/?utm_campaign=rss": {
-"checked": "2026-12-11",
-"img": "https://www.statnews.com/wp-content/uploads/2023/06/STAT-Meta-Image-1-1024x576.png"
 },
 "https://www.statnews.com/2026/12/17/how-health-insurers-squeeze-employers/?utm_campaign=rss": {
 "checked": "2026-12-17",
