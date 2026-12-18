@@ -1,8 +1,10 @@
 {
- "generated": "2026-12-17T17:14:55+00:00",
+ "generated": "2026-12-18T02:28:57+00:00",
  "queries": 109,
- "failed_queries": [],
- "count": 197,
+ "failed_queries": [
+  "Fierce Healthcare"
+ ],
+ "count": 198,
  "items": [
   {
    "id": "77b20b5b3f67",
@@ -198,6 +200,19 @@
    "found_via": "California",
    "kind": "premium",
    "tier": "metro"
+  },
+  {
+   "id": "a23292d5094b",
+   "title": "ATTACHMENT 5 TO COVERED CALIFORNIA 2028-2030 QDP ISSUER CONTRACT: Small Group Distribution Costs for CCSB QDP Premiums",
+   "source": "Covered California",
+   "date": "2026-12-01",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcngyamY1UGhjeGhPQVN2cmlURzN0bnlIYlZfLWEzWWV4a1JiLTNYeExTZlRsemtmOUpNR2lpOWViNmcyUjNPLWg0N0hpcDV2bzVFZGVOUER5QU1VeHo2bEd4NHdwTjBQRTdLaE5wV1NIWUFxU05LNV9EcDkwVkhvUDA4R19DT0hJSkhrNXpiZE9HY3Bo?oc=5",
+   "place": "california",
+   "state": null,
+   "figure": null,
+   "found_via": "California",
+   "kind": "cost",
+   "tier": "official"
   },
   {
    "id": "2535e9eb30f8",
