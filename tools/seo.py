@@ -189,7 +189,7 @@ def sitemap(root):
             if not f.endswith('.html') or f == '404.html':
                 continue
             s = open(os.path.join(p, f), encoding='utf-8').read()
-            if 'noindex' in s[:3000]:
+            if 'noindex' in s[:3000] or '<html' not in s[:500]:   # noindex pages, and search-engine verification files
                 continue
             m = s.find('<main'); e = s.rfind('</main>')
             core = re.sub(r'\?v=[0-9a-f]+', '', s[m:e] if m > -1 and e > m else s)
