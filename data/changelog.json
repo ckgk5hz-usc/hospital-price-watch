@@ -4,7 +4,8 @@
   {
    "date": "2026-12-17",
    "title": "A note on links to USC, and a tidier footer",
-   "what": "Links that go to a USC website now show a small “Opens a USC website” note when you point at them or tab to them. A stray group of footer links that had slipped below the footer is back in its own column, with a link to the news feed."
+   "what": "Links that go to a USC website now show a small “Opens a USC website” note when you point at them or tab to them. A stray group of footer links that had slipped below the footer is back in its own column, with a link to the news feed.",
+   "link": "about.html"
   },
   {
    "date": "2026-12-10",
