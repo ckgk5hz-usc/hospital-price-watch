@@ -55,6 +55,7 @@ def build(root, H, head, header, tail, write):
 </div></div>
 <div class="book-bar"><div class="wrap"><nav class="book-rail" id="book-rail" aria-label="Chapters"></nav></div></div>
 <div class="wrap story-wrap" id="story-wrap">
+  <h1 class="sr">What employer health coverage costs, year by year</h1>
   <svg class="flight" id="flight" aria-hidden="true" focusable="false"></svg>
   <div id="story"><p class="loading">Loading the story&hellip;</p></div>
   <noscript><p class="loading">This story needs JavaScript. The same numbers are in plain tables on <a href="affordability-data.html">the detailed page</a>.</p></noscript>

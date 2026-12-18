@@ -128,3 +128,9 @@ Layouts differ on purpose: `news.html` Coverage is a newsroom feed (`tools/news/
 | `site-check.yml` | Every push | Data and link checks |
 
 The review queue is never published automatically: appearances need a checked quote, papers a confirmed listing, and the HCAI panel is rebuilt locally from panel v2 (`Issue Brief Project/work/panel/years_data_v2.xlsx`; run `tools/data/build_panel.py`, `build_maternity.py`, `build_map_lite.py`, then `tools/build.py`). A fiscal year still mostly In Process at HCAI is held back (`HOLD` in `tools/watch_sources.py`); to show one as preliminary instead, set `PRELIM` in `tools/exhibits.py` and `tools/data/build_maternity.py`. Dismiss a candidate by adding its link to `data/review_dismissed.json`.
+
+## Search engines (tools/seo.py)
+- Titles drop the " | Hospital Price Watch" suffix when it would push them past 60 characters; same-name hospitals in one city are told apart by address or HCAI number.
+- JSON-LD: BreadcrumbList on every page, Hospital (441), Place (58 counties), WebSite/Organization (home), Dataset on each page with a download (hospital-prices, explorer, exhibits, affordability-data, districts), ItemList of ScholarlyArticle/Report on research.html.
+- sitemap.xml carries `<lastmod>`: the date a page's `<main>` last changed (`data/page_dates.json`), committed by news.yml and affordability.yml.
+- explorer.html is hand-written; build.py injects its share tags and JSON-LD between `<!--SEO-->` markers.

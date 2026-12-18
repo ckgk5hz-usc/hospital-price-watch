@@ -115,8 +115,11 @@ _pos = {x: n for n, x in enumerate(x for th in themes_page.THEMES for _, _, _, x
 _ex_order = lambda e: _pos.get(e['id'], 999)   # exhibits page: theme, then sub-topic, in reading order
 ONE = {'exhibits.html': 'Charts with a one-line takeaway and a named source; download any of them', 'news.html': 'Daily coverage, Premium Watch, and Melnick in the press'}
 import seo
+seo.datasets()
 def head(title, desc, file, extra=''):
     desc = seo.desc(desc)
+    title = seo.title(title)
+    extra = seo.ld_tag(seo.EXTRA_LD[file]) + extra if file in seo.EXTRA_LD else extra
     url = BASE + ('' if file == 'index.html' else file)
     ld = seo.ld_tag(seo.ld_site() if file == 'index.html' else seo.ld_breadcrumb(file))
     return """<!doctype html>
@@ -442,6 +445,10 @@ ex = open('explorer.html').read()
 ex = _re.sub(r'<!--HEADER-->.*?<!--/HEADER-->', lambda m: '<!--HEADER-->\n' + header('explorer.html') + '<!--/HEADER-->', ex, flags=_re.S)
 mini = ''.join('<a href="%s">%s</a>' % (f, t) for lab, x in SITE for f, t in ([(x, lab)] if isinstance(x, str) else [(a, b) for a, b, _ in x]) if f != 'explorer.html')
 ex = _re.sub(r'<!--MININAV-->.*?<!--/MININAV-->', lambda m: '<!--MININAV--><nav class="mini" aria-label="Site">' + mini + '</nav><!--/MININAV-->', ex, flags=_re.S)
+_meta = ('<meta property="og:type" content="website"><meta property="og:site_name" content="Hospital Price Watch"><meta property="og:title" content="Data explorer: California hospital finances">'
+         '<meta property="og:url" content="%sexplorer.html"><meta property="og:image" content="%sog.png"><meta name="twitter:card" content="summary_large_image">\n' % (BASE, BASE)
+         + seo.ld_tag([seo.ld_breadcrumb('explorer.html')] + seo.EXTRA_LD['explorer.html']))
+ex = _re.sub(r'<!--SEO-->.*?<!--/SEO-->\n?', '', ex, flags=_re.S).replace('<link rel="icon" type="image/svg+xml" href="favicon.svg">', '<!--SEO-->' + _meta + '<!--/SEO-->\n<link rel="icon" type="image/svg+xml" href="favicon.svg">', 1)
 ex = _re.sub(r'<!--FOOTER-->.*?<!--/FOOTER-->', lambda m: '<!--FOOTER-->\n' + FOOTER + '<!--/FOOTER-->', ex, flags=_re.S)
 write('explorer.html', ex)
 import whatsnew_page

@@ -140,6 +140,8 @@ def build(root, H, head, header, tail, write):
     css = out[out.index('<link rel="stylesheet" href="hospital-prices.css">'):out.index('</head>')]
     sg = lambda v: ('+' if v >= 0 else '−') + '%.1f%%' % abs(100 * v)
     cslug = lambda c: re.sub(r'[^a-z0-9]+', '-', (c or '').lower()).strip('-')
+    _nc = {}
+    for _x in profs: _nc[(_x['name'], _x['city'])] = _nc.get((_x['name'], _x['city']), 0) + 1   # same name in the same city: tell them apart by street address in the title
     med = peers['median']['operating_margin'].get('2023')
     for x in profs:
         f = 'h/%s.html' % SLUG[x['id']]
@@ -170,6 +172,8 @@ def build(root, H, head, header, tail, write):
         if x.get('similar'): nxt.append(('h/%s.html?vs=%s' % (SLUG[x['id']], x['similar'][0][0]), 'Compare with %s' % x['similar'][0][1], 'The most similar hospital, side by side'))
         nxt.append(('hospital-prices.html', 'Compare every hospital’s prices', 'One sortable table of what insurers paid'))
         seo.EXTRA_NEXT[f] = nxt[:3]
-        page = head('%s, %s: prices and finances | Hospital Price Watch' % (x['name'], x['city']), desc, f, css + seo.ld_tag(ld)) + header(f) + body
+        dup = _nc.get((x['name'], x['city']), 0) > 1
+        where_t = x['city'] + ((', ' + lc['address'].title()) if dup and lc and lc.get('address') else (' (HCAI %s)' % x['id']) if dup else '')
+        page = head('%s, %s: prices and finances | Hospital Price Watch' % (x['name'], where_t), desc, f, css + seo.ld_tag(ld)) + header(f) + body
         write(f, page + tail('<script>window.HPW_ID = "%s";</script>\n<script src="hospital.js"></script>\n' % x['id']))
     return len(index), SLUG

@@ -7,7 +7,8 @@ def pretty(name):
     """Readable hospital name from HCAI's capitals. Only changes case."""
     t = re.sub(r"(?<=[a-z])'S\b", "'s", name.title())
     t = re.sub(r"\b(Of|And|The|At|In)\b", lambda m: m.group(1).lower(), t)
-    return re.sub(r"\b(Usc|Ucla|Ucsf|Uci|Uc|Pih|Lac|Mc|Ii)\b", lambda m: m.group(1).upper(), t)
+    t = re.sub(r"\b(Usc|Ucla|Ucsf|Uci|Uc|Pih|Lac|Mc|Ii|Llc|Lp)\b", lambda m: m.group(1).upper(), t)
+    return re.sub(r"\bInc\b\.?", "Inc.", t)
 
 
 def build(root, H, head, header, tail, write):

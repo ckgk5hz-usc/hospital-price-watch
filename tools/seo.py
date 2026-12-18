@@ -10,6 +10,21 @@ SECTIONS = {'Topics': 'index.html#topics', 'Look up': 'index.html#lookup', 'News
 NAMES = {}      # file -> short page name, filled by build.py from its site map
 EXTRA = {}      # file -> (trail of (label, href) above the page, page name), for pages made outside build.py (h/, c/)
 EXTRA_NEXT = {} # file -> where-to-next steps for those pages
+EXTRA_LD = {}   # file -> extra JSON-LD objects, added by head() (datasets below; research_page adds its papers)
+
+
+def _dataset(name, desc, page, files, temporal, based_on, keywords):
+    return {'@context': 'https://schema.org', '@type': 'Dataset', 'name': name, 'description': desc, 'url': BASE + page,
+            'creator': ORG, 'isAccessibleForFree': True, 'inLanguage': 'en-US', 'temporalCoverage': temporal,
+            'spatialCoverage': {'@type': 'Place', 'name': 'California, United States'}, 'isBasedOn': based_on, 'keywords': keywords,
+            'distribution': [{'@type': 'DataDownload', 'encodingFormat': fmt, 'contentUrl': BASE + path} for path, fmt in files]}
+
+
+def title(t, n=60):
+    """Search results cut titles near 60 characters, so the site name goes when it would push the page's own words past that."""
+    t = ' '.join(str(t).split())
+    suf = ' | Hospital Price Watch'
+    return t[:-len(suf)] if len(t) > n and t.endswith(suf) else t
 
 
 def desc(s, n=155):
@@ -66,6 +81,35 @@ def ld_breadcrumb(f):
 
 ORG = {'@type': 'Organization', 'name': 'Hospital Price Watch', 'url': BASE, 'logo': BASE + 'favicon.svg',
        'description': 'An independent research companion to the USC Center for Health Financing, Policy, and Management.'}
+
+
+def datasets():
+    """Dataset JSON-LD for each page that offers a download, so the tables can turn up in Google Dataset Search. Facts only from the
+    files themselves and their documented sources."""
+    CSV, XLSX, JSON = 'text/csv', 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', 'application/json'
+    HCAI = 'https://data.chhs.ca.gov/dataset/hospital-annual-financial-disclosure-report-complete-data-set'
+    EXTRA_LD.update({
+     'hospital-prices.html': [_dataset('Prices paid to California hospitals by commercial insurers and Medicare',
+        'For each general acute care hospital in California: commercial and Medicare payment per case-mix-adjusted inpatient stay and per adjusted outpatient visit, '
+        'the commercial-to-Medicare ratio, volumes, and the CMS overall star rating. Built from HCAI\'s Hospital Measurement Combined Dataset.',
+        'hospital-prices.html', [('data/downloads/hospital_prices.csv', CSV)], '2022/2023', 'https://hcai.ca.gov/document/hospital-measurement-combined-dataset-2022-2023/',
+        ['hospital prices', 'commercial insurance', 'Medicare', 'California hospitals', 'price transparency'])],
+     'explorer.html': [_dataset('California hospital finances, FY2012 to FY2024',
+        'Yearly figures for every California hospital that files with HCAI: operating and total margin, revenue, expenses, uncompensated care, outpatient share, '
+        'discharges, payer mix and births, from the Hospital Annual Financial Disclosure reports. FY2024 is HCAI\'s audited October 2026 re-release.',
+        'explorer.html', [('data/hospitals.json', JSON)], '2012/2024', HCAI, ['hospital finances', 'operating margin', 'uncompensated care', 'HCAI', 'California hospitals'])],
+     'exhibits.html': [_dataset('Hospital Price Watch chart data',
+        'The numbers behind every chart on Hospital Price Watch, one table per chart, each with its source and notes.',
+        'exhibits.html', [('data/downloads/exhibits_all.csv', CSV), ('data/downloads/hospital-price-watch-charts.xlsx', XLSX)], '2012/2026', HCAI,
+        ['health care costs', 'hospital prices', 'insurance premiums', 'California'])],
+     'affordability-data.html': [_dataset('Employer health coverage costs and household income by state',
+        'Employer health insurance premiums and worker contributions for California, the United States and each state (AHRQ MEPS-IC), with median household income (Census CPS ASEC), by year.',
+        'affordability-data.html', [('data/downloads/affordability_states.csv', CSV)], '2016/2025', 'https://meps.ahrq.gov/mepsweb/data_stats/quick_tables_search.jsp?component=2&subcomponent=1',
+        ['health insurance premiums', 'employer coverage', 'affordability', 'MEPS-IC'])],
+     'districts.html': [_dataset('Health care affordability by California congressional district',
+        'For each California congressional district: the benchmark Marketplace premium by year and household financial strain measures from the Urban Institute\'s American Affordability Tracker.',
+        'districts.html', [('data/downloads/districts.csv', CSV)], '2017/2026', 'https://www.urban.org/', ['congressional districts', 'Marketplace premiums', 'medical debt', 'California'])],
+    })
 
 
 def ld_site():
@@ -127,6 +171,15 @@ def next_block(steps):
 
 
 def sitemap(root):
+    """sitemap.xml with <lastmod>: the date a page's main content last changed (data/page_dates.json keeps a hash of each page's
+    <main> and the date it was first seen), so search engines re-crawl only what changed."""
+    import hashlib, datetime as dt
+    store_p = os.path.join(root, 'data', 'page_dates.json')
+    try:
+        store = json.load(open(store_p))
+    except Exception:
+        store = {}
+    today = dt.date.today().isoformat()
     pages = []
     for d in ('', 'h/', 'c/'):
         p = os.path.join(root, d)
@@ -135,11 +188,18 @@ def sitemap(root):
         for f in sorted(os.listdir(p)):
             if not f.endswith('.html') or f == '404.html':
                 continue
-            s = open(os.path.join(p, f)).read(3000)
-            if 'noindex' in s:
+            s = open(os.path.join(p, f), encoding='utf-8').read()
+            if 'noindex' in s[:3000]:
                 continue
+            m = s.find('<main'); e = s.rfind('</main>')
+            core = re.sub(r'\?v=[0-9a-f]+', '', s[m:e] if m > -1 and e > m else s)
+            h = hashlib.sha1(core.encode()).hexdigest()[:16]
+            if store.get(d + f, [None])[0] != h:
+                store[d + f] = [h, today]
             pages.append(d + f)
+    store = {k: v for k, v in store.items() if k in set(pages)}
+    json.dump(store, open(store_p, 'w'), separators=(',', ':'), sort_keys=True)
     pages.sort(key=lambda x: (x != 'index.html', x.count('/'), x))
-    body = ''.join('<url><loc>%s%s</loc></url>\n' % (BASE, '' if x == 'index.html' else x) for x in pages)
+    body = ''.join('<url><loc>%s%s</loc><lastmod>%s</lastmod></url>\n' % (BASE, '' if x == 'index.html' else x, store[x][1]) for x in pages)
     open(os.path.join(root, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n%s</urlset>\n' % body)
     return len(pages)

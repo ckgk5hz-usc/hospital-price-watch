@@ -107,6 +107,17 @@ def build(root, H, head, header, tail, write, RESEARCH, BRIEFS):
     open(os.path.join(root, 'data', 'downloads', 'research.bib'), 'w', encoding='utf-8').write(
         '% Hospital Price Watch reading list: papers from the USC Center for Health Financing, Policy, and Management, and reports this site cites.\n\n' + bib(center + others))
 
+    import seo
+    def article(r):
+        a = [x.strip() for x in re.split(r',|&| and ', r['_authors']) if x.strip() and x.strip() != 'et al.']
+        o = {'@type': 'ScholarlyArticle' if badges.JOURNAL.search(r['url']) else 'Report', 'headline': r['title'][:110], 'name': r['title'], 'url': r['url'],
+             'datePublished': r['date'], 'author': [{'@type': 'Person', 'name': n} for n in a]}
+        if r['_venue']: o['isPartOf' if o['@type'] == 'ScholarlyArticle' else 'publisher'] = {'@type': 'Periodical' if o['@type'] == 'ScholarlyArticle' else 'Organization', 'name': r['_venue']}
+        doi = re.search(r'(10\.\d{4,}/[^\s?#]+)', r['url'])
+        if doi: o['identifier'] = {'@type': 'PropertyValue', 'propertyID': 'DOI', 'value': doi.group(1)}
+        return o
+    seo.EXTRA_LD['research.html'] = [{'@context': 'https://schema.org', '@type': 'ItemList', 'name': 'Research from the USC Center for Health Financing, Policy, and Management and reports cited on Hospital Price Watch',
+        'itemListElement': [{'@type': 'ListItem', 'position': k + 1, 'item': article(r)} for k, r in enumerate(center + others)]}]
     jump = ''.join('<a href="#%s">%s <span class="count">%d</span></a>' % x for x in (
         ('center', 'From the Center', len(center)), ('read', "Reports we've read", len(others)), ('latest', 'The shelf', len(shelf))))
     out = head('Research on hospital prices, finances and health costs | Hospital Price Watch',
