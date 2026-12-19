@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T16:49:31+00:00",
+ "generated": "2026-12-19T02:17:24+00:00",
  "mode": "rules-only (no ANTHROPIC_API_KEY)",
  "model": null,
  "feeds": [
@@ -325,6 +325,97 @@
    "verified_by": "rules-only",
    "link_ok": true,
    "fetched_at": "2026-12-18T16:49:31+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "0edf5073a973",
+   "title": "Healthcare costs are expected to become more volatile in 2027",
+   "url": "https://www.healthcaredive.com/news/healthcare-costs-are-expected-to-become-more-volatile-in-2027/886165/",
+   "source": "Healthcare Dive",
+   "date": "2026-12-18",
+   "summary": "Employers may need to reassess how they manage their benefits in order to provide plans that meet employees’ needs while offering some measure of affordability.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "prices"
+   ],
+   "subtopics": [
+    "prices/affordability-spending"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-19T02:17:24+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "776bd6b0f57a",
+   "title": "HHS reins in 340B discounts for STD, tuberculosis clinics",
+   "url": "https://www.healthcaredive.com/news/hhs-reins-in-340b-discounts-for-std-tb-clinics/886323/",
+   "source": "Healthcare Dive",
+   "date": "2026-12-18",
+   "summary": "New program eligibility requirements will end a decade-long policy that allowed STD and TB clinics to get 340B discounts if they received free supplies, closing a major loophole, per the HHS.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "prices",
+    "policy",
+    "access"
+   ],
+   "subtopics": [
+    "prices/drug-prices",
+    "policy/federal-rules",
+    "access/closures-service-cuts"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-19T02:17:24+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "979a9d4d74c7",
+   "title": "California sues CMS for blocking $2.3B in Medicaid funding",
+   "url": "https://www.healthcaredive.com/news/california-sues-cms-for-blocking-23b-in-medicaid-funding/886312/",
+   "source": "Healthcare Dive",
+   "date": "2026-12-18",
+   "summary": "The state alleges the CMS unlawfully stopped the funds due to California’s political opposition to the Trump administration. Financing for California’s in-home care program is on the line.",
+   "place": "california",
+   "state": null,
+   "topics": [
+    "access",
+    "policy"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts",
+    "policy/federal-rules",
+    "policy/courts-enforcement"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-19T02:17:24+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "689dc4508fdc",
+   "title": "Americans’ support for single-payer healthcare hits record high: Gallup",
+   "url": "https://www.healthcaredive.com/news/americans-support-for-single-payer-healthcare-hits-record-high-gallup/886293/",
+   "source": "Healthcare Dive",
+   "date": "2026-12-18",
+   "summary": "For the first time in 16 years of Gallup’s surveys, most Americans want a public healthcare system. But support remains mostly among Democrats and independents, more of whom now favor single payer.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "policy"
+   ],
+   "subtopics": [
+    "policy/california-policy"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-19T02:17:24+00:00",
    "section": "news",
    "type": "News"
   },
@@ -9008,104 +9099,10 @@
    ],
    "section": "research",
    "type": "Analysis"
-  },
-  {
-   "id": "1264cc43530b",
-   "title": "UnitedHealth eyes Medicare Advantage opportunities, bolstered by Q3 profit growth",
-   "url": "https://www.healthcaredive.com/news/unitedhealth-q3-2026-profits-soar-medicare-advantage-strategy/832827/",
-   "source": "Healthcare Dive",
-   "date": "2026-10-13",
-   "summary": "UnitedHealth raised its 2026 earnings guidance and outperformed analyst expectations for the third time this year, suggesting its financial turnaround is sustainable.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "finances",
-    "insurance"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-13T23:30:15+00:00",
-   "subtopics": [
-    "finances/margins-profits",
-    "insurance/medicare-advantage",
-    "insurance/insurer-performance"
-   ],
-   "section": "news",
-   "type": "News"
-  },
-  {
-   "id": "01b504ce6aee",
-   "title": "Judge rejects NC State Health Plan's request to block Atrium affordability program",
-   "url": "https://www.fiercehealthcare.com/payers/judge-rejects-nc-state-health-plans-request-block-atrium-affordability-program",
-   "source": "Fierce Healthcare",
-   "date": "2026-10-13",
-   "summary": "The state's treasurer has said the large health system's Affordability Protection Program, a response to being left out of a preferred provider program, would bankrupt the public health plan.",
-   "place": "state",
-   "state": "North Carolina",
-   "topics": [
-    "policy",
-    "prices",
-    "finances"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": true,
-   "fetched_at": "2026-10-13T23:30:15+00:00",
-   "subtopics": [
-    "policy/state-policy",
-    "policy/courts-enforcement",
-    "prices/affordability-spending",
-    "finances/distress-layoffs"
-   ],
-   "section": "news",
-   "type": "News"
-  },
-  {
-   "id": "add4b25211ff",
-   "title": "43% of hospitals are in the red: 6 financial notes",
-   "url": "https://www.beckershospitalreview.com/finance/43-of-hospitals-are-in-the-red-6-financial-notes/",
-   "source": "Becker's Hospital Review",
-   "date": "2026-10-13",
-   "summary": "Hospital margins fell in August as financial pressures mounted and the share of hospitals operating at a loss is growing, according to Kaufman Hall’s “National Hospital Flash Report,” released Oct. 13. The report is based on August 2026 financial performance data from 1,300 hospitals, provided by…",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "finances"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-13T23:30:15+00:00",
-   "subtopics": [
-    "finances/distress-layoffs"
-   ],
-   "section": "news",
-   "type": "News"
-  },
-  {
-   "id": "d58f7d0d4be2",
-   "title": "Nearly Three-Quarters of Medicare Advantage Enrollees Could be Denied a Medigap Policy Due to a Pre-Existing Condition",
-   "url": "https://www.kff.org/medicare/nearly-three-quarters-of-medicare-advantage-enrollees-could-be-denied-a-medigap-policy-due-to-a-pre-existing-condition/",
-   "source": "KFF",
-   "date": "2026-10-13",
-   "summary": "This analysis examines the share of Medicare Advantage enrollees who have a pre-existing condition that could result in a Medigap denial if they seek to switch to traditional Medicare outside their one-time 12-month trial period, including national estimates and estimates by age and by state. KFF…",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "insurance",
-    "access"
-   ],
-   "subtopics": [
-    "insurance/medicare-advantage",
-    "access/charity-medical-debt"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00",
-   "section": "research",
-   "type": "Analysis"
   }
  ],
  "sections": {
-  "news": 295,
-  "research": 102
+  "news": 296,
+  "research": 101
  }
 }

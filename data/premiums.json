@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-18T16:49:38+00:00",
+ "generated": "2026-12-19T02:17:31+00:00",
  "queries": 109,
  "failed_queries": [],
- "count": 198,
+ "count": 199,
  "items": [
   {
    "id": "77b20b5b3f67",
@@ -1862,6 +1862,19 @@
    "found_via": "National",
    "tier": "metro",
    "kind": "premium"
+  },
+  {
+   "id": "4f8ed29fa15d",
+   "title": "Without Extension of Enhanced Federal Tax Credits in 2026, Renewing Consumers Switched Down to Lower Coverage Bronze Plans and Now Face Higher Out-of-Pocket Costs",
+   "source": "Covered California",
+   "date": "2026-09-21",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5CTWJ4N1g3UzllZVVwY0tubF9BU0pkZlE1UzFhRXJoT0JLZ0JoblFtQjJXVGw0REFsa2RrN2U3bTdzMjdFem1JTGdqRFdQVzhqS25wMlBqWWJiUUVOS0hFcU5BRldmckVxanBXSXpaX1p1QkdmeWdBdg?oc=5",
+   "place": "california",
+   "state": null,
+   "figure": null,
+   "found_via": "California",
+   "kind": "cost",
+   "tier": "official"
   },
   {
    "id": "42d46bba01ae",
