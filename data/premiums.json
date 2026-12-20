@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-19T15:57:02+00:00",
+ "generated": "2026-12-20T01:58:56+00:00",
  "queries": 109,
  "failed_queries": [
   "Fierce Healthcare"
  ],
- "count": 199,
+ "count": 197,
  "items": [
   {
    "id": "77b20b5b3f67",
@@ -2560,32 +2560,6 @@
    "source": "Los Angeles Times",
    "date": "2026-08-24",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeTVHS3M2dHJmUVFCRkE4RmRpcmVNY2E0SjhfT3R1MkpuVzJqcjZ2RTdfMDhHTHdId0tNbGl5RTQyMXBFd0R0OHZKcmNyNXhuVk1XVlZDNEFlVGxpSUZtUnNyTmhYS1o1aGE5NDVuNWdmemZqVHozTFVhZ3d2QmZZUXVnQjU4T1dKOFRnd2N4Tlh6eDVaMXhHR3NkNHJ4Q0l5TkhlVXhzeFRMaEZDV1E2RzdDQ0ZzTEZvR3RNZGpvMmxnbFc3UFIxcGphT0lFbWc?oc=5",
-   "place": "california",
-   "state": null,
-   "figure": null,
-   "found_via": "California",
-   "kind": "cost",
-   "tier": "national"
-  },
-  {
-   "id": "f72b6e7035f7",
-   "title": "Many Californians Go Uninsured after Expiration of Federal Enhanced Tax Credits",
-   "source": "Covered California",
-   "date": "2026-08-21",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdGhYbExpa281cjFGcW1BSTd6bEtQc1hZaUFaM2NzYndjNW8zcFBYREZWdXZaMVV3OXNwc0ZIa2VaallXT0xGdURjX3FvQzhHXzFnakRsV3FULUdDUldKQW4wMXJQeVRBYlJKTkpLejU2Ry1RV3dDYVFLTVJ3bnRHWHF4cjhyMzkyT2ZV?oc=5",
-   "place": "california",
-   "state": null,
-   "figure": null,
-   "found_via": "California",
-   "kind": "cost",
-   "tier": "official"
-  },
-  {
-   "id": "284cb64ba904",
-   "title": "California nearly achieved universal healthcare. Now, millions are losing coverage",
-   "source": "Los Angeles Times",
-   "date": "2026-08-21",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRkxBYnVad1hST2dCdDZsT3psY0lBTFNpY1piVmdkYlY5NXRpd2tEVTRmMHltTGtkckttRE9SOEVGdlFPZVJTR3hMbTVnS0ppRVJ4ZlhCU3BReVJ0UDMwWkVjNWs1SWRsVV81OXgxTkxaZXZSY21Za3pOQlFUVml5WWdxMG15UG92SW5IeGtHWHZnb05FMUVUYklvYW45SlNTdzh2TnBRcWVmcS04SUpGNHRMMjZnUzRSQjFJZWpwWUYyS3V4YllBUEN0RUI?oc=5",
    "place": "california",
    "state": null,
    "figure": null,
