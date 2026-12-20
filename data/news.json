@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T01:58:50+00:00",
+ "generated": "2026-12-20T16:12:31+00:00",
  "mode": "rules-only (no ANTHROPIC_API_KEY)",
  "model": null,
  "feeds": [
@@ -31,9 +31,9 @@
    "id": "fierce",
    "name": "Fierce Healthcare",
    "url": "https://www.fiercehealthcare.com/rss/xml",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "items": 25,
+   "error": null
   },
   {
    "id": "stat",
@@ -1282,6 +1282,27 @@
    "verified_by": "rules-only",
    "link_ok": true,
    "fetched_at": "2026-12-16T05:04:44+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "e1d88da6be84",
+   "title": "Senate sends healthcare legislative package to President Trump's desk",
+   "url": "https://www.fiercehealthcare.com/payers/lawmakers-are-now-turning-their-focus-health-reform-here-are-3-key-elements",
+   "source": "Fierce Healthcare",
+   "date": "2026-12-14",
+   "summary": "In the early hours of Sunday morning, the Senate finally pushed a legislative package with multiple healthcare priorities over the line, with multiple industry organizations celebrating the 11th hour congressional success.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "policy"
+   ],
+   "subtopics": [
+    "policy/congress"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-20T16:12:31+00:00",
    "section": "news",
    "type": "News"
   },
@@ -9077,32 +9098,10 @@
    "fetched_at": "2026-10-20T22:44:25+00:00",
    "section": "research",
    "type": "Analysis"
-  },
-  {
-   "id": "4769eee79e23",
-   "title": "Key Facts About Medigap Enrollment and Premiums for Medicare Beneficiaries",
-   "url": "https://www.kff.org/medicare/key-facts-about-medigap-enrollment-and-premiums-for-medicare-beneficiaries/",
-   "source": "KFF",
-   "date": "2026-10-13",
-   "summary": "This brief presents facts about Medigap, including the characteristics of Medicare beneficiaries with a Medigap policy, variation in Medigap enrollment by state, and Medigap premiums.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "insurance"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": true,
-   "fetched_at": "2026-10-13T23:30:15+00:00",
-   "subtopics": [
-    "insurance/medicare-advantage",
-    "insurance/coverage-insurers"
-   ],
-   "section": "research",
-   "type": "Analysis"
   }
  ],
  "sections": {
-  "news": 296,
-  "research": 101
+  "news": 297,
+  "research": 100
  }
 }
