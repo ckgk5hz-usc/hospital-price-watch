@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T02:17:38+00:00",
+ "generated": "2026-12-21T20:17:51+00:00",
  "mode": "rules-only (no ANTHROPIC_API_KEY)",
  "model": null,
  "feeds": [
@@ -126,6 +126,100 @@
  ],
  "count": 400,
  "items": [
+  {
+   "id": "eb522979b83e",
+   "title": "Employer vs. Medicare Spending: Implications for Lowering the Medicare Eligibility Age",
+   "url": "https://www.kff.org/health-costs/employer-vs-medicare-spending-implications-for-lowering-the-medicare-eligibility-age/",
+   "source": "KFF",
+   "date": "2026-12-21",
+   "summary": "This KFF analysis examines how spending in employer-sponsored health insurance plans compares to spending in Medicare and illustrates how expanding Medicare to a younger age cohort could reduce total health care spending on behalf of people who shift from employer plans to Medicare.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance",
+    "prices"
+   ],
+   "subtopics": [
+    "insurance/medicare-advantage",
+    "prices/affordability-spending"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-21T20:17:51+00:00",
+   "section": "research",
+   "type": "Analysis"
+  },
+  {
+   "id": "67df320cfeb6",
+   "title": "UnitedHealth hit with $2M fine for overcharging MA patients",
+   "url": "https://www.healthcaredive.com/news/unitedhealth-hit-with-2m-fine-for-overcharging-ma-patients/886435/",
+   "source": "Healthcare Dive",
+   "date": "2026-12-21",
+   "summary": "The CMS attributes the extra charges to ‘defects’ in the healthcare company’s monitoring processes. UnitedHealth can appeal the decision.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "prices",
+    "insurance",
+    "policy"
+   ],
+   "subtopics": [
+    "prices/surprise-billing",
+    "insurance/insurer-performance",
+    "policy/courts-enforcement"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-21T20:17:51+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "61b56452ceba",
+   "title": "Senate passes healthcare package in Congress’ final hours",
+   "url": "https://www.healthcaredive.com/news/senate-passes-healthcare-package-congress-final-hours/886393/",
+   "source": "Healthcare Dive",
+   "date": "2026-12-21",
+   "summary": "The package, which includes a grab bag of price transparency, pharmacy benefit manager, Medicare Advantage, doctor pay and biosimilar reforms, now heads to the president’s desk.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "policy",
+    "prices",
+    "insurance"
+   ],
+   "subtopics": [
+    "policy/congress",
+    "prices/price-transparency",
+    "insurance/medicare-advantage"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-21T20:17:51+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "47bcda25b2b1",
+   "title": "MU Health Care’s operating income falls by half to $34M in FY 2026: 6 things to know",
+   "url": "https://www.beckershospitalreview.com/finance/mu-health-cares-operating-income-falls-by-half-to-34m-in-fy-2026-6-things-to-know/",
+   "source": "Becker's Hospital Review",
+   "date": "2026-12-21",
+   "summary": "Columbia, Mo.-based MU Health Care posted operating income of $33.8 million (1.6% operating margin) in fiscal year 2026, ended June 30, down from $68.4 million (3.6% margin) in fiscal 2025, according to the University of Missouri System’s financial report. Six things to know: 1. Total operating…",
+   "place": "state",
+   "state": "Missouri",
+   "topics": [
+    "finances"
+   ],
+   "subtopics": [
+    "finances/margins-profits"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-21T20:17:51+00:00",
+   "section": "news",
+   "type": "News"
+  },
   {
    "id": "7db57d336479",
    "title": "Inside Deloitte’s ‘Wizard of Oz’ Playbook To Deploy AI in Tennessee Medicaid",
@@ -8986,122 +9080,10 @@
    "fetched_at": "2026-10-20T22:44:44+00:00",
    "section": "research",
    "type": "Commentary"
-  },
-  {
-   "id": "b9af17a72f87",
-   "title": "As Workers Brace for Higher Health Insurance Costs, Policymakers Have Options to Improve Affordability",
-   "url": "https://chir.georgetown.edu/as-workers-brace-for-higher-health-insurance-costs-policymakers-have-options-to-improve-affordability/",
-   "source": "Georgetown CHIR",
-   "date": "2026-10-15",
-   "summary": "Workers are about to get their first look at job-based health insurance costs for next year, which are expected to climb more than usual. In this blog, CHIR experts discuss growing coverage affordability issues for workers and employers, along with options available to federal policymakers to…",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "insurance",
-    "prices"
-   ],
-   "subtopics": [
-    "insurance/marketplace-premiums",
-    "insurance/coverage-insurers",
-    "prices/affordability-spending"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-20T22:46:54+00:00",
-   "section": "research",
-   "type": "Analysis"
-  },
-  {
-   "id": "0e4e7eacdfce",
-   "title": "HCAI Performs Healthcare Access Stability Unit Stakeholder Engagement",
-   "url": "https://hcai.ca.gov/health-care-access-stability-unit-survey/",
-   "source": "California HCAI",
-   "date": "2026-10-15",
-   "summary": "The California Department of Health Care Access and Information (HCAI) is conducting a statewide stakeholder engagement effort to better understand the factors affecting health care access and service stability throughout California.",
-   "place": "california",
-   "state": null,
-   "topics": [
-    "policy"
-   ],
-   "subtopics": [
-    "policy/california-policy"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-20T22:46:54+00:00",
-   "section": "research",
-   "type": "Government"
-  },
-  {
-   "id": "1df6803ec270",
-   "title": "Rush University System for Health, Endeavor Health unveil 12-hospital merger",
-   "url": "https://www.fiercehealthcare.com/providers/rush-university-system-health-endeavor-health-unveil-12-hospital-merger",
-   "source": "Fierce Healthcare",
-   "date": "2026-10-14",
-   "summary": "The resulting nonprofit system would be Illinois' largest by hospital count and comprise nearly $11 billion in annual operating revenue.",
-   "place": "state",
-   "state": "Illinois",
-   "topics": [
-    "markets",
-    "finances"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": true,
-   "fetched_at": "2026-10-15T15:35:16+00:00",
-   "subtopics": [
-    "markets/mergers",
-    "finances/margins-profits"
-   ],
-   "section": "news",
-   "type": "News"
-  },
-  {
-   "id": "60755f37f44b",
-   "title": "What Could Medicaid Work Requirements Mean for SSI Applicants?",
-   "url": "https://www.kff.org/medicaid/what-could-medicaid-work-requirements-mean-for-ssi-applicants/",
-   "source": "KFF",
-   "date": "2026-10-14",
-   "summary": "Medicaid work requirements may make it more difficult for some SSI applicants to maintain coverage due to the added complexity of navigating the verification process for the medical frailty exclusion. KFF's policy analysis explains why SSI applicants are particularly at risk of going uninsured…",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "access",
-    "insurance"
-   ],
-   "subtopics": [
-    "access/medicaid-cuts",
-    "insurance/coverage-insurers"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00",
-   "section": "research",
-   "type": "Analysis"
-  },
-  {
-   "id": "7b754ccdd446",
-   "title": "What Could Medicaid Work Requirements Mean for People with Disabilities Waiting for Medicare Coverage?",
-   "url": "https://www.kff.org/medicaid/what-could-medicaid-work-requirements-mean-for-people-with-disabilities-waiting-for-medicare-coverage/",
-   "source": "KFF",
-   "date": "2026-10-14",
-   "summary": "This analysis finds that Medicaid through the expansion pathway covered over 1 in 4 SSDI applicants and beneficiaries waiting to become eligible for Medicare (120,300 people out of a total 415,300 in 2023). In future years, people applying for and new to SSDI may experience difficulties maintaining…",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "access"
-   ],
-   "subtopics": [
-    "access/medicaid-cuts"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00",
-   "section": "research",
-   "type": "Analysis"
   }
  ],
  "sections": {
-  "news": 297,
-  "research": 100
+  "news": 299,
+  "research": 97
  }
 }
