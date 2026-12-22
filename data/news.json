@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T20:17:51+00:00",
+ "generated": "2026-12-22T03:57:44+00:00",
  "mode": "rules-only (no ANTHROPIC_API_KEY)",
  "model": null,
  "feeds": [
@@ -217,6 +217,50 @@
    "verified_by": "rules-only",
    "link_ok": null,
    "fetched_at": "2026-12-21T20:17:51+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "360644ef6b4b",
+   "title": "Tracking Implementation of the 2025 Reconciliation Law: Medicaid Work Requirements",
+   "url": "https://www.kff.org/medicaid/tracking-implementation-of-the-2025-reconciliation-law-medicaid-work-requirements-state-policies/",
+   "source": "KFF",
+   "date": "2026-12-21",
+   "summary": "Detailed state and national data related to the 2025 Reconciliation Law Medicaid Work Requirements",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "access",
+    "policy"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts",
+    "policy/congress"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-22T03:57:44+00:00",
+   "section": "research",
+   "type": "Analysis"
+  },
+  {
+   "id": "9277dd1db6f6",
+   "title": "Emory Healthcare cuts patient falls nearly 28% with AI room sensors",
+   "url": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/emory-healthcare-cuts-patient-falls-nearly-28-with-ai-room-sensors/",
+   "source": "Becker's Hospital Review",
+   "date": "2026-12-21",
+   "summary": "Atlanta-based Emory Healthcare cut its total patient fall rate nearly 28% across 21 hospital units after installing AI-powered sensors from VirtuSense, according to a December feature in Emory Magazine. Falls that caused injury dropped almost 31%. Patient days rose 10%, yet Emory recorded 57 fewer…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance"
+   ],
+   "subtopics": [
+    "insurance/coverage-insurers"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-22T03:57:44+00:00",
    "section": "news",
    "type": "News"
   },
@@ -6156,29 +6200,6 @@
    "type": "Analysis"
   },
   {
-   "id": "ee79fd7fff2c",
-   "title": "Tracking Implementation of the 2025 Reconciliation Law: Medicaid Work Requirements",
-   "url": "https://www.kff.org/medicaid/medicaid-work-requirements-tracker-overview/",
-   "source": "KFF",
-   "date": "2026-11-03",
-   "summary": "KFF's interactive tracks key data and policies that will affect how states implement Medicaid work requirements, which are required under the 2025 budget reconciliation law starting in January 2027. The tracker includes state-level data on Medicaid enrollment and renewal outcomes as well as current…",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "access",
-    "policy"
-   ],
-   "subtopics": [
-    "access/medicaid-cuts",
-    "policy/congress"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": true,
-   "fetched_at": "2026-11-03T18:24:27+00:00",
-   "section": "research",
-   "type": "Analysis"
-  },
-  {
    "id": "a9db4656233d",
    "title": "Tracking Implementation of the 2025 Reconciliation Law: Medicaid Work Requirements Data and Policies",
    "url": "https://www.kff.org/medicaid/medicaid-work-requirements-tracker-state-national-data-and-policies/",
@@ -9034,56 +9055,10 @@
    "fetched_at": "2026-10-20T22:44:25+00:00",
    "section": "research",
    "type": "Analysis"
-  },
-  {
-   "id": "96217f20e959",
-   "title": "Fierce Healthcare Regulatory Recap: HHS presses medical groups on gender-affirming care for minors; CMS distributes RHTP funding to 5 states",
-   "url": "https://www.fiercehealthcare.com/regulatory/fierce-healthcare-regulatory-recap-hhs-demands-info-leading-medical-orgs-minor-sex",
-   "source": "Fierce Healthcare",
-   "date": "2026-10-15",
-   "summary": "The latest news from CMS and HHS this week: HHS demands info on ‘sex-rejecting procedures’ for minors, CMS releases more RHTP funds and more.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "access",
-    "markets",
-    "policy"
-   ],
-   "subtopics": [
-    "access/medicaid-cuts",
-    "markets/physician-practices",
-    "policy/federal-rules"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00",
-   "section": "news",
-   "type": "News"
-  },
-  {
-   "id": "6f5c802c5992",
-   "title": "Prior Authorization Can Protect Patients If Every Health Plan Runs It the Same Way",
-   "url": "https://www.chcf.org/blog/2026/10/15/prior-authorization-can-protect-patients-if-every-health-plan-runs-same-way/",
-   "source": "California Health Care Foundation",
-   "date": "2026-10-15",
-   "summary": "California families deserve a predictable path to coverage decisions. Standardization would speed up approvals and rebuild public trust.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "insurance"
-   ],
-   "subtopics": [
-    "insurance/denials-prior-auth"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:44+00:00",
-   "section": "research",
-   "type": "Commentary"
   }
  ],
  "sections": {
   "news": 299,
-  "research": 97
+  "research": 96
  }
 }
