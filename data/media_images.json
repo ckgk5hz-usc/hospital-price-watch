@@ -51,9 +51,17 @@
 "checked": "2026-12-16",
 "img": "https://kffhealthnews.org/wp-content/uploads/sites/8/2026/12/Cummins.jpg"
 },
+"https://kffhealthnews.org/insurance/employed-sponsored-job-based-health-insurance-costs-affordability-priced-out/": {
+"checked": "2026-12-22",
+"img": "https://kffhealthnews.org/wp-content/uploads/sites/8/2026/12/EmployerSponsoredInsurance_121726.png"
+},
 "https://kffhealthnews.org/medicaid/ai-artificial-intelligence-medicaid-deloitte-run-eligibility-systems-wizard-of-oz-tennessee/": {
 "checked": "2026-12-18",
 "img": "https://kffhealthnews.org/wp-content/uploads/sites/8/2026/12/GettyImages-2219338782.jpg"
+},
+"https://kffhealthnews.org/medicaid/listen-california-sues-trump-administration-over-billions-of-withheld-medicaid-dollars/": {
+"checked": "2026-12-22",
+"img": "https://kffhealthnews.org/wp-content/uploads/sites/8/2027/01/GettyImages-1137329112.jpg"
 },
 "https://kffhealthnews.org/medicaid/seiu-uhw-union-healthcare-industry-california-ballot-initiatives-clinic-executive-pay/": {
 "checked": "2026-12-04",
@@ -119,13 +127,9 @@
 "checked": "2026-12-04",
 "img": "https://www.kff.org/wp-content/uploads/sites/7/2026/05/Hospital-Prices-Have-Risen-Much-Faster-for-Private-Insurance-Than-Medicare-Since-2019_FI.png"
 },
-"https://www.kff.org/medicaid/prescription-drug-usage-among-medicaid-expansion-adults/": {
-"checked": "2026-12-18",
-"img": "https://www.kff.org/wp-content/uploads/sites/7/2026/12/ePpLK-over-half-of-medicaid-expansion-adults-filled-a-prescription-for-at-least-one-drug-including-1-in-6-who-filled-prescriptions-for-10-or-more-different-drugs-.png"
-},
-"https://www.kff.org/medicaid/tracking-implementation-of-the-2025-reconciliation-law-medicaid-work-requirements-state-policies/": {
+"https://www.kff.org/racial-equity-and-health-policy/racial-disparities-in-health-care-costs-and-affordability/": {
 "checked": "2026-12-22",
-"img": "https://www.kff.org/wp-content/uploads/sites/7/2025/08/Feature-Image.png"
+"img": "https://www.kff.org/wp-content/uploads/sites/7/2026/12/Hispanic-NHPI-AIAN-and-Black-Adults-Are-More-Likely-to-Go-Without-Care-Due-to-Cost-Than-White-Adults_FI.png"
 },
 "https://www.ktvu.com/video/1729524": {
 "checked": "2026-12-04",
@@ -150,5 +154,9 @@
 "https://www.rand.org/pubs/research_reports/RRA1144-2-v2.html": {
 "checked": "2026-12-04",
 "img": "https://www.rand.org/content/rand/pubs/research_reports/RRA1144-2-v2/jcr:content/par/teaser.crop.1200x900.ct.jpeg/1733322823378.jpeg"
+},
+"https://www.statnews.com/2026/12/22/patty-murray-public-comment-public-health-infrastructure-saves-lives-act/?utm_campaign=rss": {
+"checked": "2026-12-22",
+"img": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2287084763-1024x576.jpg"
 }
 }

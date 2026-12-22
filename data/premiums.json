@@ -1,9 +1,35 @@
 {
- "generated": "2026-12-22T03:57:53+00:00",
+ "generated": "2026-12-22T18:00:30+00:00",
  "queries": 109,
  "failed_queries": [],
- "count": 197,
+ "count": 199,
  "items": [
+  {
+   "id": "666ef5310cf1",
+   "title": "Health insurance through work used to protect you from rising costs. Not anymore.",
+   "source": "The Washington Post",
+   "date": "2026-12-22",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQanRyM0JDam5fN2haRW9qZ1paekZRQm9oYXdVYXVwQWhCM3pnUlhsTVI2eXpmQ3hoeWVUUE1YbWVoOGkzVnlYOW9YSjU4ajNJMnEtOGJ2LWZvMnVuN0F0V0pZMGFVNUs1THN6TTFxOU5TNnhsZGxZYUdOVHJySDJYYnREc18yTTRIbHFJaXhmYm1BY3kwc3dBekZUVDRkT25KMjhpTlJuOTNkdGl4SzZLSVhSQ3BLQnF3VC00ckFR?oc=5",
+   "place": "national",
+   "state": null,
+   "figure": null,
+   "found_via": "National",
+   "kind": "premium",
+   "tier": "national"
+  },
+  {
+   "id": "7306fe5e9572",
+   "title": "Americans With Job-Based Health Insurance Aren’t Insulated From Rising Medical Costs",
+   "source": "KFF Health News",
+   "date": "2026-12-22",
+   "url": "https://kffhealthnews.org/insurance/employed-sponsored-job-based-health-insurance-costs-affordability-priced-out/",
+   "place": "national",
+   "state": null,
+   "figure": null,
+   "found_via": "direct feed",
+   "kind": "premium",
+   "tier": "national"
+  },
   {
    "id": "77b20b5b3f67",
    "title": "Without Federal Action, Consumers Can Expect Higher Premiums and Loss of Coverage in 2027",
