@@ -43,6 +43,10 @@
 "checked": "2026-12-04",
 "img": "https://healthcostinstitute.org/wp-content/uploads/images/easyblog_articles/759/Screenshot-2025-07-14-141748.png"
 },
+"https://kffhealthnews.org/health-care-costs/bill-of-the-month-2026-best-advice-medical-charges/": {
+"checked": "2026-12-23",
+"img": "https://kffhealthnews.org/wp-content/uploads/sites/8/2026/12/BOTM-EOY2026-2_3840x2560web.jpg"
+},
 "https://kffhealthnews.org/health-care-costs/health-industry-consolidation-mergers-hospitals-doctors-rising-costs-obamacare-not-key-culprit": {
 "checked": "2026-12-04",
 "img": "https://kffhealthnews.org/wp-content/uploads/sites/8/2025/12/GettyImages-2160194387.jpg"
@@ -51,9 +55,9 @@
 "checked": "2026-12-16",
 "img": "https://kffhealthnews.org/wp-content/uploads/sites/8/2026/12/Cummins.jpg"
 },
-"https://kffhealthnews.org/insurance/employed-sponsored-job-based-health-insurance-costs-affordability-priced-out/": {
-"checked": "2026-12-22",
-"img": "https://kffhealthnews.org/wp-content/uploads/sites/8/2026/12/EmployerSponsoredInsurance_121726.png"
+"https://kffhealthnews.org/health-industry/insurers-privacy-personal-sensitive-data-sharing-lawsuits-member-portals/": {
+"checked": "2026-12-23",
+"img": "https://kffhealthnews.org/wp-content/uploads/sites/8/2026/12/GettyImages-2283773176.jpg"
 },
 "https://kffhealthnews.org/medicaid/ai-artificial-intelligence-medicaid-deloitte-run-eligibility-systems-wizard-of-oz-tennessee/": {
 "checked": "2026-12-18",
@@ -123,13 +127,17 @@
 "checked": "2026-12-04",
 "img": "https://www.kff.org/wp-content/uploads/sites/7/2026/05/Hospital-Prices-Have-Risen-Much-Faster-for-Private-Insurance-Than-Medicare-Since-2019_FI.png"
 },
-"https://www.kff.org/medicaid/medicaid-enrollees-who-use-long-term-care-and-dont-have-medicare-implications-for-federal-reforms/": {
+"https://www.kff.org/medicaid/medicaid-home-care-in-2026-what-to-know-ahead-of-the-2027-policy-debates/": {
 "checked": "2026-12-23",
-"img": "https://www.kff.org/wp-content/uploads/sites/7/2026/12/About-2.6-Million-Medicaid-Enrollees-Who-Use-Long-Term-Care-Do-Not-Have-Medicare-Coverage_Most-of-Whom-Are-Adults_FI.png"
+"img": "https://www.kff.org/wp-content/uploads/sites/7/2026/12/Medicaid-Home-Care-in-2026-What-to-Know-Ahead-of-the-2027-Policy-Debates.png"
 },
-"https://www.kff.org/racial-equity-and-health-policy/racial-disparities-in-health-care-costs-and-affordability/": {
-"checked": "2026-12-22",
-"img": "https://www.kff.org/wp-content/uploads/sites/7/2026/12/Hispanic-NHPI-AIAN-and-Black-Adults-Are-More-Likely-to-Go-Without-Care-Due-to-Cost-Than-White-Adults_FI.png"
+"https://www.kff.org/medicaid/medicaid-work-requirements-and-substance-use-disorders-exclusion-pathways-and-challenges/": {
+"checked": "2026-12-23",
+"img": "https://www.kff.org/wp-content/uploads/sites/7/2026/12/Medicaid-Expansion-is-the-Primary-Medicaid-Pathway-for-People-with-Substance-Use-Disorders_FI.png"
+},
+"https://www.kff.org/medicaid/most-states-plan-to-work-with-mcos-to-implement-medicaid-work-requirements/": {
+"checked": "2026-12-23",
+"img": "https://www.kff.org/wp-content/uploads/sites/7/2026/12/Medicaid-MCOs-and-work-1.png"
 },
 "https://www.ktvu.com/video/1729524": {
 "checked": "2026-12-04",
@@ -155,8 +163,12 @@
 "checked": "2026-12-04",
 "img": "https://www.rand.org/content/rand/pubs/research_reports/RRA1144-2-v2/jcr:content/par/teaser.crop.1200x900.ct.jpeg/1733322823378.jpeg"
 },
-"https://www.statnews.com/2026/12/22/patty-murray-public-comment-public-health-infrastructure-saves-lives-act/?utm_campaign=rss": {
-"checked": "2026-12-22",
-"img": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2287084763-1024x576.jpg"
+"https://www.statnews.com/2026/12/23/health-enws-how-health-insurance-systematically-fails-us/?utm_campaign=rss": {
+"checked": "2026-12-23",
+"img": "https://www.statnews.com/wp-content/uploads/2025/03/GettyImages-2187619311-1024x576.jpg"
+},
+"https://www.statnews.com/2026/12/23/medical-debt-despite-health-insurance-part-9-out-of-pocket-series/?utm_campaign=rss": {
+"checked": "2026-12-23",
+"img": "https://www.statnews.com/wp-content/uploads/2026/12/haley-friesen-stat-lowry-02-74a0093-review-1024x576.jpg"
 }
 }

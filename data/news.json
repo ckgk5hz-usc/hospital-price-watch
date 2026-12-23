@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T03:23:16+00:00",
+ "generated": "2026-12-23T17:56:35+00:00",
  "mode": "rules-only (no ANTHROPIC_API_KEY)",
  "model": null,
  "feeds": [
@@ -126,6 +126,228 @@
  ],
  "count": 400,
  "items": [
+  {
+   "id": "e994ce2de5d4",
+   "title": "The Year’s Best Advice for Patients Facing Big Medical Bills",
+   "url": "https://kffhealthnews.org/health-care-costs/bill-of-the-month-2026-best-advice-medical-charges/",
+   "source": "KFF Health News",
+   "date": "2026-12-23",
+   "summary": "As the “Bill of the Month” series approaches its ninth anniversary, here are 2026’s top takeaways for patients navigating a healthcare minefield.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "prices",
+    "access"
+   ],
+   "subtopics": [
+    "prices/surprise-billing",
+    "access/medicaid-cuts"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-23T17:56:35+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "4a735f93550c",
+   "title": "That Health Insurance Portal May Not Be So Private",
+   "url": "https://kffhealthnews.org/health-industry/insurers-privacy-personal-sensitive-data-sharing-lawsuits-member-portals/",
+   "source": "KFF Health News",
+   "date": "2026-12-23",
+   "summary": "Four class action lawsuits allege that health insurance companies spy on their members, then share their data. The companies are fighting the suits and have asked that they be dismissed.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance"
+   ],
+   "subtopics": [
+    "insurance/coverage-insurers"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-23T17:56:35+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "444018592a7f",
+   "title": "Medicaid Work Requirements and Substance Use Disorders: Exclusion Pathways and Challenges",
+   "url": "https://www.kff.org/medicaid/medicaid-work-requirements-and-substance-use-disorders-exclusion-pathways-and-challenges/",
+   "source": "KFF",
+   "date": "2026-12-23",
+   "summary": "This analysis estimates the share of adults with substance use disorders (SUDs) that are enrolled through the ACA expansion pathway and discusses the challenges these individuals may face in qualifying for SUD-related exclusions from Medicaid work requirements.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "access",
+    "insurance"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts",
+    "insurance/marketplace-premiums"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-23T17:56:35+00:00",
+   "section": "research",
+   "type": "Analysis"
+  },
+  {
+   "id": "c57e414e5c44",
+   "title": "Medicaid Home Care in 2026: What to Know Ahead of the 2027 Policy Debates",
+   "url": "https://www.kff.org/medicaid/medicaid-home-care-in-2026-what-to-know-ahead-of-the-2027-policy-debates/",
+   "source": "KFF",
+   "date": "2026-12-23",
+   "summary": "Medicaid home care programs stayed mostly stable in 2026 but vary widely by state. Data from KFF’s 2026 survey of Medicaid home care programs offer a starting point for tracking important program changes in 2027 and beyond, as states manage budget pressures, workforce shortages, and increased…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "access"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-23T17:56:35+00:00",
+   "section": "research",
+   "type": "Analysis"
+  },
+  {
+   "id": "7d464a378208",
+   "title": "Most States Plan to Work with MCOs to Implement Medicaid Work Requirements",
+   "url": "https://www.kff.org/medicaid/most-states-plan-to-work-with-mcos-to-implement-medicaid-work-requirements/",
+   "source": "KFF",
+   "date": "2026-12-23",
+   "summary": "This issue brief provides an overview of how Medicaid managed care organizations (MCOs) can assist states in implementing new work requirements and an analysis of state-reported plans to engage with MCOs.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "access"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-23T17:56:35+00:00",
+   "section": "research",
+   "type": "Analysis"
+  },
+  {
+   "id": "2434c101d955",
+   "title": "Lowering Medicare eligibility age could cut workers’ costs, but raise federal spending",
+   "url": "https://www.healthcaredive.com/news/lowering-medicare-eligibility-age-could-cut-workers-costs-but-raise-feder/886714/",
+   "source": "Healthcare Dive",
+   "date": "2026-12-23",
+   "summary": "A Peterson-KFF analysis found employer plans spend more on adults nearing retirement than Medicare does, reviving debate over the costs and consequences of expanding the program.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "finances",
+    "policy",
+    "insurance"
+   ],
+   "subtopics": [
+    "finances/distress-layoffs",
+    "policy/federal-rules",
+    "insurance/employer-coverage"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-23T17:56:35+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "c8eb72c87b35",
+   "title": "How health insurance decides who deserves care and coverage",
+   "url": "https://www.statnews.com/2026/12/23/health-enws-how-health-insurance-systematically-fails-us/?utm_campaign=rss",
+   "source": "STAT",
+   "date": "2026-12-23",
+   "summary": "Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. Then, when he turned to UnitedHealth for rehab care, everything changed.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance"
+   ],
+   "subtopics": [
+    "insurance/coverage-insurers"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-23T17:56:35+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "acf88ea6dbbd",
+   "title": "Alan Behm had health insurance through his truck driving job. It failed him when he needed it most",
+   "url": "https://www.statnews.com/2026/12/23/medical-debt-despite-health-insurance-part-9-out-of-pocket-series/?utm_campaign=rss",
+   "source": "STAT",
+   "date": "2026-12-23",
+   "summary": "Despite having health insurance, a Minnesota couple lost their savings, inheritance, and retirement plans to medical debt.",
+   "place": "state",
+   "state": "Minnesota",
+   "topics": [
+    "insurance",
+    "access"
+   ],
+   "subtopics": [
+    "insurance/coverage-insurers",
+    "access/medicaid-cuts"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-23T17:56:35+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "c24f5976fe2f",
+   "title": "23 health system rating downgrades",
+   "url": "https://www.beckershospitalreview.com/finance/22-health-system-rating-downgrades/",
+   "source": "Becker's Hospital Review",
+   "date": "2026-12-23",
+   "summary": "Multiple hospitals and health systems have suffered downgrades to their financial ratings this year amid rising expenses, ongoing operating losses and challenging work environments. Here are 23 hospitals and health systems that received credit rating downgrades from Fitch Ratings or Moody’s…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "finances"
+   ],
+   "subtopics": [
+    "finances/margins-profits"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-23T17:56:35+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "46a9319dc3b9",
+   "title": "Hospitals say HHS ignored their harms in 340B rebate fight",
+   "url": "https://www.beckershospitalreview.com/pharmacy/hospitals-say-hhs-ignored-their-harms-in-340b-rebate-fight/",
+   "source": "Becker's Hospital Review",
+   "date": "2026-12-23",
+   "summary": "The American Hospital Association and several hospitals told a federal appeals court Dec. 22 that the government “concedes irreparable harm by ignoring it,” making a final push to block HHS’ 340B rebate pilot before it starts Jan. 1. In a reply brief filed with the 1st U.S. Circuit Court of…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "prices",
+    "policy"
+   ],
+   "subtopics": [
+    "prices/drug-prices",
+    "policy/federal-rules"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-23T17:56:35+00:00",
+   "section": "news",
+   "type": "News"
+  },
   {
    "id": "905fdb0f1df1",
    "title": "Listen: California Sues Trump Administration Over Billions of Withheld Medicaid Dollars",
@@ -8833,236 +9055,10 @@
    "fetched_at": "2026-10-20T22:44:25+00:00",
    "section": "news",
    "type": "News"
-  },
-  {
-   "id": "9b4a1dbf70d9",
-   "title": "‘Now’s the right time’: Why an Idaho health system is launching a Medicare Advantage plan",
-   "url": "https://www.beckershospitalreview.com/finance/nows-the-right-time-why-an-idaho-health-system-is-launching-a-medicare-advantage-plan/",
-   "source": "Becker's Hospital Review",
-   "date": "2026-10-20",
-   "summary": "Boise, Idaho-based St. Luke’s Health System will begin offering Medicare Advantage coverage for the first time in 2027, making it one of just a handful of new entrants into the market. The launch comes as more than a dozen payers nationwide, including several prominent health systems, have made the…",
-   "place": "state",
-   "state": "Idaho",
-   "topics": [
-    "insurance"
-   ],
-   "subtopics": [
-    "insurance/medicare-advantage"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00",
-   "section": "news",
-   "type": "News"
-  },
-  {
-   "id": "33908c993643",
-   "title": "STAT+: The umpires getting rich off surprise medical bills, and MLB job lock",
-   "url": "https://www.statnews.com/2026/10/19/no-surprises-act-arbitrators-getting-rich-jake-bauers-health-insurance/?utm_campaign=rss",
-   "source": "STAT",
-   "date": "2026-10-19",
-   "summary": "We dig into trust, prices, and a bit of baseball in this week's Health Care Inc. newsletter.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "prices",
-    "access"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": true,
-   "fetched_at": "2026-10-19T17:27:20+00:00",
-   "subtopics": [
-    "prices/surprise-billing",
-    "access/medicaid-cuts"
-   ],
-   "section": "news",
-   "type": "News"
-  },
-  {
-   "id": "bceab97fb4d5",
-   "title": "GOP Focuses on Fraud, Seeking To Redirect Voters’ Ire Over Healthcare Costs",
-   "url": "https://kffhealthnews.org/elections/republicans-gop-fraud-midterms-election-voters-medicaid-obamacare-costs-affordability/",
-   "source": "KFF Health News",
-   "date": "2026-10-19",
-   "summary": "The anti-fraud efforts highlight a broader political fight ahead of the midterms. Republicans say they’re protecting taxpayer dollars by going after bad actors. Democrats contend the administration is — with insufficient evidence — targeting blue states to cut programs the GOP has long sought to…",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "prices",
-    "policy"
-   ],
-   "subtopics": [
-    "prices/affordability-spending",
-    "policy/courts-enforcement"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00",
-   "section": "news",
-   "type": "News"
-  },
-  {
-   "id": "99a8dd47cee8",
-   "title": "Medicaid State Fact Sheets",
-   "url": "https://www.kff.org/medicaid/medicaid-state-fact-sheets/",
-   "source": "KFF",
-   "date": "2026-10-19",
-   "summary": "What percentage of people are covered by Medicaid in your state? Our State Medicaid fact sheets provide a snapshot with key data for Medicaid in every state related to current coverage, access, and financing, as well as a politics section for each state.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "access"
-   ],
-   "subtopics": [
-    "access/medicaid-cuts"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00",
-   "section": "research",
-   "type": "Analysis"
-  },
-  {
-   "id": "db7b39f42a10",
-   "title": "CMS proposes rule to clean up MA provider directories, shine light on PBMs",
-   "url": "https://www.healthcaredive.com/news/cms-proposes-rule-clean-up-ma-provider-directories-pbms/833325/",
-   "source": "Healthcare Dive",
-   "date": "2026-10-19",
-   "summary": "The proposed changes would implement key healthcare provisions in a government funding package from February. The brunt of the reforms would go into effect in 2028.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "prices",
-    "policy"
-   ],
-   "subtopics": [
-    "prices/drug-prices",
-    "policy/federal-rules"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00",
-   "section": "news",
-   "type": "News"
-  },
-  {
-   "id": "c6f66aa08968",
-   "title": "Judi Health launching employer Medicare Part D plan with a focus on transparency",
-   "url": "https://www.fiercehealthcare.com/payers/judi-health-launching-employer-medicare-part-d-plan-focus-transparency",
-   "source": "Fierce Healthcare",
-   "date": "2026-10-19",
-   "summary": "Judi Health is launching a new Part D plan that aims to lean on its tech stack to drive transparency and outcomes.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "insurance"
-   ],
-   "subtopics": [
-    "insurance/medicare-advantage"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00",
-   "section": "news",
-   "type": "News"
-  },
-  {
-   "id": "89f07195fcf8",
-   "title": "After Booting 760K People From ACA Plans, Trump Administration Has Added Some Back",
-   "url": "https://kffhealthnews.org/insurance/trump-aca-affordable-care-act-obamacare-cms-fraud-cancellations-reinstatements/",
-   "source": "KFF Health News",
-   "date": "2026-10-16",
-   "summary": "The Trump administration has provided few details about its process for canceling hundreds of thousands of Affordable Care Act marketplace enrollments — even as the next stage of the anti-fraud effort is underway.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "insurance",
-    "prices"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": true,
-   "fetched_at": "2026-10-16T15:21:58+00:00",
-   "subtopics": [
-    "insurance/marketplace-premiums",
-    "prices/affordability-spending"
-   ],
-   "section": "news",
-   "type": "News"
-  },
-  {
-   "id": "45bc5509e208",
-   "title": "Next Governor To Face Thorny Choices After California’s Rapid Medicaid Expansion",
-   "url": "https://kffhealthnews.org/elections/medicaid-cuts-medi-cal-insurance-immigrants-hilton-becerra-california-governor/",
-   "source": "KFF Health News",
-   "date": "2026-10-16",
-   "summary": "Medi-Cal, the nation’s largest Medicaid program, was in trouble even before the GOP’s One Big Beautiful Bill Act. Rapid expansion, spiraling costs, and billions in federal funding cuts will mean tough challenges for California’s next governor. On the campaign trail, the two men running for the job…",
-   "place": "california",
-   "state": null,
-   "topics": [
-    "access"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": true,
-   "fetched_at": "2026-10-16T15:21:58+00:00",
-   "subtopics": [
-    "access/medicaid-cuts"
-   ],
-   "section": "news",
-   "type": "News"
-  },
-  {
-   "id": "d82e3c25eba4",
-   "title": "Status of State Medicaid Expansion Decisions",
-   "url": "https://www.kff.org/medicaid/status-of-state-medicaid-expansion-decisions/",
-   "source": "KFF",
-   "date": "2026-10-16",
-   "summary": "This page displays an interactive map of the current status of state decisions on the Affordable Care Act's Medicaid expansion. Additional Medicaid expansion resources are listed (with links) below the map.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "access",
-    "policy",
-    "prices"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": true,
-   "fetched_at": "2026-10-17T14:11:10+00:00",
-   "subtopics": [
-    "access/medicaid-cuts",
-    "policy/state-policy",
-    "prices/affordability-spending"
-   ],
-   "section": "research",
-   "type": "Analysis"
-  },
-  {
-   "id": "c0e42c702802",
-   "title": "CMS proposes MA 'ghost network,' PBM transparency requirements",
-   "url": "https://www.fiercehealthcare.com/regulatory/cms-proposes-ma-ghost-network-pbm-transparency-requirements",
-   "source": "Fierce Healthcare",
-   "date": "2026-10-16",
-   "summary": "The administration took steps to codify statutory reforms focused on maintaining accurate Medicare Advantage provider directories and collecting more pricing information from pharmacy benefit managers.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "prices",
-    "policy",
-    "insurance"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": true,
-   "fetched_at": "2026-10-17T14:11:10+00:00",
-   "subtopics": [
-    "prices/drug-prices",
-    "policy/federal-rules",
-    "insurance/medicare-advantage"
-   ],
-   "section": "news",
-   "type": "News"
   }
  ],
  "sections": {
-  "news": 298,
-  "research": 97
+  "news": 297,
+  "research": 98
  }
 }
