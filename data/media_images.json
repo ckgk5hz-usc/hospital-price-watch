@@ -119,13 +119,13 @@
 "checked": "2026-12-04",
 "img": "https://www.kff.org/wp-content/uploads/sites/7/2025/10/251010_EHBS_FI.png"
 },
-"https://www.kff.org/health-costs/employer-vs-medicare-spending-implications-for-lowering-the-medicare-eligibility-age/": {
-"checked": "2026-12-21",
-"img": null
-},
 "https://www.kff.org/health-costs/hospital-prices-have-risen-much-faster-for-private-insurance-than-medicare-since-2019/": {
 "checked": "2026-12-04",
 "img": "https://www.kff.org/wp-content/uploads/sites/7/2026/05/Hospital-Prices-Have-Risen-Much-Faster-for-Private-Insurance-Than-Medicare-Since-2019_FI.png"
+},
+"https://www.kff.org/medicaid/medicaid-enrollees-who-use-long-term-care-and-dont-have-medicare-implications-for-federal-reforms/": {
+"checked": "2026-12-23",
+"img": "https://www.kff.org/wp-content/uploads/sites/7/2026/12/About-2.6-Million-Medicaid-Enrollees-Who-Use-Long-Term-Care-Do-Not-Have-Medicare-Coverage_Most-of-Whom-Are-Adults_FI.png"
 },
 "https://www.kff.org/racial-equity-and-health-policy/racial-disparities-in-health-care-costs-and-affordability/": {
 "checked": "2026-12-22",

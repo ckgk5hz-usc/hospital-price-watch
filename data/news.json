@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T18:00:19+00:00",
+ "generated": "2026-12-23T03:23:16+00:00",
  "mode": "rules-only (no ANTHROPIC_API_KEY)",
  "model": null,
  "feeds": [
@@ -284,6 +284,53 @@
    "verified_by": "rules-only",
    "link_ok": null,
    "fetched_at": "2026-12-22T18:00:19+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "3d3365d45a9a",
+   "title": "Medicaid Enrollees Who Use Long-Term Care and Don’t Have Medicare: Implications for Federal Reforms",
+   "url": "https://www.kff.org/medicaid/medicaid-enrollees-who-use-long-term-care-and-dont-have-medicare-implications-for-federal-reforms/",
+   "source": "KFF",
+   "date": "2026-12-22",
+   "summary": "This policy watch provides more details about the age breakdown of people who use Medicaid LTC but do not have Medicare, finding that most Medicaid enrollees who use LTC but don’t have Medicare are ages 19–64. Many of those people would not be eligible for Medicare LTC benefits and would continue…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "access"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts",
+    "access/behavioral-health-access"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-23T03:23:16+00:00",
+   "section": "research",
+   "type": "Analysis"
+  },
+  {
+   "id": "3af287cc9b1e",
+   "title": "Providers get upwards of 500% of Medicare rates from No Surprises arbitration",
+   "url": "https://www.healthcaredive.com/news/providers-get-upwards-of-500-of-medicare-rates-from-no-surprises-arbitrati/886562/",
+   "source": "Healthcare Dive",
+   "date": "2026-12-22",
+   "summary": "The No Surprises Act’s process for resolving out-of-network billing disputes has yielded provider awards several times Medicare rates in high-relevance service lines, well above estimated in-network prices from before the law.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance",
+    "prices",
+    "access"
+   ],
+   "subtopics": [
+    "insurance/medicare-advantage",
+    "prices/surprise-billing",
+    "access/closures-service-cuts"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-23T03:23:16+00:00",
    "section": "news",
    "type": "News"
   },
@@ -9012,56 +9059,10 @@
    ],
    "section": "news",
    "type": "News"
-  },
-  {
-   "id": "500079ce598f",
-   "title": "CMS proposes public scores for Medicare Advantage provider directories, flat-fee limits for PBMs",
-   "url": "https://www.beckershospitalreview.com/legal-regulatory-issues/cms-proposes-public-scores-for-medicare-advantage-provider-directories-flat-fee-limits-for-pbms/",
-   "source": "Becker's Hospital Review",
-   "date": "2026-10-16",
-   "summary": "CMS is pitching new guardrails for pharmacy benefit managers and Medicare Advantage plans under a proposed rule released Oct. 16. The proposed rule would implement sections of the Consolidated Appropriations Act of 2026. Comments are due Dec. 15. Here are eight things to know from the proposed rule:",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "prices",
-    "insurance",
-    "policy"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-17T14:11:10+00:00",
-   "subtopics": [
-    "prices/drug-prices",
-    "insurance/medicare-advantage",
-    "policy/federal-rules"
-   ],
-   "section": "news",
-   "type": "News"
-  },
-  {
-   "id": "2f67dae283b7",
-   "title": "Hospital revenue up, margins still under pressure: 6 notes",
-   "url": "https://www.beckershospitalreview.com/finance/hospital-revenue-up-margins-still-under-pressure-6-notes/",
-   "source": "Becker's Hospital Review",
-   "date": "2026-10-16",
-   "summary": "Hospital finances got a reality check in August. After four months of relatively stable performance, year-to-date operating margins dipped to 2.5% including allocations, according to Kaufman Hall’s “National Hospital Flash Report,” which draws on data from more than 1,300 hospitals. Monthly…",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "finances"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-17T14:11:10+00:00",
-   "subtopics": [
-    "finances/margins-profits"
-   ],
-   "section": "news",
-   "type": "News"
   }
  ],
  "sections": {
-  "news": 299,
-  "research": 96
+  "news": 298,
+  "research": 97
  }
 }

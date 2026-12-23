@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-22T18:00:30+00:00",
+ "generated": "2026-12-23T03:23:26+00:00",
  "queries": 109,
  "failed_queries": [],
- "count": 199,
+ "count": 197,
  "items": [
   {
    "id": "666ef5310cf1",
@@ -2564,32 +2564,6 @@
    "found_via": "California",
    "kind": "cost",
    "tier": "metro"
-  },
-  {
-   "id": "b14477365332",
-   "title": "California weighs fines for healthcare providers that don’t rein in costs",
-   "source": "Orange County Register",
-   "date": "2026-08-24",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcEJBQ1BkRDVhU1ZoLW9zUVU3SUo3VFIxSE5tQlh3U3hxdmpPd2xKZEM5VzhEaTBIZmR6SnBxYjNObGNXbld0QjlXUC1FODlxbDBrUk56VVpTVUcwcm1sQmw1QW1Ia2dhMTBtUldoVXFhbF85Y1lFemJnZ3V2RmVmSzBIV0JxMzBRenpSc1BuUXN3ZjYyZTBaQTh4czZ6V3Z2dFJVRG5lSWtEMFFLSElPUw?oc=5",
-   "place": "california",
-   "state": null,
-   "figure": null,
-   "found_via": "California",
-   "kind": "cost",
-   "tier": "metro"
-  },
-  {
-   "id": "d18286514fdb",
-   "title": "Fed up with high prices, California weighs penalties against hospitals, other entities",
-   "source": "Los Angeles Times",
-   "date": "2026-08-24",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeTVHS3M2dHJmUVFCRkE4RmRpcmVNY2E0SjhfT3R1MkpuVzJqcjZ2RTdfMDhHTHdId0tNbGl5RTQyMXBFd0R0OHZKcmNyNXhuVk1XVlZDNEFlVGxpSUZtUnNyTmhYS1o1aGE5NDVuNWdmemZqVHozTFVhZ3d2QmZZUXVnQjU4T1dKOFRnd2N4Tlh6eDVaMXhHR3NkNHJ4Q0l5TkhlVXhzeFRMaEZDV1E2RzdDQ0ZzTEZvR3RNZGpvMmxnbFc3UFIxcGphT0lFbWc?oc=5",
-   "place": "california",
-   "state": null,
-   "figure": null,
-   "found_via": "California",
-   "kind": "cost",
-   "tier": "national"
   }
  ]
 }
