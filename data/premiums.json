@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-23T17:56:48+00:00",
+ "generated": "2026-12-24T03:25:52+00:00",
  "queries": 109,
  "failed_queries": [],
- "count": 197,
+ "count": 195,
  "items": [
   {
    "id": "666ef5310cf1",
@@ -2538,32 +2538,6 @@
    "found_via": "Connecticut",
    "tier": "metro",
    "kind": "premium"
-  },
-  {
-   "id": "1591588a5716",
-   "title": "California could hit hospitals with huge fines for rising healthcare costs",
-   "source": "San Francisco Chronicle",
-   "date": "2026-08-25",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV3VxN3NTRXZ5TjI1N3BBWm45UDgzbmpOSUJuX05fZ0hRT0l2OG1IUWxKaERZZmRzSmhoNGN3SFRJSWxWZGxxbThfV0xnNVFiSmNPWHh3d1IxVGZfWFNPSmxtZGRNUnh3T0kwdWd6UGFtbXk2TTNSVU54VzdFM183SjJQSVEwbjliOGN3ZHVWQi0tX2JxTVdr?oc=5",
-   "place": "california",
-   "state": null,
-   "figure": null,
-   "found_via": "California",
-   "kind": "cost",
-   "tier": "metro"
-  },
-  {
-   "id": "1591588a5716",
-   "title": "California could hit hospitals with huge fines for rising care costs",
-   "source": "San Francisco Chronicle",
-   "date": "2026-08-25",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV3VxN3NTRXZ5TjI1N3BBWm45UDgzbmpOSUJuX05fZ0hRT0l2OG1IUWxKaERZZmRzSmhoNGN3SFRJSWxWZGxxbThfV0xnNVFiSmNPWHh3d1IxVGZfWFNPSmxtZGRNUnh3T0kwdWd6UGFtbXk2TTNSVU54VzdFM183SjJQSVEwbjliOGN3ZHVWQi0tX2JxTVdr?oc=5",
-   "place": "california",
-   "state": null,
-   "figure": null,
-   "found_via": "California",
-   "kind": "cost",
-   "tier": "metro"
   }
  ]
 }
