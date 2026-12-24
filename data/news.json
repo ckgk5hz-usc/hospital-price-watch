@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T03:25:42+00:00",
+ "generated": "2026-12-24T17:48:19+00:00",
  "mode": "rules-only (no ANTHROPIC_API_KEY)",
  "model": null,
  "feeds": [
@@ -126,6 +126,27 @@
  ],
  "count": 400,
  "items": [
+  {
+   "id": "d87323a8b7d3",
+   "title": "STAT+: 3 hurdles to major health care reforms that could trip up the new Congress",
+   "url": "https://www.statnews.com/2026/12/24/3-obstacles-health-care-reform-new-congress/?utm_campaign=rss",
+   "source": "STAT",
+   "date": "2026-12-24",
+   "summary": "The realities of legislating are likely to complicate Democrats' bold health care ambitions.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "policy"
+   ],
+   "subtopics": [
+    "policy/congress"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-24T17:48:19+00:00",
+   "section": "news",
+   "type": "News"
+  },
   {
    "id": "e994ce2de5d4",
    "title": "The Year’s Best Advice for Patients Facing Big Medical Bills",
@@ -9028,27 +9049,6 @@
     "insurance/marketplace-premiums",
     "insurance/insurer-performance",
     "prices/affordability-spending"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00",
-   "section": "news",
-   "type": "News"
-  },
-  {
-   "id": "36368a616646",
-   "title": "DOJ streamlines voluntary self-disclosure of healthcare fraud",
-   "url": "https://www.fiercehealthcare.com/regulatory/doj-streamlines-voluntary-self-disclosure-healthcare-fraud",
-   "source": "Fierce Healthcare",
-   "date": "2026-10-20",
-   "summary": "A policy change directs healthcare organizations seeking lighter repercussions from potentially criminal fraud activity to disclose to the DOJ alone, rather than separately between law enforcement and Department of Health and Human Services Office of Inspector General.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "policy"
-   ],
-   "subtopics": [
-    "policy/courts-enforcement"
    ],
    "verified_by": "rules-only",
    "link_ok": null,
