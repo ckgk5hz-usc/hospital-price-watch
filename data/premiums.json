@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-24T17:48:28+00:00",
+ "generated": "2026-12-25T03:12:31+00:00",
  "queries": 109,
  "failed_queries": [],
- "count": 195,
+ "count": 194,
  "items": [
   {
    "id": "666ef5310cf1",
@@ -2524,19 +2524,6 @@
    "figure": null,
    "found_via": "National",
    "tier": "nonprofit",
-   "kind": "premium"
-  },
-  {
-   "id": "6b5ba4662293",
-   "title": "'It's insane': CT patients, officials blast proposed average health insurance rate hikes of 16%",
-   "source": "CT Insider",
-   "date": "2026-08-26",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTEplUWVOYXZLWmZBSmlFRE5XR3llMEd0czNfUXJWMjN1VE9QMDJTM3FqSlpvalVvYjZFTTVCUTJPeEw3YXh5TkoxVmNRV3ZZSlA4U0RPWTNRQ3cxWWQ4a3g0ZXI5NDZrWjlXOHRUeTZRZ3Via293YUlLWjRyNEozVnhUX1ZrTTlmNUtqaXh3?oc=5",
-   "place": "national",
-   "state": null,
-   "figure": "16%",
-   "found_via": "Connecticut",
-   "tier": "metro",
    "kind": "premium"
   }
  ]
