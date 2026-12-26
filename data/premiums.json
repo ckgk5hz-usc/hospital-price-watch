@@ -1,10 +1,8 @@
 {
- "generated": "2026-12-25T17:50:07+00:00",
+ "generated": "2026-12-26T03:06:57+00:00",
  "queries": 109,
- "failed_queries": [
-  "Fierce Healthcare"
- ],
- "count": 194,
+ "failed_queries": [],
+ "count": 193,
  "items": [
   {
    "id": "666ef5310cf1",
@@ -2514,19 +2512,6 @@
    "found_via": "California",
    "kind": "cost",
    "tier": "official"
-  },
-  {
-   "id": "a04c0b01b108",
-   "title": "Neronha urges state regulators to reject proposed health insurance premium hikes",
-   "source": "Rhode Island Current",
-   "date": "2026-08-27",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbXpjQndPZEFEZG5oUHZpQ0JVUlJpRlBPU0pMVkVCcURrMzhiVUpadGVqd3NzbGY0MTRZNUhTM3pHZTR3NVZrNnk0NUpjcG5yTVRKUlU0bHhGSWxqYUtVVm9IaHpzdmJIXzYzSVBZZGlJdzZaR0hhT3hRMFpTZFJCUUw4YUpLNXRmdEJVckpRb3lrUVRYZ1lCaVZaUUs3SmlfX3JQY2ViWVJVeUdHcGEzRVJTTGVtSzdsTUpyaS1EYW0?oc=5",
-   "place": "national",
-   "state": null,
-   "figure": null,
-   "found_via": "National",
-   "tier": "nonprofit",
-   "kind": "premium"
   }
  ]
 }

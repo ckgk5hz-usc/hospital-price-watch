@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T17:50:01+00:00",
+ "generated": "2026-12-26T03:06:50+00:00",
  "mode": "rules-only (no ANTHROPIC_API_KEY)",
  "model": null,
  "feeds": [
@@ -31,9 +31,9 @@
    "id": "fierce",
    "name": "Fierce Healthcare",
    "url": "https://www.fiercehealthcare.com/rss/xml",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "items": 25,
+   "error": null
   },
   {
    "id": "stat",
