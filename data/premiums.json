@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-26T16:53:46+00:00",
+ "generated": "2026-12-27T02:39:35+00:00",
  "queries": 109,
  "failed_queries": [],
- "count": 193,
+ "count": 191,
  "items": [
+  {
+   "id": "420219dfed1c",
+   "title": "Maryland healthcare costs rise as federal policy changes threaten coverage",
+   "source": "Baltimore Sun",
+   "date": "2026-12-26",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcjA0cm9JUjJkeEozeVBpWElpbTdpN2x5eDNJeVdETzBPRFhVOTRwTFNDVnF5VFlzMzY2YXBLMFladDgyWjRpd3lrdDAzbXdFQTFFemRLbTR6ODlfRmRHTHdPOW1IX20xbmtHUzIyRkI4dkctOEZpU1JLN1UyUmNFeXE3aU4zZGVjODRsUnAxTEFnZEh4a254SXMyTHRPVzM0YnRjZlc0dndFb0NMSjlRVzRIREJjdw?oc=5",
+   "place": "state",
+   "state": "Maryland",
+   "figure": null,
+   "found_via": "Maryland",
+   "kind": "premium",
+   "tier": "metro"
+  },
   {
    "id": "666ef5310cf1",
    "title": "Health insurance through work used to protect you from rising costs. Not anymore.",
@@ -2473,45 +2486,6 @@
    "found_via": "California",
    "kind": "cost",
    "tier": "metro"
-  },
-  {
-   "id": "5e3b2920c39d",
-   "title": "Healthcare Costs Are Squeezing Montana’s State Workforce",
-   "source": "Governing",
-   "date": "2026-08-28",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTERQbGhRUU9jRGhiR1dtNjBIZ2x0aE15WS1NcnRScDFwYVppWklYV0MxYW1EYzNUclo5M3BEVm01TXNpTHdMRTZEUGpJcHo4ZWNRelM2UWlReXBrRy1WSkJScXRGY3ZZLVlXZFpOWFlDMmlrMDhOY3NOcDdDMU9GRGprUlRUU291ck1TSnNIYlhLLUJBMXc?oc=5",
-   "place": "state",
-   "state": "Montana",
-   "figure": null,
-   "found_via": "Montana",
-   "tier": "national",
-   "kind": "premium"
-  },
-  {
-   "id": "444eef1a53e9",
-   "title": "More US employers to drop weight-loss drugs in 2027, as healthcare costs increase",
-   "source": "Reuters",
-   "date": "2026-08-28",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSGR1cFVGNzFuSC0tRmVfSzgxc0padlRBdkZMS3ZpUTd4YXQyYTgwSEloa2VpNTE3eE9WX3B2VGcwTk9KclJOQUpxcUJwOXM0SkJhU1RoSkFlOFJDNEVCN1VkTXB3VGpoaV96WkdzUFdLZmVqOTEwV2lZOERPVFpOWndISF9vNEtXM2ZvODFTUlN6YmVmMUh0MmYyUW9wWU1uUEJGVzB2N0pwZW1jVkpicEZ5QWJzUjFPS3NWUXZVQ3VjZw?oc=5",
-   "place": "national",
-   "state": null,
-   "figure": null,
-   "found_via": "Tennessee",
-   "tier": "national",
-   "kind": "premium"
-  },
-  {
-   "id": "0bb93538e17d",
-   "title": "2027 California Premium Subsidy Program Design Covered California For plan year 2027, the California Health Benefit Exchange (E",
-   "source": "Covered California",
-   "date": "2026-08-28",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdGpFYnl2VUdzZ1NrQ2ZWN0NseGc2dTU2dHlncFlTa0hJZFh2QUN6YW83bGw1R21nS2ozYVotbWtiT2U5WHFxYUYyUUxzd2wwT2RqWlFkQ1RyWEI5ZF9LZmNqeFA2NDdENzNNdFhtcE9HbFU3dm03Z1F0QVJwdVpfM05GY2ZLTDNJZmRScElPN1N0REZia2pBeldMQ2JYdw?oc=5",
-   "place": "california",
-   "state": null,
-   "figure": null,
-   "found_via": "California",
-   "kind": "cost",
-   "tier": "official"
   }
  ]
 }
