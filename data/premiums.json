@@ -1,11 +1,22 @@
 {
- "generated": "2026-12-28T02:55:16+00:00",
+ "generated": "2026-12-28T21:33:52+00:00",
  "queries": 109,
- "failed_queries": [
-  "National Academy for State Health Policy"
- ],
- "count": 191,
+ "failed_queries": [],
+ "count": 192,
  "items": [
+  {
+   "id": "f85aa5c09f26",
+   "title": "Surging healthcare costs are forcing schools to hike teachers' premiums and cut positions",
+   "source": "San Francisco Chronicle",
+   "date": "2026-12-28",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUHBIaGtSTk5CMGp0Tzk2bGJMbS1HbW5iQ3JlVHQ5akk3V3h1NC1ZUU1JVU9zRVZ0Qk9NbGx4ZEkzWUhSU3IzcjBNN1pPcG1HQXgyZkpsbnVjVDJpU0QxOW5Nb1BtUmhUbnM5SENmaEs2Nkl2UU9qS1dzcGFmby11cGM0SDlkcnVnTG5YdVlUNEpLY2ZuSXhWQ1JscDlhVU9CbDJHSFJiUXA?oc=5",
+   "place": "national",
+   "state": null,
+   "figure": null,
+   "found_via": "California",
+   "kind": "premium",
+   "tier": "metro"
+  },
   {
    "id": "420219dfed1c",
    "title": "Maryland healthcare costs rise as federal policy changes threaten coverage",
