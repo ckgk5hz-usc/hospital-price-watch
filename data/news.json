@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T04:41:46+00:00",
+ "generated": "2026-12-29T18:55:30+00:00",
  "mode": "rules-only (no ANTHROPIC_API_KEY)",
  "model": null,
  "feeds": [
@@ -126,6 +126,29 @@
  ],
  "count": 400,
  "items": [
+  {
+   "id": "5f654af02c20",
+   "title": "US healthcare providers face ‘deteriorating’ 2027 outlook: Fitch",
+   "url": "https://www.beckershospitalreview.com/finance/us-healthcare-providers-face-deteriorating-2027-outlook-fitch/",
+   "source": "Becker's Hospital Review",
+   "date": "2026-12-29",
+   "summary": "Fitch Ratings’ 2027 outlook for the U.S. healthcare providers subsector is “deteriorating,” according to a Dec. 28 report that points to significant continued growth in the uninsured population. The outlook is separate from Fitch’s view of nonprofit hospitals and health systems, which the agency…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "finances",
+    "insurance"
+   ],
+   "subtopics": [
+    "finances/margins-profits",
+    "insurance/coverage-insurers"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-29T18:55:30+00:00",
+   "section": "news",
+   "type": "News"
+  },
   {
    "id": "b50ea083aafc",
    "title": "Beebe Healthcare eliminates $35M in medical debt",
@@ -9030,29 +9053,6 @@
    "fetched_at": "2026-10-22T15:52:21+00:00",
    "section": "research",
    "type": "Peer-reviewed"
-  },
-  {
-   "id": "33053baaccf0",
-   "title": "Democrats Demand Tougher Standards for Companies Running Medicaid Systems",
-   "url": "https://kffhealthnews.org/medicaid/medicaid-eligibility-computer-systems-deloitte-democratic-senators-demand-tougher-standards/",
-   "source": "KFF Health News",
-   "date": "2026-10-20",
-   "summary": "A year after launching an inquiry into companies, including Deloitte, that receive billions in taxpayer dollars to build complex computer systems determining Medicaid eligibility, senators are urging the federal government to impose stricter rules.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "access",
-    "policy"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": true,
-   "fetched_at": "2026-10-20T15:38:39+00:00",
-   "subtopics": [
-    "access/medicaid-cuts",
-    "policy/congress"
-   ],
-   "section": "news",
-   "type": "News"
   }
  ],
  "sections": {
