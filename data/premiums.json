@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-28T21:33:52+00:00",
+ "generated": "2026-12-29T04:41:53+00:00",
  "queries": 109,
  "failed_queries": [],
- "count": 192,
+ "count": 191,
  "items": [
   {
    "id": "f85aa5c09f26",
@@ -2486,19 +2486,6 @@
    "found_via": "California",
    "kind": "cost",
    "tier": "official"
-  },
-  {
-   "id": "9ddff173462c",
-   "title": "Trump administration cuts health care coverage for some transgender youth in California",
-   "source": "The Mercury News",
-   "date": "2026-08-30",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLVMwX2xKVkJpNFFXWU5XQ3dzVDMwYm8zQTc2d1lsVno3aGZYTFJyYnh4eWRQS01ENndlZWozV1ZsdEFQZmhJNGVjRkd5MjNuOGJQYUprTGFTZ0pxNGQ2bDVqU3Z6LVRweWNMVmVPUnM0ZG5mVWJoTVp6a3I3Ni1JRTBnc0JBdEIwdk9TQ3pFSEI2VW9lYkpjemJaRVdCSll5aUFJdVp3MVZHQjNhZFU0ZWZ3MUEzRXhMZFlsVkRhSk44Wi1SMWc?oc=5",
-   "place": "california",
-   "state": null,
-   "figure": null,
-   "found_via": "California",
-   "kind": "cost",
-   "tier": "metro"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T21:33:43+00:00",
+ "generated": "2026-12-29T04:41:46+00:00",
  "mode": "rules-only (no ANTHROPIC_API_KEY)",
  "model": null,
  "feeds": [
@@ -126,6 +126,28 @@
  ],
  "count": 400,
  "items": [
+  {
+   "id": "b50ea083aafc",
+   "title": "Beebe Healthcare eliminates $35M in medical debt",
+   "url": "https://www.beckershospitalreview.com/finance/beebe-healthcare-eliminates-35m-in-medical-debt/",
+   "source": "Becker's Hospital Review",
+   "date": "2026-12-28",
+   "summary": "Lewes, Del.-based Beebe Healthcare has eliminated $34.9 million in medical debt for about 14,300 patients through a partnership with the nonprofit organization Undue Medical Debt. The debt relief covers 24,299 accounts belonging to people in Delaware and other states, with nearly $33 million going…",
+   "place": "state",
+   "state": "Delaware",
+   "topics": [
+    "access"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts",
+    "access/charity-medical-debt"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-29T04:41:46+00:00",
+   "section": "news",
+   "type": "News"
+  },
   {
    "id": "d87323a8b7d3",
    "title": "STAT+: 3 hurdles to major health care reforms that could trip up the new Congress",
@@ -9029,30 +9051,6 @@
     "access/medicaid-cuts",
     "policy/congress"
    ],
-   "section": "news",
-   "type": "News"
-  },
-  {
-   "id": "16f2f46e5124",
-   "title": "Centene, Oscar Health outline 2027 ACA marketplace plans",
-   "url": "https://www.fiercehealthcare.com/payers/centene-oscar-health-outline-2027-aca-marketplace-plans",
-   "source": "Fierce Healthcare",
-   "date": "2026-10-20",
-   "summary": "Open enrollment for the Affordable Care Act's marketplaces begins on Nov. 1, and with more turbulence on deck, insurers are offering a look at their plans for the coming year.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "insurance",
-    "prices"
-   ],
-   "subtopics": [
-    "insurance/marketplace-premiums",
-    "insurance/insurer-performance",
-    "prices/affordability-spending"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-20T22:44:25+00:00",
    "section": "news",
    "type": "News"
   }
