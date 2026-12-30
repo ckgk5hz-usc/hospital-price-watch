@@ -1,9 +1,35 @@
 {
- "generated": "2026-12-30T03:34:05+00:00",
+ "generated": "2026-12-30T18:31:31+00:00",
  "queries": 109,
  "failed_queries": [],
- "count": 191,
+ "count": 193,
  "items": [
+  {
+   "id": "47a0165ed019",
+   "title": "Health care costs are up in San Diego. Will Congress help?",
+   "source": "inewsource",
+   "date": "2026-12-30",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSzdXaHRCM1V3a1lJOFBUcGE2OHVyWEF1NlBWcWtxVHhUcHFBd0duRVlmUEZfY1JNdm5vbTJaSWpwTVZ1Q3JqOWg2OGNvZlpkVkN5QU1nWWtCaWxScmljYzh0VTJlVERSRnF5ZGZQY29PN052N09jMUlXZUVyWmVyMVFNdXFIN3Q4ZjdlLTNfbk1Odw?oc=5",
+   "place": "california",
+   "state": null,
+   "figure": null,
+   "found_via": "California",
+   "kind": "cost",
+   "tier": "nonprofit"
+  },
+  {
+   "id": "22007d4cf3a7",
+   "title": "Health care costs are rising in San Diego. Will Congress help in 2027?",
+   "source": "inewsource",
+   "date": "2026-12-30",
+   "url": "https://inewsource.org/2026/12/30/san-diego-medical-medicaid-health-care-costs-congress/",
+   "place": "california",
+   "state": null,
+   "figure": null,
+   "found_via": "direct feed",
+   "kind": "premium",
+   "tier": "nonprofit"
+  },
   {
    "id": "f85aa5c09f26",
    "title": "Surging healthcare costs are forcing schools to hike teachers' premiums and cut positions",

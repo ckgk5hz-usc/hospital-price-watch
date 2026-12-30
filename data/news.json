@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T03:33:57+00:00",
+ "generated": "2026-12-30T18:31:23+00:00",
  "mode": "rules-only (no ANTHROPIC_API_KEY)",
  "model": null,
  "feeds": [
@@ -126,6 +126,50 @@
  ],
  "count": 400,
  "items": [
+  {
+   "id": "314d40e97b4c",
+   "title": "8 charts that show just how broken the U.S. health insurance system really is",
+   "url": "https://www.statnews.com/2026/12/30/broken-us-healthcare-explained-8-charts-stat-series-out-of-pocket-out-of-reach/?utm_campaign=rss",
+   "source": "STAT",
+   "date": "2026-12-30",
+   "summary": "STAT's “Out of Pocket, Out of Reach\" series is investigating why America's employer-based health insurance is so costly.",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "insurance"
+   ],
+   "subtopics": [
+    "insurance/coverage-insurers"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": true,
+   "fetched_at": "2026-12-30T18:31:23+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "652117dc70dc",
+   "title": "California hospital may close, lay off 714",
+   "url": "https://www.beckershospitalreview.com/finance/california-hospital-may-close-lay-off-714/",
+   "source": "Becker's Hospital Review",
+   "date": "2026-12-30",
+   "summary": "Sun Valley, Calif.-based Pacifica Hospital of the Valley plans to lay off 714 employees, effective Jan. 7, and potentially close. The layoffs are listed in a Dec. 22 WARN notice filed with the California Employment Development Department. The notice classifies the cuts as part of a permanent…",
+   "place": "california",
+   "state": null,
+   "topics": [
+    "access",
+    "finances"
+   ],
+   "subtopics": [
+    "access/closures-service-cuts",
+    "finances/distress-layoffs"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-30T18:31:23+00:00",
+   "section": "news",
+   "type": "News"
+  },
   {
    "id": "5f654af02c20",
    "title": "US healthcare providers face ‘deteriorating’ 2027 outlook: Fitch",
@@ -9001,54 +9045,6 @@
     "insurance/premium-increases",
     "insurance/marketplace-premiums",
     "insurance/coverage-insurers"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": true,
-   "fetched_at": "2026-10-22T15:52:21+00:00",
-   "section": "news",
-   "type": "News"
-  },
-  {
-   "id": "3f4bf78362a9",
-   "title": "Amazon, Google among self-funded employers joining CMS' prior auth pledge",
-   "url": "https://www.fiercehealthcare.com/payers/amazon-google-among-self-funded-employers-joining-cms-prior-auth-pledge",
-   "source": "Fierce Healthcare",
-   "date": "2026-10-21",
-   "summary": "The Trump administration revealed Wednesday that five of the country's largest employers have signed on to expand electronic prior authorization in self-funded plans.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "insurance",
-    "policy"
-   ],
-   "subtopics": [
-    "insurance/employer-coverage",
-    "policy/federal-rules"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": true,
-   "fetched_at": "2026-10-22T15:52:21+00:00",
-   "section": "news",
-   "type": "News"
-  },
-  {
-   "id": "6c9cc8410d07",
-   "title": "Elevance Health poised for Medicaid improvements in 2027",
-   "url": "https://www.fiercehealthcare.com/payers/elevance-health-posts-14b-profit-q3-earnings-beat",
-   "source": "Fierce Healthcare",
-   "date": "2026-10-21",
-   "summary": "Elevance Health is boosting its outlook for the year as it beat Wall Street analysts' expectations for both profit and revenue in the third quarter.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "access",
-    "insurance",
-    "finances"
-   ],
-   "subtopics": [
-    "access/medicaid-cuts",
-    "insurance/insurer-performance",
-    "finances/margins-profits"
    ],
    "verified_by": "rules-only",
    "link_ok": true,
