@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T18:55:30+00:00",
+ "generated": "2026-12-30T03:33:57+00:00",
  "mode": "rules-only (no ANTHROPIC_API_KEY)",
  "model": null,
  "feeds": [
@@ -146,6 +146,30 @@
    "verified_by": "rules-only",
    "link_ok": null,
    "fetched_at": "2026-12-29T18:55:30+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "626dcaa843be",
+   "title": "U of Kansas Hospital sues HHS over $2.9M in Medicare bad debt",
+   "url": "https://www.beckershospitalreview.com/legal-regulatory-issues/u-of-kansas-hospital-sues-hhs-over-2-9m-in-medicare-bad-debt/",
+   "source": "Becker's Hospital Review",
+   "date": "2026-12-29",
+   "summary": "The University of Kansas Hospital Authority is suing HHS Secretary Robert F. Kennedy Jr. over about $2.9 million in Medicare bad debt reimbursement, alleging the agency wrongly rejected its use of credit reporting data to identify patients who could not afford their bills. The Kansas City…",
+   "place": "state",
+   "state": "Kansas",
+   "topics": [
+    "access",
+    "policy"
+   ],
+   "subtopics": [
+    "access/charity-medical-debt",
+    "policy/federal-rules",
+    "policy/courts-enforcement"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-30T03:33:57+00:00",
    "section": "news",
    "type": "News"
   },
@@ -9031,32 +9055,10 @@
    "fetched_at": "2026-10-22T15:52:21+00:00",
    "section": "news",
    "type": "News"
-  },
-  {
-   "id": "d8fb2cec32ca",
-   "title": "Opening The Black Box Of Medicaid Physician Payment: Medicaid Managed Care And State-Directed Payments",
-   "url": "https://www.healthaffairs.org/doi/abs/10.1377/hlthaff.2026.00382?af=R",
-   "source": "Health Affairs",
-   "date": "2026-10-21",
-   "summary": "Health Affairs, Ahead of Print.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "access"
-   ],
-   "subtopics": [
-    "access/medicaid-cuts",
-    "access/workforce-staffing"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": null,
-   "fetched_at": "2026-10-22T15:52:21+00:00",
-   "section": "research",
-   "type": "Peer-reviewed"
   }
  ],
  "sections": {
-  "news": 297,
-  "research": 98
+  "news": 298,
+  "research": 97
  }
 }
