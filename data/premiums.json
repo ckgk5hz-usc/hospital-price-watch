@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-31T03:44:43+00:00",
+ "generated": "2026-12-31T18:51:53+00:00",
  "queries": 109,
  "failed_queries": [],
- "count": 191,
+ "count": 192,
  "items": [
   {
    "id": "47a0165ed019",
@@ -393,6 +393,19 @@
    "found_via": "Michigan",
    "kind": "premium",
    "tier": "national"
+  },
+  {
+   "id": "c1cbed0e5c56",
+   "title": "Home care workers say Delaware's Medicaid reimbursement rates need to increase in FY 2028 budget",
+   "source": "Delaware Public Media",
+   "date": "2026-11-17",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNcUEzV1JEczRKUU55OFdqQ0thYkVDMURNeVBHSThEZmFhaURRa3doOTR4aGJoLS1RR29IV24zeEhJTmgxdG41c1M3LU0zaU92ZWVUQ3NoNU1VQnFOSnpoSmpaRDJEVGd0TTFmVFAtd1JUbXVBRU52V25tbUU4NmI4eEhuZTdyYmlaODJxbzBMZTM0VXBNbmdmZU1Jd25jTEN2OTNNei1iNWQtWC1uSUxhOURSUmZTdElsTXJZd0EyS0lQOTN3Z091bk5Ock54QU9xZVloR3RvanVib3VtNV93b1RtbWVTZm9PZHhsQmxB?oc=5",
+   "place": "state",
+   "state": "Delaware",
+   "figure": null,
+   "found_via": "Delaware",
+   "kind": "premium",
+   "tier": "public_media"
   },
   {
    "id": "e001b1c3c1cf",
