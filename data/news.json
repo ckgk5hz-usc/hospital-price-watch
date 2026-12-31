@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T18:31:23+00:00",
+ "generated": "2026-12-31T03:44:36+00:00",
  "mode": "rules-only (no ANTHROPIC_API_KEY)",
  "model": null,
  "feeds": [
@@ -167,6 +167,27 @@
    "verified_by": "rules-only",
    "link_ok": null,
    "fetched_at": "2026-12-30T18:31:23+00:00",
+   "section": "news",
+   "type": "News"
+  },
+  {
+   "id": "5eb24b57998a",
+   "title": "HR 1 and beyond: Policy changes hospitals face in 2027",
+   "url": "https://www.beckershospitalreview.com/legal-regulatory-issues/hr-1-and-beyond-policy-changes-hospitals-face-in-2027/",
+   "source": "Becker's Hospital Review",
+   "date": "2026-12-30",
+   "summary": "Hospitals face significant policy changes in 2027, led by HR 1’s Medicaid and coverage provisions. A year-end federal health package, earlier laws, new rules and state measures will also shape payments, operations and compliance. For healthcare executives, the changes start on the first day of the…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "access"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2026-12-31T03:44:36+00:00",
    "section": "news",
    "type": "News"
   },
@@ -9022,29 +9043,6 @@
    "subtopics": [
     "insurance/coverage-insurers",
     "finances/margins-profits"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": true,
-   "fetched_at": "2026-10-22T15:52:21+00:00",
-   "section": "news",
-   "type": "News"
-  },
-  {
-   "id": "8d1efe6d3adc",
-   "title": "KFF: Employer family premiums up 5% to $28K in 2026",
-   "url": "https://www.fiercehealthcare.com/payers/kff-employer-family-premiums-5-28k-2026",
-   "source": "Fierce Healthcare",
-   "date": "2026-10-21",
-   "summary": "Employer family premiums grew yet again in 2026, increasing by 5% to $28,303 on average, according to a new report from KFF.",
-   "place": "national",
-   "state": null,
-   "topics": [
-    "insurance"
-   ],
-   "subtopics": [
-    "insurance/premium-increases",
-    "insurance/marketplace-premiums",
-    "insurance/coverage-insurers"
    ],
    "verified_by": "rules-only",
    "link_ok": true,
