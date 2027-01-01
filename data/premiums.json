@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-31T18:51:53+00:00",
+ "generated": "2027-01-01T03:51:13+00:00",
  "queries": 109,
  "failed_queries": [],
- "count": 192,
+ "count": 188,
  "items": [
   {
    "id": "47a0165ed019",
@@ -2447,58 +2447,6 @@
    "found_via": "New Mexico",
    "tier": "nonprofit",
    "kind": "premium"
-  },
-  {
-   "id": "227cae18064f",
-   "title": "Why have Virginians’ health insurance premiums increased?",
-   "source": "VPM",
-   "date": "2026-09-02",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcVVMTG5lZ0FrSW1Ib21qVU01RUhQOGZycUFYVE9XN1RxWkNFSEM3cHJhUkNTR2hNdmhRNHZtTUo5QzRuenRxSGpJek5FUkNTNnZNWWpZaTNYODdORjdKUl9YZTg4ODVkbVozZ0twRDUxRVNkSjZzZWdwRzI0c2JFY1FGaXY0X2hWaUkwQ2phbjR4bkVraGFQdEZoMUppRjBCTkE?oc=5",
-   "place": "national",
-   "state": null,
-   "figure": null,
-   "found_via": "National",
-   "tier": "public_media",
-   "kind": "premium"
-  },
-  {
-   "id": "0abdd79f576b",
-   "title": "Health insurance costs projected to spike next year by most in two decades",
-   "source": "The Washington Post",
-   "date": "2026-09-02",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWEExZERhZ3JDSWF2ZnRFM0tYTkJkcFdZbzQ0UXMtSDFuUGFzcWI5c3l2Uy1JTzM2ZC1acmlYQk5ZR2JEeFJEN3RBbWN5MENGeUJKVE1tU2NjcGN1VHg4ZXVmNl82RWhlYTd0VUE0WVM5dXd1MzBYOVEtTGdNODVxNG9OZnM3Z0x4SVFJaG9vcnVsT3phQlVmNE5UVEFqemwzZTk5WHZpbU9PS2V4VlZiSG56ODY?oc=5",
-   "place": "national",
-   "state": null,
-   "figure": null,
-   "found_via": "California",
-   "tier": "national",
-   "kind": "premium"
-  },
-  {
-   "id": "8c102d4ed867",
-   "title": "State employees may see health insurance premium rise amid ‘challenging’ budget forecast",
-   "source": "Alabama Reflector",
-   "date": "2026-09-02",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTzhKZ1RyRlV2ZVFhQllxb3RIYWwtVFNhMFpQZm5nb0M4b0J5d0t2S2tENlBfd3JpWDZmQWF3ZkFRRHFsdmktT3NBOTRSS2lqbGN2TTZTcDBMZGV1VjJubGpyY2wybG1IU19EbEVBajVPeElXbk43UHJuT0g0Qk5LLUR2alN3QVdNYXpRQzlMeUJUdDdtMGJZT0pWY0tXTHpCLWhBU0Y3Rm00eVNyallsUEYxVDNOanpsQWJxY0RGR1JpWTF1?oc=5",
-   "place": "national",
-   "state": null,
-   "figure": null,
-   "found_via": "Alabama",
-   "tier": "nonprofit",
-   "kind": "premium"
-  },
-  {
-   "id": "2587eda9b274",
-   "title": "Policy Options to Improve Health Care Affordability: What California Can Learn from Other States",
-   "source": "California Health Care Foundation",
-   "date": "2026-09-02",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcGVta3BWcElXY2JvOXI3RG5tUGQzMzRJTVhlNVh4T044bFkxcmNQRmJsd1FqTlhwZG92UzVFTm9DSC1CNE9CXzd6azdqbUdoZVpxeTJJNVBQWktOQUMyMi1BZEZyUzR4ZW9GbGxueUpibVpBYkpJSmJ6Nmlpdll3Sm5wSElLREdFQjVPVlBoNURuVUQ3b2M2UUZ6MnhHZ2dMNWluQmxjZFl6SkJYbXJyZ01vMnJhSVlyTVFfS1N4UkFSUHBaSWVFVV9Xa09SdFdhSzBN?oc=5",
-   "place": "california",
-   "state": null,
-   "figure": null,
-   "found_via": "California",
-   "kind": "cost",
-   "tier": "research"
   }
  ]
 }
