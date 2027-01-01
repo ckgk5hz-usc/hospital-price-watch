@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T03:51:03+00:00",
+ "generated": "2027-01-01T18:53:58+00:00",
  "mode": "rules-only (no ANTHROPIC_API_KEY)",
  "model": null,
  "feeds": [
@@ -126,6 +126,29 @@
  ],
  "count": 400,
  "items": [
+  {
+   "id": "2c7c6f0fbe52",
+   "title": "Sick people face stress test from Medicaid work rules",
+   "url": "https://www.axios.com/2027/01/01/medicaid-work-rules-illness-stress-test",
+   "source": "Axios",
+   "date": "2027-01-01",
+   "summary": "People with serious medical conditions could get tripped up by the new Medicaid work requirements that take effect on Friday and lose coverage, with state programs winging it through legal uncertainty and a lack of detailed federal guidance. Why it matters: The law is supposed to let sick people…",
+   "place": "national",
+   "state": null,
+   "topics": [
+    "access",
+    "insurance"
+   ],
+   "subtopics": [
+    "access/medicaid-cuts",
+    "insurance/coverage-insurers"
+   ],
+   "verified_by": "rules-only",
+   "link_ok": null,
+   "fetched_at": "2027-01-01T18:53:58+00:00",
+   "section": "news",
+   "type": "News"
+  },
   {
    "id": "314d40e97b4c",
    "title": "8 charts that show just how broken the U.S. health insurance system really is",
@@ -9023,29 +9046,6 @@
    ],
    "verified_by": "rules-only",
    "link_ok": null,
-   "fetched_at": "2026-10-22T15:52:21+00:00",
-   "section": "news",
-   "type": "News"
-  },
-  {
-   "id": "fb750f18065c",
-   "title": "Rural Minnesota hospitals' operations are withering. They say 'profiteering' drugmakers, insurers are to blame",
-   "url": "https://www.fiercehealthcare.com/providers/rural-minnesota-hospitals-operations-are-withering-they-say-profiteering-drugmakers",
-   "source": "Fierce Healthcare",
-   "date": "2026-10-21",
-   "summary": "In a press conference this week, the heads of rural nonprofit hospitals called for immediate lawmaker intervention as financially fatal federal policy changes loom around the corner.",
-   "place": "state",
-   "state": "Minnesota",
-   "topics": [
-    "insurance",
-    "finances"
-   ],
-   "subtopics": [
-    "insurance/coverage-insurers",
-    "finances/margins-profits"
-   ],
-   "verified_by": "rules-only",
-   "link_ok": true,
    "fetched_at": "2026-10-22T15:52:21+00:00",
    "section": "news",
    "type": "News"
