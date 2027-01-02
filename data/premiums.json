@@ -1,8 +1,8 @@
 {
- "generated": "2027-01-01T18:54:06+00:00",
+ "generated": "2027-01-02T03:31:57+00:00",
  "queries": 109,
  "failed_queries": [],
- "count": 188,
+ "count": 185,
  "items": [
   {
    "id": "47a0165ed019",
@@ -2408,45 +2408,6 @@
    "found_via": "California",
    "kind": "cost",
    "tier": "nonprofit"
-  },
-  {
-   "id": "edddf2a882ff",
-   "title": "Health care premiums will rise 17% for NJ government workers in 2027",
-   "source": "Bergen Record",
-   "date": "2026-09-03",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc1dWck9kNmVaby1LMlhkS2J1dWtGT3Zpd2RGclF4UUlJaWdkQ1U5SHRYR1VtOHpiLUpTYWlja2Iwa1VTVFRLU1NiVUZCS09uSjZzcTBNUWlkanRtZjVyZFlYeEJFdld3bURtUDBTZUsyUWp0bnBadG16SFVuT1VXTUVlLWZ0aTRrSEdTNThhc0U5a0ZiZFcwQVRfSzBjczI5QmhKSWsxZ2tudFl3NTlFLU1hREgwMWs1MHR0Vy1Ec05QX1BMTHc?oc=5",
-   "place": "state",
-   "state": "New Jersey",
-   "figure": "17%",
-   "found_via": "California",
-   "tier": "metro",
-   "kind": "premium"
-  },
-  {
-   "id": "90ba5ee6a19c",
-   "title": "N.J. public workers and taxpayers slammed with another massive increase in health premiums",
-   "source": "NJ.com",
-   "date": "2026-09-03",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZ2hBaWdUeVh6YjVOSVNJT3c5dVJTNGdPYzIxT2ZYUUNlbHNMNHRPUVZ4VmhwcmlMNkZKbHFHNnNxWk4yX3NvODUtaGkzU1liWlJLTS04QURrQjFDUW9fN1BYOVExVndsMEw2YkUzamQ2TkMyczVfeXc4a1QtUmxBeFl5UGNHY0I5THprNFlfbVNwN2d0U1BOdy03Vm9RNmtoZjBaZDRPZTNSNGdBbHBiSGk1X3hJYjlONWxkNGJDWF80cUhacHp6VA?oc=5",
-   "place": "state",
-   "state": "New Jersey",
-   "figure": null,
-   "found_via": "New Jersey",
-   "tier": "metro",
-   "kind": "premium"
-  },
-  {
-   "id": "08a790747dad",
-   "title": "New Mexico health insurance officials approve 24% increase in premiums",
-   "source": "Searchlight New Mexico",
-   "date": "2026-09-03",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbWFxTVQ2bGpCS2k2UVQwNkFhZXFUbTJpU0dMSlkyWkR3N1ZTVXlJUkNleVJ0UUQtLTNJQnI5OE5IY2N6NmgzdERXYUpMV2hBemRiX09BSHZjaEFEZzNESl9tbXZOWWt3T0ZxcG9ZamlmQ3lCWjRNOVpUQlE3bmt6b1prQloxQ3hoYjZXWDkzLXNKeXdXYzB5c1ROWDI?oc=5",
-   "place": "state",
-   "state": "New Mexico",
-   "figure": "24%",
-   "found_via": "New Mexico",
-   "tier": "nonprofit",
-   "kind": "premium"
   }
  ]
 }
